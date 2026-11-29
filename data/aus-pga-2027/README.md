@@ -1,1 +1,2 @@
 - r3-20261127-2228.tgz + Cam Smith Aussie PGA R3 Report.pdf — R3 leaderboard + 154 cards, Cam 74 (+2), −7, T11; built 10:28 pm ET Fri 27 Nov 2026
+- r4-20261129-0057.tgz + Cam Smith Aussie PGA R4 Report.pdf — R4 leaderboard + 142 cards, Cam 71 (−1), −8, T17 when he finished (vs 56 finished); built 12:57 am ET Sun 29 Nov 2026
