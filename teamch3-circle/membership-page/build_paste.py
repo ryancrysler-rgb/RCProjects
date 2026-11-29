@@ -186,21 +186,19 @@ for dot, first, last, label, color in [('#253746', 'Mike', 'Bolt', 'HEAD COACH �
     EDITS.append((COACH % (dot, 'Head', 'Coach') + COACH % (dot, 'Academy', 'Coach'),
                   COACH % (dot, first, last) + COACH_LABEL % (color, label)))
 # ---- this week on tour: Sydney clock + banner below the header (hides itself after the event) ----
-ONTOUR = {'until': '2026-11-30T13:00:00Z',  # Mon Nov 30, 12am Sydney
-          'eyebrow': 'AUSTRALIAN PGA · ROUND 3 · SATURDAY',
-          'title': 'Cam Smith 3rd at -9 · tees off 8:35am Sydney',
-          'body': 'Off the 1st with leader Nicolai von Dellingshausen (-13) and Tom McKibbin (-10) at The Lakes. That\u2019s 4:35pm Friday in Florida. Claude is in Sydney with Cam.'}
-EDITS.append(('<span style="color:#A6B1BA">FLORIDA</span><span style="font:400 16px/1 Anton,sans-serif;color:#A6B1BA;font-variant-numeric:tabular-nums">{{ floTime }}</span>',
-              '<span style="color:#A6B1BA">FLORIDA</span><span style="font:400 16px/1 Anton,sans-serif;color:#A6B1BA;font-variant-numeric:tabular-nums">{{ floTime }}</span>'
-              '<span style="color:#F47C67">SYDNEY</span><span style="font:400 16px/1 Anton,sans-serif;color:#F47C67;font-variant-numeric:tabular-nums">{{ sydTime }}</span>'))
+ONTOUR = {'until': '2026-12-07T05:00:00Z',  # Mon Dec 7, 12am Florida
+          'eyebrow': 'THIS WEEK · THE FLORIDIAN',
+          'title': 'Claude is back home for the Pro-Member',
+          'body': 'Fresh from Sydney, where Cam Smith finished T18 at the Australian PGA, Claude is back at the Floridian this week to compete in the Pro-Member.',
+          'clock': ('FLORIDA', 'America/New_York')}
 EDITS.append(('<section data-screen-label="Hero"',
               '<div data-screen-label="On tour" class="ch3-ontour" data-ch3-until="%s" style="background:#E04E39;color:#fff">'
               '<div style="max-width:1280px;margin:0 auto;padding:12px 40px;display:flex;align-items:center;gap:18px;flex-wrap:wrap">'
               '<span style="font:600 12px/1 \'Barlow Condensed\';letter-spacing:.16em;background:#111A22;padding:6px 9px;white-space:nowrap">%s</span>'
               '<span style="font:400 19px/1.1 Anton,sans-serif;text-transform:uppercase;letter-spacing:.01em">%s</span>'
               '<span style="font:600 16px/1.3 \'Barlow Condensed\';flex:1;min-width:240px">%s</span>'
-              '<span style="font:600 12px/1 \'Barlow Condensed\';letter-spacing:.14em;white-space:nowrap">SYDNEY <span style="font:400 18px/1 Anton,sans-serif;letter-spacing:0;margin-left:4px" data-ch3="tz" data-tz="Australia/Sydney">--:--</span></span>'
-              '</div></div><section data-screen-label="Hero"' % (ONTOUR['until'], H.escape(ONTOUR['eyebrow']), H.escape(ONTOUR['title']), H.escape(ONTOUR['body']))))
+              '<span style="font:600 12px/1 \'Barlow Condensed\';letter-spacing:.14em;white-space:nowrap">%s <span style="font:400 18px/1 Anton,sans-serif;letter-spacing:0;margin-left:4px" data-ch3="tz" data-tz="%s">--:--</span></span>'
+              '</div></div><section data-screen-label="Hero"' % (ONTOUR['until'], H.escape(ONTOUR['eyebrow']), H.escape(ONTOUR['title']), H.escape(ONTOUR['body']), ONTOUR['clock'][0], ONTOUR['clock'][1])))
 for a, b in EDITS:
     a2 = a.replace('’', "'") if a.replace('’', "'") in t else a
     n = t.count(a2)

@@ -264,3 +264,4 @@ Reusable 8.5 x 11 gift card in `gift-cards/` (template, fonts, logos, render scr
 ## On-tour banner + Sydney clock (Nov 25, 2026)
 - Membership page: SYDNEY added to the header clocks; orange "On tour this week" banner under the header for the BMW Australian PGA Championship (The Lakes, Sydney, Nov 26–29) with Claude + Cameron Smith.
 - Banner hides itself after Nov 30 12am Sydney (`ONTOUR['until']` in build_paste.py). Edit ONTOUR for the next event; delete the Sydney clock EDIT when no longer wanted.
+- Nov 29: Australian PGA final post in Global (Cam T18, -8). Banner switched to the Floridian Pro-Member (hides Dec 7, 12am Florida); Sydney header clock removed.
