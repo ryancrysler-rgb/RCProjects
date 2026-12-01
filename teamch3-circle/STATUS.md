@@ -265,3 +265,4 @@ Reusable 8.5 x 11 gift card in `gift-cards/` (template, fonts, logos, render scr
 - Membership page: SYDNEY added to the header clocks; orange "On tour this week" banner under the header for the BMW Australian PGA Championship (The Lakes, Sydney, Nov 26–29) with Claude + Cameron Smith.
 - Banner hides itself after Nov 30 12am Sydney (`ONTOUR['until']` in build_paste.py). Edit ONTOUR for the next event; delete the Sydney clock EDIT when no longer wanted.
 - Nov 29: Australian PGA final post in Global (Cam T18, -8). Banner switched to the Floridian Pro-Member (hides Dec 7, 12am Florida); Sydney header clock removed.
+- Dec 1: Global post with Cam's Australian Open R1/R2 tee times (Kingston Heath, Dec 3-6). Banner: Claude home for the Pro-Member + Cam R1 tee time, Melbourne clock in the banner.
