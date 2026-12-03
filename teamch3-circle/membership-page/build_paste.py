@@ -187,9 +187,9 @@ for dot, first, last, label, color in [('#253746', 'Mike', 'Bolt', 'HEAD COACH �
                   COACH % (dot, first, last) + COACH_LABEL % (color, label)))
 # ---- this week on tour: Sydney clock + banner below the header (hides itself after the event) ----
 ONTOUR = {'until': '2026-12-07T05:00:00Z',  # Mon Dec 7, 12am Florida
-          'eyebrow': 'THIS WEEK · CH3 + CAM',
-          'title': 'Claude home for the Pro-Member · Cam Smith at the Australian Open',
-          'body': 'Cam tees off Thursday 12:10pm Melbourne time (8:10pm Wednesday in Florida) at Kingston Heath with Sahith Theegala and Rasmus Neergaard-Petersen. Claude is back at the Floridian this week for the Pro-Member.',
+          'eyebrow': 'AUSTRALIAN OPEN · ROUND 2 · FRIDAY',
+          'title': 'Cam Smith tees off 6:55am Melbourne',
+          'body': 'Opened with a 73 (+2) at Kingston Heath. Off the 10th with Theegala and Neergaard-Petersen: 2:55pm Thursday in Florida. Claude is home at the Floridian for the Pro-Member.',
           'clock': ('MELBOURNE', 'Australia/Melbourne')}
 EDITS.append(('<section data-screen-label="Hero"',
               '<div data-screen-label="On tour" class="ch3-ontour" data-ch3-until="%s" style="background:#E04E39;color:#fff">'
