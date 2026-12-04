@@ -272,3 +272,4 @@ Reusable 8.5 x 11 gift card in `gift-cards/` (template, fonts, logos, render scr
 - Dec 4: R2 report posted + pinned (39035956). Banner: Cam +1 on the cut line, R3 tee time pending.
 - Dec 4 10:30 UTC: Cam made the cut (+1; cut +2). R3 tee time not yet published; post 39035956 and banner say it follows.
 - Dec 4 15:00 UTC: Cam R3 tee 8:05am AEDT Sat with Nathan Barbieri (4:05pm Fri Florida); added to post 39035956 and banner.
+- Dec 4: LIVE BANNER. The website banner now loads its text from https://teamch3-live.netlify.app/ontour.json (teamch3-circle/live-feed, Netlify project teamch3-live). To change the banner, edit ontour.json and deploy (see live-feed/README.md); Ryan only re-pastes the page for bigger changes. ONTOUR in build_paste.py is just the fallback.

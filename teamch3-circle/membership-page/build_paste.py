@@ -185,7 +185,9 @@ for dot, first, last, label, color in [('#253746', 'Mike', 'Bolt', 'HEAD COACH �
                                        ('#E04E39', 'Joe', 'Marshall', 'HEAD COACH · CH3 THAILAND', '#A6B1BA')]:
     EDITS.append((COACH % (dot, 'Head', 'Coach') + COACH % (dot, 'Academy', 'Coach'),
                   COACH % (dot, first, last) + COACH_LABEL % (color, label)))
-# ---- this week on tour: Sydney clock + banner below the header (hides itself after the event) ----
+# ---- this week on tour: banner below the header. Live text comes from FEED (Netlify, edited by Claude);
+# the ONTOUR values below are only the fallback if the feed can't be reached. ----
+FEED = 'https://teamch3-live.netlify.app/ontour.json'
 ONTOUR = {'until': '2026-12-07T05:00:00Z',  # Mon Dec 7, 12am Florida
           'eyebrow': 'AUSTRALIAN OPEN · ROUND 3 · SATURDAY',
           'title': 'Cam Smith tees off 8:05am Melbourne',
@@ -194,10 +196,10 @@ ONTOUR = {'until': '2026-12-07T05:00:00Z',  # Mon Dec 7, 12am Florida
 EDITS.append(('<section data-screen-label="Hero"',
               '<div data-screen-label="On tour" class="ch3-ontour" data-ch3-until="%s" style="background:#E04E39;color:#fff">'
               '<div style="max-width:1280px;margin:0 auto;padding:12px 40px;display:flex;align-items:center;gap:18px;flex-wrap:wrap">'
-              '<span style="font:600 12px/1 \'Barlow Condensed\';letter-spacing:.16em;background:#111A22;padding:6px 9px;white-space:nowrap">%s</span>'
-              '<span style="font:400 19px/1.1 Anton,sans-serif;text-transform:uppercase;letter-spacing:.01em">%s</span>'
-              '<span style="font:600 16px/1.3 \'Barlow Condensed\';flex:1;min-width:240px">%s</span>'
-              '<span style="font:600 12px/1 \'Barlow Condensed\';letter-spacing:.14em;white-space:nowrap">%s <span style="font:400 18px/1 Anton,sans-serif;letter-spacing:0;margin-left:4px" data-ch3="tz" data-tz="%s">--:--</span></span>'
+              '<span style="font:600 12px/1 \'Barlow Condensed\';letter-spacing:.16em;background:#111A22;padding:6px 9px;white-space:nowrap" data-ont="eyebrow">%s</span>'
+              '<span data-ont="title" style="font:400 19px/1.1 Anton,sans-serif;text-transform:uppercase;letter-spacing:.01em">%s</span>'
+              '<span data-ont="body" style="font:600 16px/1.3 \'Barlow Condensed\';flex:1;min-width:240px">%s</span>'
+              '<span style="font:600 12px/1 \'Barlow Condensed\';letter-spacing:.14em;white-space:nowrap"><span data-ont="clockLabel">%s</span> <span style="font:400 18px/1 Anton,sans-serif;letter-spacing:0;margin-left:4px" data-ch3="tz" data-tz="%s">--:--</span></span>'
               '</div></div><section data-screen-label="Hero"' % (ONTOUR['until'], H.escape(ONTOUR['eyebrow']), H.escape(ONTOUR['title']), H.escape(ONTOUR['body']), ONTOUR['clock'][0], ONTOUR['clock'][1])))
 for a, b in EDITS:
     a2 = a.replace('’', "'") if a.replace('’', "'") in t else a
@@ -775,6 +777,12 @@ function tick(){var now=new Date();
  v['rec-short']=r?(r.live?'LIVE NOW':parts(r.s).short):'SOON';
  Object.keys(v).forEach(function(k){q('[data-ch3="'+k+'"]').forEach(function(e){e.textContent=v[k]})});}
 q('[data-ch3-until]').forEach(function(e){if(Date.now()>Date.parse(e.getAttribute('data-ch3-until')))e.style.display='none'});
+(function(){var ban=root.querySelector('.ch3-ontour');if(!ban||!window.fetch)return;
+ fetch(FEED_URL+'?v='+Math.floor(Date.now()/60000),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(d){if(!d)return;
+  var off=d.show===false||(d.until&&Date.now()>Date.parse(d.until));ban.style.display=off?'none':'';if(off)return;
+  ['eyebrow','title','body','clockLabel'].forEach(function(k){if(d[k]!=null)ban.querySelectorAll('[data-ont="'+k+'"]').forEach(function(e){e.textContent=d[k]})});
+  if(d.clockTz)ban.querySelectorAll('[data-tz]').forEach(function(e){e.setAttribute('data-tz',d.clockTz)});
+ }).catch(function(){})})();
 tick();setInterval(tick,1000);
 var S=SHOTS_JSON,cur=CUR_JSON,sub=0,playing=true;
 function pos(sh){var rel=sh[0]==='DRIVER'?sh[6]-291:sh[0]==='WEDGE'?sh[6]-95:sh[6]-Number(sh[1])-2;return[(50+sh[7]*4.5)+'%',(50-rel*9)+'%']}
@@ -807,7 +815,7 @@ if(bars&&mark){
  place();
 }
 })();
-'''.replace('EVENTS_JSON', json.dumps([list(e) for e in EVENTS])).replace('SHOTS_JSON', json.dumps([list(s) for s in SHOTS])).replace('CUR_JSON', str(CUR))
+'''.replace('EVENTS_JSON', json.dumps([list(e) for e in EVENTS])).replace('SHOTS_JSON', json.dumps([list(s) for s in SHOTS])).replace('CUR_JSON', str(CUR)).replace('FEED_URL', json.dumps(FEED))
 
 head = ('<!-- TeamCH3 membership page · for Circle\'s website builder · built Oct 15 2026 from "TeamCH3_Membership_Site_1.html".\n'
         'Paste everything into one custom HTML / code block. Images are hosted on Circle (assets-v2.circle.so).\n'
