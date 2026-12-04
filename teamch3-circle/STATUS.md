@@ -270,3 +270,4 @@ Reusable 8.5 x 11 gift card in `gift-cards/` (template, fonts, logos, render scr
 - Dec 3: All basecamp posts set to "truncation disabled" (full post shows in the feed, no click into the pop-up). RULE: every future post Claude creates uses is_truncation_disabled true. New admin-only topic "Playing lessons" 625341 (member basecamps + Son of a Butch). Sean Fitzpatrick playing lesson (39022207): Cam cover removed (video leads), topics Playing lessons + Course strategy.
 - Dec 3 RULE (Ryan): every future post is pinned (is_pinned true: top of the space and the sidebar). Never unpin earlier posts unless asked. Also is_truncation_disabled true.
 - Dec 4: R2 report posted + pinned (39035956). Banner: Cam +1 on the cut line, R3 tee time pending.
+- Dec 4 10:30 UTC: Cam made the cut (+1; cut +2). R3 tee time not yet published; post 39035956 and banner say it follows.
