@@ -274,3 +274,4 @@ Reusable 8.5 x 11 gift card in `gift-cards/` (template, fonts, logos, render scr
 - Dec 4 15:00 UTC: Cam R3 tee 8:05am AEDT Sat with Nathan Barbieri (4:05pm Fri Florida); added to post 39035956 and banner.
 - Dec 4: LIVE BANNER. The website banner now loads its text from https://teamch3-live.netlify.app/ontour.json (teamch3-circle/live-feed, Netlify project teamch3-live). To change the banner, edit ontour.json and deploy (see live-feed/README.md); Ryan only re-pastes the page for bigger changes. ONTOUR in build_paste.py is just the fallback.
 - Dec 4: New Cam cover photo (brand/Cam Smith Titleist 2000x1125.jpg, Circle signed_id ...2a3e1652bc37) on all 5 Cam tour posts; future Cam round posts copy the cover from post 39010267. R1 post re-pinned.
+- Dec 5: R3 report posted + pinned (39068493). Live banner: R4 tee 7:55am AEDT Sun with Wade Ormsby.
