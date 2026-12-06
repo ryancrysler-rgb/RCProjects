@@ -1,1 +1,2 @@
 - aus-pga-2027/: Australian PGA 2027 (DP World 2027100) leaderboard + finished scorecards at the moment Cam Smith finished each round (no shot tracker that week), and the round report PDFs.
+- nedbank-2027/: Nedbank 2027 (DP World 2027102, Sun City) final leaderboard, every card, tee times (What Winners Do · Sun City).
