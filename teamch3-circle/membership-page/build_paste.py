@@ -189,9 +189,9 @@ for dot, first, last, label, color in [('#253746', 'Mike', 'Bolt', 'HEAD COACH �
 # the ONTOUR values below are only the fallback if the feed can't be reached. ----
 FEED = 'https://teamch3-live.netlify.app/ontour.json'
 ONTOUR = {'until': '2026-12-07T05:00:00Z',  # Mon Dec 7, 12am Florida
-          'eyebrow': 'AUSTRALIAN OPEN · FINAL ROUND · SUNDAY',
-          'title': 'Cam Smith tees off 7:55am Melbourne',
-          'body': '+2 through 54 holes (73, 70, 72). Paired with Wade Ormsby: 3:55pm Saturday in Florida. Claude is home at the Floridian for the Pro-Member.',
+          'eyebrow': 'AUSTRALIAN OPEN · FINAL',
+          'title': 'Cam Smith finishes T52 at Kingston Heath',
+          'body': '+3 for the week (73, 70, 72, 72). Joaquin Niemann won in a playoff. Claude is home at the Floridian this week for the Pro-Member.',
           'clock': ('MELBOURNE', 'Australia/Melbourne')}
 EDITS.append(('<section data-screen-label="Hero"',
               '<div data-screen-label="On tour" class="ch3-ontour" data-ch3-until="%s" style="background:#E04E39;color:#fff">'
