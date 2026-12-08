@@ -188,11 +188,11 @@ for dot, first, last, label, color in [('#253746', 'Mike', 'Bolt', 'HEAD COACH �
 # ---- this week on tour: banner below the header. Live text comes from FEED (Netlify, edited by Claude);
 # the ONTOUR values below are only the fallback if the feed can't be reached. ----
 FEED = 'https://teamch3-live.netlify.app/ontour.json'
-ONTOUR = {'until': '2026-12-07T05:00:00Z',  # Mon Dec 7, 12am Florida
-          'eyebrow': 'AUSTRALIAN OPEN · FINAL',
-          'title': 'Cam Smith finishes T52 at Kingston Heath',
-          'body': '+3 for the week (73, 70, 72, 72). Joaquin Niemann won in a playoff. Claude is home at the Floridian this week for the Pro-Member.',
-          'clock': ('MELBOURNE', 'Australia/Melbourne')}
+ONTOUR = {'until': '2026-12-11T05:00:00Z',  # Fri Dec 11, 12am Florida
+          'eyebrow': 'DP WORLD TOUR · AFRASIA BANK MAURITIUS OPEN · ROUND 1',
+          'title': 'Laurie Canter tees off 7:25am Thursday in Mauritius',
+          'body': "With Cole Stevens and Martin Couvra at Mont Choisy. That's 10:25pm Wednesday in Florida. Claude is home at the Floridian this week for the Pro-Member.",
+          'clock': ('MAURITIUS', 'Indian/Mauritius')}
 EDITS.append(('<section data-screen-label="Hero"',
               '<div data-screen-label="On tour" class="ch3-ontour" data-ch3-until="%s" style="background:#E04E39;color:#fff">'
               '<div style="max-width:1280px;margin:0 auto;padding:12px 40px;display:flex;align-items:center;gap:18px;flex-wrap:wrap">'

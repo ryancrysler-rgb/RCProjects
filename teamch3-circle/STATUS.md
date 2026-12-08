@@ -276,3 +276,4 @@ Reusable 8.5 x 11 gift card in `gift-cards/` (template, fonts, logos, render scr
 - Dec 4: New Cam cover photo (brand/Cam Smith Titleist 2000x1125.jpg, Circle signed_id ...2a3e1652bc37) on all 5 Cam tour posts; future Cam round posts copy the cover from post 39010267. R1 post re-pinned.
 - Dec 5: R3 report posted + pinned (39068493). Live banner: R4 tee 7:55am AEDT Sun with Wade Ormsby.
 - Dec 6: Aus Open final report posted + pinned (39088603): Cam T52, +3 (73-70-72-72); Niemann won playoff over Hisatsune at -14; top 10 included. Live banner: Cam's final finish + Pro-Member (until Dec 7 05:00Z). Scheduled R4 task done.
+- Dec 8: Live banner: Laurie Canter R1 Mauritius Open (DP World Tour) 7:25am Thu Mauritius with Cole Stevens, Martin Couvra (10:25pm Wed Florida); until Dec 11 05:00Z. Tee time from one source (pairings article).
