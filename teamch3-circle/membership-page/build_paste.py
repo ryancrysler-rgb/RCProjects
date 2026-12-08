@@ -191,7 +191,7 @@ FEED = 'https://teamch3-live.netlify.app/ontour.json'
 ONTOUR = {'until': '2026-12-11T05:00:00Z',  # Fri Dec 11, 12am Florida
           'eyebrow': 'DP WORLD TOUR · AFRASIA BANK MAURITIUS OPEN · ROUND 1',
           'title': 'Laurie Canter tees off 7:25am Thursday in Mauritius',
-          'body': "With Cole Stevens and Martin Couvra at Mont Choisy. That's 10:25pm Wednesday in Florida. Claude is home at the Floridian this week for the Pro-Member.",
+          'body': "With Cole Stevens and Martin Couvra at Mont Choisy. That's 10:25pm Wednesday in Florida. Claude is back home teaching at the Floridian this week.",
           'clock': ('MAURITIUS', 'Indian/Mauritius')}
 EDITS.append(('<section data-screen-label="Hero"',
               '<div data-screen-label="On tour" class="ch3-ontour" data-ch3-until="%s" style="background:#E04E39;color:#fff">'
