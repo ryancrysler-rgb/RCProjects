@@ -1,0 +1,4 @@
+{"player":"Rickie Fowler","units":"yd","source":"ESTIMATE: TrackMan PGA Tour average carry per club (Golf Monthly table, 'Data: Trackman') on his 2026 set (Golf Monthly WITB, 27 May 2026: 9° driver, mini driver, 18° fairway wood, 4-PW, 54/58/60 wedges). No club-by-club yardages of his own are published. Mini driver = the 3-wood average; 18° wood = the 5-wood average; no TrackMan wedge below the PW, so the PW (142) is the wedge ceiling.","clubs":[
+{"name":"Driver","total":282},{"name":"Mini Driver","total":249},{"name":"5W","total":236},{"name":"4i","total":209},
+{"name":"5i","total":199},{"name":"6i","total":188},{"name":"7i","total":176},{"name":"8i","total":164},{"name":"9i","total":152},
+{"name":"PW","total":142},{"name":"Putter"}]}

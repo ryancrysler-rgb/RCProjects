@@ -42,9 +42,10 @@ def load(SP, name, tour_rows_path):
     d['LP4'], d['T_LP4'] = rate_of(RW, lk), rate_of(TR, tlk)
     d['RS'], d['T_RS'] = K('9 The reset hole', 'Bogey or worse after a bogey'), TK('9 The reset hole', 'Bogey or worse after a bogey')
     d['LU'], d['T_LU'] = K(LUK, 'Par-5 lay-ups in the fairway'), TK(LUK, 'Par-5 lay-ups in the fairway')
-    wgk = next(k for k in RW if k[0] == 'Wedges always find the green' and k[1].startswith('Shots inside the wedge ceiling')); d['WG'] = rate_of(RW, wgk)
+    wgk = next(k for k in RW if k[0] == 'Wedges always find the green' and (k[1].startswith('Shots inside the wedge ceiling') or k[1] == 'Wedge shots on the green')); d['WG'] = rate_of(RW, wgk)
     d['FW'], d['CH'] = K('Wedges always find the green', 'Full wedges (40 yd+)'), K('Wedges always find the green', 'Chips, pitches and bunker shots')
     d['T_FW'], d['T_CH'] = TK('Wedges always find the green', 'Full wedges (40 yd+)'), TK('Wedges always find the green', 'Chips, pitches and bunker shots')
+    lbk = next((k for k in RW if k[0] == 'Lay back and you hit the fairway' and k[1] == 'Lay-back tee shots in the fairway'), None); d['LB'] = rate_of(RW, lbk) if lbk else None
     d['DZ'] = cnt_of(RW, ('Never leave 40–74 yards', 'Leaves in 40–74 yd'))
     d['T_DZ'] = next(json.loads(r[4]) for k, r in TR.items() if k[0] == 'Never leave 40–74 yards' and r[3] == 'count')
     d['PEN'] = next(json.loads(r[4]) for k, r in RW.items() if k[0] == 'Carry by 15, or lay back by 15' and r[3] == 'count')
