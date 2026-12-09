@@ -334,7 +334,7 @@ vs += card('Rickie against Scottie · 2026 PGA TOUR, the same engine', tbl(['', 
 vs += card('The read', bd(f"<b>{shots(GAP)} a round apart</b> against the field: Scottie {shots(YS['vsm'])} a round better than the field, Rickie {shots(XS['vsm'])}.") + bd(f"<b>On the green Rickie is level or ahead</b>: {XS['in6']}% from 6 feet and in to {YS['in6']}%, long putts left close {XS['l24']}% to {YS['l24']}%.") + bd(f"<b>The gap is before the green</b>: {fr(YS['gir'])} greens a round to {fr(XS['gir'])}, {fr(YS['bird'])} birdies a round to {fr(XS['bird'])}.") + bd(f"<b>And the double</b>: Scottie {ev(YS['dbl'])}, Rickie {ev(XS['dbl'])}."), 1)
 vs += '</div>'
 S.append(paper(19, 'Rickie vs Scottie', '— The comparison · Rickie Fowler against Scottie Scheffler', 'Level on the green.<br>Two shots before it.', 'One engine, two seasons', vs,
- f'Both seasons graded from ShotLink by the same engine against the {EDITION}: Scheffler {YS["nev"]} events, {YS["allr"]} rounds (through the TOUR Championship; his Hero win not added); Fowler {XS["nev"]} events, {XS["allr"]} rounds, the Hero included. Tour = the 36-event study.'))
+ f'Both seasons graded from ShotLink by the same engine against the {EDITION}: Scheffler {YS["nev"]} events, {YS["allr"]} rounds (through the TOUR Championship, and his Hero win); Fowler {XS["nev"]} events, {XS["allr"]} rounds, the Hero included for both. Tour = the 36-event study.'))
 # 20 WHERE THE TWO SHOTS GO
 BADK = [('tee out of play', 'Tee shot out of play'), ('approach 160 in off green', 'Approach from 160 in, missed green'), ('short game off green', 'Chip or pitch, missed green'), ('short putt', 'Putt from 6 ft and in, missed'), ('three-putt', 'Three-putt')]
 per10 = lambda v: str(round(10 * v))
