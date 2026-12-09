@@ -13,7 +13,6 @@
 # Recipe: convert_player.js → teedist_pga.py → BAG=bag.json forrest/grade_bag.js csv <tour csv> out 142 yd → clutch.py → scheffler_rpm.js
 #   → forrest/teeclubs.js csv bag.json → this → race.js → fit → Handcraft Gate.
 import json, re, statistics as St, os, sys, subprocess
-from fractions import Fraction
 HERE = os.path.dirname(os.path.abspath(__file__)); SE = '/home/user/rc-greenlight/research/season-2026'
 sys.path.insert(0, HERE); import sotg_data as D
 SPR = '/tmp/claude-0/s/393309832847/scratchpad/'
@@ -32,29 +31,8 @@ head = src[:src.index('<section')].replace('Kiril Engeli Poretti', 'Rickie Fowle
 head = re.sub(r'<title>.*?</title>', '<title>Rickie Fowler · State of the Game · for Butch Harmon</title>', head, flags=re.S)
 exec(open(SE + '/cam-smith/_helpers.py').read())
 EDITION = '2027 House Rules'
-# ---- plain numbers: no decimals anywhere a reader sees
-FR = [(0, ''), (Fraction(1, 4), '¼'), (Fraction(1, 3), '⅓'), (Fraction(1, 2), '½'), (Fraction(2, 3), '⅔'), (Fraction(3, 4), '¾'), (1, '')]
-def fr(x):
-    """x to the nearest whole, quarter, third, half: 2.43 → 2½, 0.31 → ⅓, 14.28 → 14¼ (whole numbers from 10 up)."""
-    x = abs(x)
-    if x >= 10: return str(round(x))
-    w = int(x); f = x - w; best = min(FR, key=lambda p: abs(float(p[0]) - f))
-    if best[0] == 1: w, best = w + 1, (0, '')
-    return (str(w) if w else ('' if best[1] else '0')) + best[1]
-def shots(x):
-    """strokes in words: half a shot, a third of a shot, 1 shot, 1½ shots, 2 shots."""
-    f = fr(x)
-    return {'½': 'half a shot', '⅓': 'a third of a shot', '¼': 'a quarter of a shot', '⅔': 'two-thirds of a shot', '¾': 'three-quarters of a shot', '1': '1 shot', '0': 'level'}.get(f, f + ' shots')
-def sh(x):
-    """signed strokes: +1½, −7, level."""
-    s = fr(x); return 'level' if s == '0' else ('+' if x > 0 else '−') + s
-def ev(x):
-    """something that happens less than once a round: one every N rounds (N to the nearest half)."""
-    if x >= .67: return f'{round(10 * x)} every 10 rounds'
-    n = round(2 / x) / 2; s = str(int(n)) if n == int(n) else (str(int(n)) + '½' if int(n) else '½')
-    return 'every round' if n == 1 else f'one every {s} rounds'
-def rnd(x): return f'{fr(x)} a round' if x >= .9 else ev(x)
-def ten(a, b): return f'{round(10 * a / b)} in 10'
+# ---- plain numbers: no decimals anywhere a reader sees (the one source: rc-greenlight research/season-2026/players/plain.py)
+sys.path.insert(0, SE + '/players'); from plain import fr, shots, sh, ev, rnd, ten, no_decimals
 PCT = lambda v: f'{v:.0f}%'
 # ---- the counts
 R_IN6, T_IN6, R_36, T_36 = X['IN6'], X['T_IN6'], X['I36'], X['T_I36']
@@ -404,8 +382,7 @@ S.append(gp)
 S = [re.sub(r'data-screen-label="\d+"', f'data-screen-label="{i+1:02d}"', x, count=1) for i, x in enumerate(S)]
 html = head + '\n\n'.join(S) + '\n\n</deck-stage>\n</body>\n</html>\n'
 # no decimals on the slides: strip tags/scripts/styles and look for a digit.digit in what a reader sees (slides 1–2, 8–22; the primer is shared)
-vis = re.sub(r'<(script|style)[^>]*>.*?</\1>', ' ', '\n'.join(S[:2] + S[7:]), flags=re.S); vis = re.sub(r'<[^>]+>', ' ', vis)
-DEC = sorted(set(re.findall(r'\d\.\d', vis))); assert not DEC, DEC
+no_decimals(S[:2] + S[7:])
 open(OUT, 'w').write(html)
 print('ok', len(S), 'slides', dict(worst=round(WORST, 2), wvo=round(WVO, 2), vsm=round(VSM, 2), vs1=round(VS1, 2), vs2=round(VS2, 2), leads=LEADS, gap=round(GAP, 2), nn1=NNG[1], nn2=NNG[2], badlie=BADLIE))
 subprocess.run(["node", "/home/user/rc-greenlight/research/season-2026/players/race.js", OUT], check=True)
