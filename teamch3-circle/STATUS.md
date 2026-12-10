@@ -295,3 +295,10 @@ Reusable 8.5 x 11 gift card in `gift-cards/` (template, fonts, logos, render scr
 - Builder: teamflo-games/workouts/build_workout.py (add more sessions to SESSIONS).
 - Welcome post 37341676 rewritten: "Welcome To TeamFLO · Opening Day January 5, 2027" (Tuesday), Opening Day cover (brand/instagram/TeamCH3 TeamFLO Opening Day cover 2000x1125.jpg), coaches per the Floridian page, pinned, truncation off, signed Claude.
 - Dec 10: Ryan is TeamFLO Head Coach (not Claude). Welcome post, website copy and profile updated.
+
+## Dec 10 2026: TeamFLO 2027 season cards (84), awaiting Ryan's review
+- Tue/Wed/Thu/Fri, Jan 5 to May 28 2027, no breaks. 21 weeks; phases Foundation (wk 1-7), Build (8-14), Compete (15-21).
+  Tue Long Game (driving, approach, wedges, course game) · Wed workout + 4 games (2 Harmon Course = short par 3, 2 Championship Course)
+  Thu Short Game (chipping, bunker + pitching, putting, course game) · Fri Round Defense 9-11 filmed live (defend a recent round), Game Planning, Swing + Game Touch-ups.
+- Source: teamflo-games/season/content.py + build_season.py. PDFs: teamflo-games/pdf/TeamFLO Season 2027/ (Week NN folders, index.json, combined review PDF).
+- After review: post daily in TeamFLO basecamp (pin today's, unpin yesterday's: Ryan approved Dec 10) + image to @teamflogolf via Buffer (channel 6b1af9825ead0a865d87288b, org 5a064ffacfb44bdb2804b8b7).

@@ -1,0 +1,590 @@
+[
+ {
+  "date": "2027-01-05",
+  "week": 1,
+  "day": "Tue",
+  "title": "Long Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 01/2027-01-05 Tue - TeamFLO Long Game.pdf"
+ },
+ {
+  "date": "2027-01-06",
+  "week": 1,
+  "day": "Wed",
+  "title": "Course Games",
+  "pdf": "pdf/TeamFLO Season 2027/Week 01/2027-01-06 Wed - TeamFLO Course Games.pdf"
+ },
+ {
+  "date": "2027-01-07",
+  "week": 1,
+  "day": "Thu",
+  "title": "Short Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 01/2027-01-07 Thu - TeamFLO Short Game.pdf"
+ },
+ {
+  "date": "2027-01-08",
+  "week": 1,
+  "day": "Fri",
+  "title": "Round Defense",
+  "pdf": "pdf/TeamFLO Season 2027/Week 01/2027-01-08 Fri - TeamFLO Round Defense.pdf"
+ },
+ {
+  "date": "2027-01-12",
+  "week": 2,
+  "day": "Tue",
+  "title": "Long Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 02/2027-01-12 Tue - TeamFLO Long Game.pdf"
+ },
+ {
+  "date": "2027-01-13",
+  "week": 2,
+  "day": "Wed",
+  "title": "Course Games",
+  "pdf": "pdf/TeamFLO Season 2027/Week 02/2027-01-13 Wed - TeamFLO Course Games.pdf"
+ },
+ {
+  "date": "2027-01-14",
+  "week": 2,
+  "day": "Thu",
+  "title": "Short Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 02/2027-01-14 Thu - TeamFLO Short Game.pdf"
+ },
+ {
+  "date": "2027-01-15",
+  "week": 2,
+  "day": "Fri",
+  "title": "Round Defense",
+  "pdf": "pdf/TeamFLO Season 2027/Week 02/2027-01-15 Fri - TeamFLO Round Defense.pdf"
+ },
+ {
+  "date": "2027-01-19",
+  "week": 3,
+  "day": "Tue",
+  "title": "Long Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 03/2027-01-19 Tue - TeamFLO Long Game.pdf"
+ },
+ {
+  "date": "2027-01-20",
+  "week": 3,
+  "day": "Wed",
+  "title": "Course Games",
+  "pdf": "pdf/TeamFLO Season 2027/Week 03/2027-01-20 Wed - TeamFLO Course Games.pdf"
+ },
+ {
+  "date": "2027-01-21",
+  "week": 3,
+  "day": "Thu",
+  "title": "Short Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 03/2027-01-21 Thu - TeamFLO Short Game.pdf"
+ },
+ {
+  "date": "2027-01-22",
+  "week": 3,
+  "day": "Fri",
+  "title": "Round Defense",
+  "pdf": "pdf/TeamFLO Season 2027/Week 03/2027-01-22 Fri - TeamFLO Round Defense.pdf"
+ },
+ {
+  "date": "2027-01-26",
+  "week": 4,
+  "day": "Tue",
+  "title": "Long Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 04/2027-01-26 Tue - TeamFLO Long Game.pdf"
+ },
+ {
+  "date": "2027-01-27",
+  "week": 4,
+  "day": "Wed",
+  "title": "Course Games",
+  "pdf": "pdf/TeamFLO Season 2027/Week 04/2027-01-27 Wed - TeamFLO Course Games.pdf"
+ },
+ {
+  "date": "2027-01-28",
+  "week": 4,
+  "day": "Thu",
+  "title": "Short Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 04/2027-01-28 Thu - TeamFLO Short Game.pdf"
+ },
+ {
+  "date": "2027-01-29",
+  "week": 4,
+  "day": "Fri",
+  "title": "Round Defense",
+  "pdf": "pdf/TeamFLO Season 2027/Week 04/2027-01-29 Fri - TeamFLO Round Defense.pdf"
+ },
+ {
+  "date": "2027-02-02",
+  "week": 5,
+  "day": "Tue",
+  "title": "Long Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 05/2027-02-02 Tue - TeamFLO Long Game.pdf"
+ },
+ {
+  "date": "2027-02-03",
+  "week": 5,
+  "day": "Wed",
+  "title": "Course Games",
+  "pdf": "pdf/TeamFLO Season 2027/Week 05/2027-02-03 Wed - TeamFLO Course Games.pdf"
+ },
+ {
+  "date": "2027-02-04",
+  "week": 5,
+  "day": "Thu",
+  "title": "Short Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 05/2027-02-04 Thu - TeamFLO Short Game.pdf"
+ },
+ {
+  "date": "2027-02-05",
+  "week": 5,
+  "day": "Fri",
+  "title": "Round Defense",
+  "pdf": "pdf/TeamFLO Season 2027/Week 05/2027-02-05 Fri - TeamFLO Round Defense.pdf"
+ },
+ {
+  "date": "2027-02-09",
+  "week": 6,
+  "day": "Tue",
+  "title": "Long Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 06/2027-02-09 Tue - TeamFLO Long Game.pdf"
+ },
+ {
+  "date": "2027-02-10",
+  "week": 6,
+  "day": "Wed",
+  "title": "Course Games",
+  "pdf": "pdf/TeamFLO Season 2027/Week 06/2027-02-10 Wed - TeamFLO Course Games.pdf"
+ },
+ {
+  "date": "2027-02-11",
+  "week": 6,
+  "day": "Thu",
+  "title": "Short Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 06/2027-02-11 Thu - TeamFLO Short Game.pdf"
+ },
+ {
+  "date": "2027-02-12",
+  "week": 6,
+  "day": "Fri",
+  "title": "Round Defense",
+  "pdf": "pdf/TeamFLO Season 2027/Week 06/2027-02-12 Fri - TeamFLO Round Defense.pdf"
+ },
+ {
+  "date": "2027-02-16",
+  "week": 7,
+  "day": "Tue",
+  "title": "Long Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 07/2027-02-16 Tue - TeamFLO Long Game.pdf"
+ },
+ {
+  "date": "2027-02-17",
+  "week": 7,
+  "day": "Wed",
+  "title": "Course Games",
+  "pdf": "pdf/TeamFLO Season 2027/Week 07/2027-02-17 Wed - TeamFLO Course Games.pdf"
+ },
+ {
+  "date": "2027-02-18",
+  "week": 7,
+  "day": "Thu",
+  "title": "Short Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 07/2027-02-18 Thu - TeamFLO Short Game.pdf"
+ },
+ {
+  "date": "2027-02-19",
+  "week": 7,
+  "day": "Fri",
+  "title": "Round Defense",
+  "pdf": "pdf/TeamFLO Season 2027/Week 07/2027-02-19 Fri - TeamFLO Round Defense.pdf"
+ },
+ {
+  "date": "2027-02-23",
+  "week": 8,
+  "day": "Tue",
+  "title": "Long Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 08/2027-02-23 Tue - TeamFLO Long Game.pdf"
+ },
+ {
+  "date": "2027-02-24",
+  "week": 8,
+  "day": "Wed",
+  "title": "Course Games",
+  "pdf": "pdf/TeamFLO Season 2027/Week 08/2027-02-24 Wed - TeamFLO Course Games.pdf"
+ },
+ {
+  "date": "2027-02-25",
+  "week": 8,
+  "day": "Thu",
+  "title": "Short Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 08/2027-02-25 Thu - TeamFLO Short Game.pdf"
+ },
+ {
+  "date": "2027-02-26",
+  "week": 8,
+  "day": "Fri",
+  "title": "Round Defense",
+  "pdf": "pdf/TeamFLO Season 2027/Week 08/2027-02-26 Fri - TeamFLO Round Defense.pdf"
+ },
+ {
+  "date": "2027-03-02",
+  "week": 9,
+  "day": "Tue",
+  "title": "Long Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 09/2027-03-02 Tue - TeamFLO Long Game.pdf"
+ },
+ {
+  "date": "2027-03-03",
+  "week": 9,
+  "day": "Wed",
+  "title": "Course Games",
+  "pdf": "pdf/TeamFLO Season 2027/Week 09/2027-03-03 Wed - TeamFLO Course Games.pdf"
+ },
+ {
+  "date": "2027-03-04",
+  "week": 9,
+  "day": "Thu",
+  "title": "Short Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 09/2027-03-04 Thu - TeamFLO Short Game.pdf"
+ },
+ {
+  "date": "2027-03-05",
+  "week": 9,
+  "day": "Fri",
+  "title": "Round Defense",
+  "pdf": "pdf/TeamFLO Season 2027/Week 09/2027-03-05 Fri - TeamFLO Round Defense.pdf"
+ },
+ {
+  "date": "2027-03-09",
+  "week": 10,
+  "day": "Tue",
+  "title": "Long Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 10/2027-03-09 Tue - TeamFLO Long Game.pdf"
+ },
+ {
+  "date": "2027-03-10",
+  "week": 10,
+  "day": "Wed",
+  "title": "Course Games",
+  "pdf": "pdf/TeamFLO Season 2027/Week 10/2027-03-10 Wed - TeamFLO Course Games.pdf"
+ },
+ {
+  "date": "2027-03-11",
+  "week": 10,
+  "day": "Thu",
+  "title": "Short Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 10/2027-03-11 Thu - TeamFLO Short Game.pdf"
+ },
+ {
+  "date": "2027-03-12",
+  "week": 10,
+  "day": "Fri",
+  "title": "Round Defense",
+  "pdf": "pdf/TeamFLO Season 2027/Week 10/2027-03-12 Fri - TeamFLO Round Defense.pdf"
+ },
+ {
+  "date": "2027-03-16",
+  "week": 11,
+  "day": "Tue",
+  "title": "Long Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 11/2027-03-16 Tue - TeamFLO Long Game.pdf"
+ },
+ {
+  "date": "2027-03-17",
+  "week": 11,
+  "day": "Wed",
+  "title": "Course Games",
+  "pdf": "pdf/TeamFLO Season 2027/Week 11/2027-03-17 Wed - TeamFLO Course Games.pdf"
+ },
+ {
+  "date": "2027-03-18",
+  "week": 11,
+  "day": "Thu",
+  "title": "Short Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 11/2027-03-18 Thu - TeamFLO Short Game.pdf"
+ },
+ {
+  "date": "2027-03-19",
+  "week": 11,
+  "day": "Fri",
+  "title": "Round Defense",
+  "pdf": "pdf/TeamFLO Season 2027/Week 11/2027-03-19 Fri - TeamFLO Round Defense.pdf"
+ },
+ {
+  "date": "2027-03-23",
+  "week": 12,
+  "day": "Tue",
+  "title": "Long Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 12/2027-03-23 Tue - TeamFLO Long Game.pdf"
+ },
+ {
+  "date": "2027-03-24",
+  "week": 12,
+  "day": "Wed",
+  "title": "Course Games",
+  "pdf": "pdf/TeamFLO Season 2027/Week 12/2027-03-24 Wed - TeamFLO Course Games.pdf"
+ },
+ {
+  "date": "2027-03-25",
+  "week": 12,
+  "day": "Thu",
+  "title": "Short Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 12/2027-03-25 Thu - TeamFLO Short Game.pdf"
+ },
+ {
+  "date": "2027-03-26",
+  "week": 12,
+  "day": "Fri",
+  "title": "Round Defense",
+  "pdf": "pdf/TeamFLO Season 2027/Week 12/2027-03-26 Fri - TeamFLO Round Defense.pdf"
+ },
+ {
+  "date": "2027-03-30",
+  "week": 13,
+  "day": "Tue",
+  "title": "Long Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 13/2027-03-30 Tue - TeamFLO Long Game.pdf"
+ },
+ {
+  "date": "2027-03-31",
+  "week": 13,
+  "day": "Wed",
+  "title": "Course Games",
+  "pdf": "pdf/TeamFLO Season 2027/Week 13/2027-03-31 Wed - TeamFLO Course Games.pdf"
+ },
+ {
+  "date": "2027-04-01",
+  "week": 13,
+  "day": "Thu",
+  "title": "Short Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 13/2027-04-01 Thu - TeamFLO Short Game.pdf"
+ },
+ {
+  "date": "2027-04-02",
+  "week": 13,
+  "day": "Fri",
+  "title": "Round Defense",
+  "pdf": "pdf/TeamFLO Season 2027/Week 13/2027-04-02 Fri - TeamFLO Round Defense.pdf"
+ },
+ {
+  "date": "2027-04-06",
+  "week": 14,
+  "day": "Tue",
+  "title": "Long Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 14/2027-04-06 Tue - TeamFLO Long Game.pdf"
+ },
+ {
+  "date": "2027-04-07",
+  "week": 14,
+  "day": "Wed",
+  "title": "Course Games",
+  "pdf": "pdf/TeamFLO Season 2027/Week 14/2027-04-07 Wed - TeamFLO Course Games.pdf"
+ },
+ {
+  "date": "2027-04-08",
+  "week": 14,
+  "day": "Thu",
+  "title": "Short Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 14/2027-04-08 Thu - TeamFLO Short Game.pdf"
+ },
+ {
+  "date": "2027-04-09",
+  "week": 14,
+  "day": "Fri",
+  "title": "Round Defense",
+  "pdf": "pdf/TeamFLO Season 2027/Week 14/2027-04-09 Fri - TeamFLO Round Defense.pdf"
+ },
+ {
+  "date": "2027-04-13",
+  "week": 15,
+  "day": "Tue",
+  "title": "Long Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 15/2027-04-13 Tue - TeamFLO Long Game.pdf"
+ },
+ {
+  "date": "2027-04-14",
+  "week": 15,
+  "day": "Wed",
+  "title": "Course Games",
+  "pdf": "pdf/TeamFLO Season 2027/Week 15/2027-04-14 Wed - TeamFLO Course Games.pdf"
+ },
+ {
+  "date": "2027-04-15",
+  "week": 15,
+  "day": "Thu",
+  "title": "Short Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 15/2027-04-15 Thu - TeamFLO Short Game.pdf"
+ },
+ {
+  "date": "2027-04-16",
+  "week": 15,
+  "day": "Fri",
+  "title": "Round Defense",
+  "pdf": "pdf/TeamFLO Season 2027/Week 15/2027-04-16 Fri - TeamFLO Round Defense.pdf"
+ },
+ {
+  "date": "2027-04-20",
+  "week": 16,
+  "day": "Tue",
+  "title": "Long Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 16/2027-04-20 Tue - TeamFLO Long Game.pdf"
+ },
+ {
+  "date": "2027-04-21",
+  "week": 16,
+  "day": "Wed",
+  "title": "Course Games",
+  "pdf": "pdf/TeamFLO Season 2027/Week 16/2027-04-21 Wed - TeamFLO Course Games.pdf"
+ },
+ {
+  "date": "2027-04-22",
+  "week": 16,
+  "day": "Thu",
+  "title": "Short Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 16/2027-04-22 Thu - TeamFLO Short Game.pdf"
+ },
+ {
+  "date": "2027-04-23",
+  "week": 16,
+  "day": "Fri",
+  "title": "Round Defense",
+  "pdf": "pdf/TeamFLO Season 2027/Week 16/2027-04-23 Fri - TeamFLO Round Defense.pdf"
+ },
+ {
+  "date": "2027-04-27",
+  "week": 17,
+  "day": "Tue",
+  "title": "Long Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 17/2027-04-27 Tue - TeamFLO Long Game.pdf"
+ },
+ {
+  "date": "2027-04-28",
+  "week": 17,
+  "day": "Wed",
+  "title": "Course Games",
+  "pdf": "pdf/TeamFLO Season 2027/Week 17/2027-04-28 Wed - TeamFLO Course Games.pdf"
+ },
+ {
+  "date": "2027-04-29",
+  "week": 17,
+  "day": "Thu",
+  "title": "Short Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 17/2027-04-29 Thu - TeamFLO Short Game.pdf"
+ },
+ {
+  "date": "2027-04-30",
+  "week": 17,
+  "day": "Fri",
+  "title": "Round Defense",
+  "pdf": "pdf/TeamFLO Season 2027/Week 17/2027-04-30 Fri - TeamFLO Round Defense.pdf"
+ },
+ {
+  "date": "2027-05-04",
+  "week": 18,
+  "day": "Tue",
+  "title": "Long Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 18/2027-05-04 Tue - TeamFLO Long Game.pdf"
+ },
+ {
+  "date": "2027-05-05",
+  "week": 18,
+  "day": "Wed",
+  "title": "Course Games",
+  "pdf": "pdf/TeamFLO Season 2027/Week 18/2027-05-05 Wed - TeamFLO Course Games.pdf"
+ },
+ {
+  "date": "2027-05-06",
+  "week": 18,
+  "day": "Thu",
+  "title": "Short Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 18/2027-05-06 Thu - TeamFLO Short Game.pdf"
+ },
+ {
+  "date": "2027-05-07",
+  "week": 18,
+  "day": "Fri",
+  "title": "Round Defense",
+  "pdf": "pdf/TeamFLO Season 2027/Week 18/2027-05-07 Fri - TeamFLO Round Defense.pdf"
+ },
+ {
+  "date": "2027-05-11",
+  "week": 19,
+  "day": "Tue",
+  "title": "Long Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 19/2027-05-11 Tue - TeamFLO Long Game.pdf"
+ },
+ {
+  "date": "2027-05-12",
+  "week": 19,
+  "day": "Wed",
+  "title": "Course Games",
+  "pdf": "pdf/TeamFLO Season 2027/Week 19/2027-05-12 Wed - TeamFLO Course Games.pdf"
+ },
+ {
+  "date": "2027-05-13",
+  "week": 19,
+  "day": "Thu",
+  "title": "Short Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 19/2027-05-13 Thu - TeamFLO Short Game.pdf"
+ },
+ {
+  "date": "2027-05-14",
+  "week": 19,
+  "day": "Fri",
+  "title": "Round Defense",
+  "pdf": "pdf/TeamFLO Season 2027/Week 19/2027-05-14 Fri - TeamFLO Round Defense.pdf"
+ },
+ {
+  "date": "2027-05-18",
+  "week": 20,
+  "day": "Tue",
+  "title": "Long Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 20/2027-05-18 Tue - TeamFLO Long Game.pdf"
+ },
+ {
+  "date": "2027-05-19",
+  "week": 20,
+  "day": "Wed",
+  "title": "Course Games",
+  "pdf": "pdf/TeamFLO Season 2027/Week 20/2027-05-19 Wed - TeamFLO Course Games.pdf"
+ },
+ {
+  "date": "2027-05-20",
+  "week": 20,
+  "day": "Thu",
+  "title": "Short Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 20/2027-05-20 Thu - TeamFLO Short Game.pdf"
+ },
+ {
+  "date": "2027-05-21",
+  "week": 20,
+  "day": "Fri",
+  "title": "Round Defense",
+  "pdf": "pdf/TeamFLO Season 2027/Week 20/2027-05-21 Fri - TeamFLO Round Defense.pdf"
+ },
+ {
+  "date": "2027-05-25",
+  "week": 21,
+  "day": "Tue",
+  "title": "Long Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 21/2027-05-25 Tue - TeamFLO Long Game.pdf"
+ },
+ {
+  "date": "2027-05-26",
+  "week": 21,
+  "day": "Wed",
+  "title": "Course Games",
+  "pdf": "pdf/TeamFLO Season 2027/Week 21/2027-05-26 Wed - TeamFLO Course Games.pdf"
+ },
+ {
+  "date": "2027-05-27",
+  "week": 21,
+  "day": "Thu",
+  "title": "Short Game",
+  "pdf": "pdf/TeamFLO Season 2027/Week 21/2027-05-27 Thu - TeamFLO Short Game.pdf"
+ },
+ {
+  "date": "2027-05-28",
+  "week": 21,
+  "day": "Fri",
+  "title": "Round Defense",
+  "pdf": "pdf/TeamFLO Season 2027/Week 21/2027-05-28 Fri - TeamFLO Round Defense.pdf"
+ }
+]
