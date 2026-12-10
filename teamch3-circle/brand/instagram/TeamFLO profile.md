@@ -25,7 +25,7 @@ TeamFLO is the daily training team at the Butch Harmon Floridian in Palm City, F
 
 TeamFLO is the daily training team at the Butch Harmon Floridian in Palm City, Florida. Over 15 years, the culture built here has been behind 8 Major championships and more than 68 tour wins, with players like Cameron Smith and Dustin Johnson.
 
-Everything is a competition. TeamFLO players train every day on pre-designed practice programming. They play and practice alongside competitive players, and they learn from PGA Tour players and coaches. Each tournament gets a game plan before it and a review after it. Juniors and college transfers also get college placement and recruiting education. Most of all, TeamFLO is a place to call home.
+Everything is a competition. TeamFLO players train every day on pre-designed practice programming. They play and practice alongside competitive players, and they learn from PGA Tour and DP World Tour players and coaches. Each tournament gets a game plan before it and a review after it. Juniors and college transfers also get college placement and recruiting education. Most of all, TeamFLO is a place to call home.
 
 ### The coaches
 

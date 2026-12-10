@@ -18,7 +18,7 @@ Everything is a competition. TeamFLO players are chosen athletes, discovered and
 - Pre-designed daily practice programming
 - Regular play and practice with competitive players
 - Tournament game plans before you play and reviews after
-- Coaching from PGA Tour players and coaches
+- Coaching from PGA Tour and DP World Tour players and coaches
 - College placement and recruiting education for juniors and transfers
 - Membership in TeamCH3, our online community with the CH3 Dubai and CH3 Thailand academy teams
 - A place to call home
