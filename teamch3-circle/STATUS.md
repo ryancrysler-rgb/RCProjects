@@ -302,3 +302,9 @@ Reusable 8.5 x 11 gift card in `gift-cards/` (template, fonts, logos, render scr
   Thu Short Game (chipping, bunker + pitching, putting, course game) · Fri Round Defense 9-11 filmed live (defend a recent round), Game Planning, Swing + Game Touch-ups.
 - Source: teamflo-games/season/content.py + build_season.py. PDFs: teamflo-games/pdf/TeamFLO Season 2027/ (Week NN folders, index.json, combined review PDF).
 - After review: post daily in TeamFLO basecamp (pin today's, unpin yesterday's: Ryan approved Dec 10) + image to @teamflogolf via Buffer (channel 6b1af9825ead0a865d87288b, org 5a064ffacfb44bdb2804b8b7).
+
+## Dec 10 2026: Gate rule (Ryan) applied to all TeamFLO sessions
+- Tuesday range tasks: 5 balls, 5 of 5, any miss = redo workout + start over. Thursday range tasks: 10 balls, 9 of 10, second miss = start over.
+- Phases tighten the target, not the count. Wednesday games are gates too (count games 5 of 5; miss the target = workout + replay the game).
+- Heart Rate Session 1 card rebuilt (5 of 5, 10 of 10) and post 39237996 updated: PDF https://assets-v2.circle.so/42858kuwqe90ghozz6jqbut4d1ga · image https://assets-v2.circle.so/ybghkkxl9f6qun9jbpk8ej3cfi5f · re-pinned.
+- Instagram: all 84 @teamflogolf recap posts done (season/instagram/out, captions.md, ig_content_weeks.py). Times approved: Circle 6:00am ET, Instagram 7:00am ET. Scheduling waits on Ryan's go.

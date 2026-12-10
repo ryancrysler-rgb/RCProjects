@@ -190,16 +190,16 @@ def G(name, text, wins):
 
 HARMON = [  # Harmon Course: the short par 3 course
   G('Par-3 Pressure', 'Play 6 holes, one ball, full routine on every shot.', ['2 over or better.', '1 over or better.', 'Even par or better.']),
-  G('Pin Hunter', 'Play 9 holes. 1 point for every green, 2 for inside 10 feet.', ['12 points.', '14 points.', '16 points.']),
+  G('Pin Hunter', 'Play 5 holes, one ball, full routine. Hit every green.', ['5 of 5 greens.', '5 of 5 greens, inside 30 feet.', '5 of 5 greens, inside 20 feet.']),
   G('Worst Ball', 'Play 6 holes hitting two balls every shot. Play the worse one.', ['6 over or better.', '4 over or better.', '3 over or better.']),
   G('One Club', 'Play 6 holes with one club and your putter.', ['4 over or better.', '3 over or better.', '2 over or better.']),
   G('Match Play', 'A 6-hole match against a teammate.', ['Win or halve.', 'Win the match.', 'Win 2 up or better.']),
-  G('Up-and-Down Only', 'Play 6 holes. Miss every green on purpose, then get up and down.', ['3 of 6.', '4 of 6.', '5 of 6.']),
+  G('Up-and-Down Only', 'Play 5 holes. Miss every green on purpose, then get up and down.', ['5 of 5 from the fringe.', '5 of 5 from the rough.', '5 of 5 short-sided.']),
   G('Bogey Out', 'Start with 6 points. Lose 1 for every bogey or worse, gain 1 for every birdie. 9 holes.', ['Finish on 3 or more.', 'Finish on 4 or more.', 'Finish on 6 or more.']),
   G('Partner Picks', 'Play 6 holes. Your partner picks your tee and your club on every hole.', ['3 over or better.', '2 over or better.', '1 over or better.']),
 ]
 CHAMP = [  # Championship Course
-  G('Fairways and Greens', 'Play 6 holes. 1 point for every fairway and every green.', ['7 points.', '8 points.', '9 points.']),
+  G('Fairways and Greens', 'Play 5 holes, one ball, full routine. Count fairways and greens.', ['5 of 5 tee shots in play.', '5 of 5 fairways.', '5 of 5 fairways and 5 of 5 greens.']),
   G('Par-5 Attack', 'Play every par 5 on the course, one ball, a full plan for each.', ['Even par or better.', '1 under or better.', '2 under or better.']),
   G('Stableford 9', 'Play 9 holes. Bogey 1 point, par 2, birdie 3, eagle 4.', ['14 points.', '16 points.', '18 points.']),
   G('No Driver', 'Play 6 holes without your driver.', ['3 over or better.', '2 over or better.', '1 over or better.']),

@@ -115,7 +115,7 @@ def wed(d, wk, ph, w):
     for i, (k, course, g) in enumerate(gs, 1):
         o.append(f'<div class="gm"><span class="chip {k}">Game {i} · {e(course)}</span><div class="tn">{e(g["game"])}</div><div class="tx">{e(g["text"])}</div>'
                  f'<div class="pf"><div class="ok"><em>To win</em>{e(g["wins"][ph])}</div><div class="ck"><em>Score</em><i></i></div></div></div>')
-    o.append('</div><div class="intro" style="margin-top:10px">Lose your game? Do the workout again before you leave. Post your result in the TeamFLO basecamp.</div>')
+    o.append('</div><div class="intro" style="margin-top:10px">Every game is a gate. Miss the target and you start the game over: do the workout again, then replay it from the first hole. Post your result in the TeamFLO basecamp.</div>')
     o.append(foot(ADVICE[(wk + 4) % 21], 'Wednesday · Course games')); return ''.join(o)
 
 def fri(d, wk, ph):
