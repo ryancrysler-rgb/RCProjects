@@ -288,3 +288,8 @@ Reusable 8.5 x 11 gift card in `gift-cards/` (template, fonts, logos, render scr
 - TeamFLO header card tile: head snippet **v3.15** points the TeamFLO logo to https://assets-v2.circle.so/h7jpazzedv44x1e849dtmkyx4bzh (navy text, transparent, stacked).
   **Done: v3.15 pasted** (Ryan, Dec 10); the new TeamFLO logo shows in the header card. Code snippets now live under Website in the left sidebar (ch3.circle.so/settings/code_snippets).
 - A TeamFLO space cover (1960x400) is uploaded but NOT applied (cover signed_id eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCTjhqZVEwPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--2dc140c4e9a73278adef4cc240f6a27a69d786e4). Use it only if Ryan wants a space cover.
+
+## Dec 10 2026: Heart Rate Session 1 posted to TeamFLO
+- Post 39237996 in TeamFLO (pinned, truncation off, topics Practice plans + Pressure & mental game): https://ch3.circle.so/c/teamflo/new-session-heart-rate-session-1
+- PDF https://assets-v2.circle.so/04r9kng4xjxzpizovkjljyv3iwhl · card image https://assets-v2.circle.so/3lojkpobw106i1msinxg9pbfl8zl
+- Builder: teamflo-games/workouts/build_workout.py (add more sessions to SESSIONS).
