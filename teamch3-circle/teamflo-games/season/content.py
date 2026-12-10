@@ -39,6 +39,7 @@ def T(name, text, wins, fail=AGAIN):
 
 # ---------- TUESDAY: long game ----------
 # Gate rule: 5 balls, 5 of 5. Any miss starts the task over. Phases tighten the target, never the count.
+CF = 'Miss a green or go over par: do the workout again and replay from the first hole.'
 TUE_FAIL = 'Any miss starts it over: repeat the workout, then go again from ball 1.'
 TUE = [
   ('Driving', [
@@ -91,19 +92,19 @@ TUE = [
   ]),
   ('Course game', [
     T('Close It Out', 'Play the closing hole on the Harmon Course with your full routine. One ball. No mulligans.',
-      ['Par or better.', 'Par or better, two times in a row.', 'Birdie.'], 'Do the workout again and replay the hole.'),
+      ['Green hit, par or better.', 'Green hit, par or better, two times in a row.', 'Green hit, birdie.'], CF),
     T('Two-Hole Match', 'Play holes 1 and 2 on the Harmon Course against a teammate, match play.',
-      ['Win or halve the match.', 'Win the match.', 'Win the match 2 up.'], 'The loser does the workout again.'),
+      ['Both greens, par or better, win or halve.', 'Both greens, par or better, win the match.', 'Both greens, win 2 up.'], CF),
     T('Par-3 Pressure', 'Play 3 holes on the Harmon Course, one ball each.',
-      ['1 over or better.', 'Even par or better.', '1 under or better.'], 'Do the workout again and replay all 3.'),
-    T('Fairways and Greens', 'Play the first 2 holes of the Championship Course. Count fairways and greens.',
-      ['4 of 4.', '4 of 4, par on both.', '4 of 4, one birdie.'], 'Do the workout again and replay both holes.'),
+      ['Every green, even par or better.', 'Every green, 1 under or better.', 'Every green, 2 under or better.'], CF),
+    T('Fairways and Greens', 'Play the first 2 holes of the Championship Course.',
+      ['Both fairways, both greens, even par.', 'Both fairways, both greens inside 25 feet, even par.', 'Both fairways, both greens, 1 under or better.'], CF),
     T('Strike 5', 'Run to Harmon #5 and play it with one ball.',
-      ['Par or better.', 'Par or better, one putt.', 'Birdie.'], 'Do the workout again and replay it.'),
+      ['Green hit, par or better.', 'Green hit inside 25 feet, par or better.', 'Green hit, birdie.'], CF),
     T('Worst Ball', 'Play 2 holes on the Harmon Course worst-ball: hit two of every shot and play the worse one.',
-      ['Bogey or better on both.', 'Par on one of the two.', 'Par on both.'], 'Do the workout again and replay both holes.'),
+      ['Worse ball on both greens, par on both.', 'Worse ball on both greens inside 30 feet, par on both.', 'Worse ball on both greens, 1 under or better.'], CF),
     T('Score to Beat', 'Play 3 Harmon holes. Beat the score your coach posts before you start.',
-      ['Tie or beat the score.', 'Beat the score.', 'Beat it by 2.'], 'Do the workout again and replay all 3.'),
+      ['Every green, even par or better, tie or beat the score.', 'Every green, beat the score.', 'Every green, beat it by 2.'], CF),
   ]),
 ]
 
@@ -160,20 +161,20 @@ THU = [
       ['9 of 10 from 4 feet.', '9 of 10 from 5 feet.', '9 of 10 from 6 feet.']),
   ]),
   ('Course game', [
-    T('Up-and-Down Tour', 'Play 3 Harmon holes. Miss each green on purpose, then get up and down.',
-      ['2 of 3.', '2 of 3, no 3-putts.', '3 of 3.'], 'Do the workout again and replay all 3.'),
-    T('Scramble Score', 'Play 3 Harmon holes. Drop off the green after every tee shot and play in.',
-      ['1 over or better.', 'Even par or better.', '1 under or better.'], 'Do the workout again and replay all 3.'),
+    T('Birdie Putts', 'Play 3 Harmon holes. Hit every green and give every birdie putt a real chance.',
+      ['Every green, even par, no 3-putts.', 'Every green, 1 under or better.', 'Every green, 2 under or better.'], CF),
+    T('Lag and Tap', 'Play 3 Harmon holes. Hit the green, then lag every first putt to tap-in range.',
+      ['Every green, even par, every lag inside 3 feet.', 'Every green, even par, every lag inside 30 inches.', 'Every green, 1 under or better.'], CF),
     T('Wedge and Putter', 'Play 3 Harmon holes with only a wedge and a putter.',
-      ['2 over or better.', '1 over or better.', 'Even par or better.'], 'Do the workout again and replay all 3.'),
+      ['Every green, even par or better.', 'Every green, 1 under or better.', 'Every green, 2 under or better.'], CF),
     T('Two-Club Challenge', 'Play 2 Harmon holes with any 2 clubs you choose.',
-      ['Bogey or better on both.', 'Par on one.', 'Par on both.'], 'Do the workout again and replay both holes.'),
-    T('Bunker Start', 'Play one Harmon hole three times, starting each ball from the greenside bunker.',
-      ['2 pars.', '2 pars, no bogeys.', '3 pars.'], 'Do the workout again and play all 3 again.'),
-    T('Last Putt Wins', 'A 6-hole match on the putting green against a teammate.',
-      ['Win or halve.', 'Win the match.', 'Win by 2.'], 'The loser does the workout again.'),
-    T('Hole-Out Challenge', 'From 20 yards off a Harmon green, play until you hole out. Three balls, count every stroke.',
-      ['9 strokes or fewer.', '8 strokes or fewer.', '7 strokes or fewer.'], 'Do the workout again and play 3 more.'),
+      ['Both greens, par or better on both.', 'Both greens, 1 under or better.', 'Both greens, birdie on both.'], CF),
+    T('Same Hole, Three Balls', 'Play one Harmon hole three times, one ball each.',
+      ['3 greens, 3 pars or better.', '3 greens, 1 birdie.', '3 greens, 2 birdies.'], CF),
+    T('Last Putt Wins', 'A 6-hole match on the putting green against a teammate. Par is 2 putts.',
+      ['No 3-putts, win or halve.', 'No 3-putts, win the match.', 'No 3-putts, win by 2.'], 'A 3-putt or a loss: do the workout again and replay the match.'),
+    T('Flag Hunt', 'Play 3 Harmon holes, one ball each, attacking every flag.',
+      ['Every green, even par or better.', 'Every green inside 25 feet, 1 under or better.', 'Every green inside 15 feet, 2 under or better.'], CF),
   ]),
 ]
 
@@ -188,25 +189,25 @@ for _lib, _fail in ((TUE, TUE_FAIL), (THU, THU_FAIL)):
 def G(name, text, wins):
     return dict(game=name, text=text, wins=wins)
 
-HARMON = [  # Harmon Course: the short par 3 course
-  G('Par-3 Pressure', 'Play 6 holes, one ball, full routine on every shot.', ['2 over or better.', '1 over or better.', 'Even par or better.']),
-  G('Pin Hunter', 'Play 5 holes, one ball, full routine. Hit every green.', ['5 of 5 greens.', '5 of 5 greens, inside 30 feet.', '5 of 5 greens, inside 20 feet.']),
-  G('Worst Ball', 'Play 6 holes hitting two balls every shot. Play the worse one.', ['6 over or better.', '4 over or better.', '3 over or better.']),
-  G('One Club', 'Play 6 holes with one club and your putter.', ['4 over or better.', '3 over or better.', '2 over or better.']),
-  G('Match Play', 'A 6-hole match against a teammate.', ['Win or halve.', 'Win the match.', 'Win 2 up or better.']),
-  G('Up-and-Down Only', 'Play 5 holes. Miss every green on purpose, then get up and down.', ['5 of 5 from the fringe.', '5 of 5 from the rough.', '5 of 5 short-sided.']),
-  G('Bogey Out', 'Start with 6 points. Lose 1 for every bogey or worse, gain 1 for every birdie. 9 holes.', ['Finish on 3 or more.', 'Finish on 4 or more.', 'Finish on 6 or more.']),
-  G('Partner Picks', 'Play 6 holes. Your partner picks your tee and your club on every hole.', ['3 over or better.', '2 over or better.', '1 over or better.']),
+HARMON = [  # Harmon Course: the short par 3 course, 9 holes. Course rule: every green, never over par.
+  G('Par-3 Pressure', 'Play all 9 holes, one ball, full routine on every shot.', ['Every green, even par or better.', 'Every green, 1 under or better.', 'Every green, 2 under or better.']),
+  G('Pin Hunter', 'Play all 9 holes. Hit every green and hunt every flag.', ['Every green, even par or better.', 'Every green inside 30 feet, 1 under or better.', 'Every green inside 20 feet, 2 under or better.']),
+  G('Worst Ball', 'Play all 9 holes hitting two balls every shot. Play the worse one.', ['Worse ball on every green, even par or better.', 'Worse ball on every green, 1 under or better.', 'Worse ball on every green, 2 under or better.']),
+  G('One Club', 'Play all 9 holes with one club and your putter.', ['Every green, even par or better.', 'Every green, 1 under or better.', 'Every green, 2 under or better.']),
+  G('Match Play', 'A 9-hole match against a teammate. A missed green or a bogey loses the hole on the spot.', ['Every green, no bogeys, win or halve.', 'Every green, no bogeys, win the match.', 'Every green, no bogeys, win 2 up or better.']),
+  G('Club Down', 'Play all 9 holes hitting one club less than the yardage on every tee. Swing it, do not force it.', ['Every green, even par or better.', 'Every green, 1 under or better.', 'Every green, 2 under or better.']),
+  G('Birdie Hunt', 'Play all 9 holes. Count your birdies; no bogeys allowed.', ['Every green, even par, 1 birdie.', 'Every green, 2 birdies.', 'Every green, 3 birdies.']),
+  G('Partner Picks', 'Play all 9 holes. Your partner picks your tee and your club on every hole.', ['Every green, even par or better.', 'Every green, 1 under or better.', 'Every green, 2 under or better.']),
 ]
-CHAMP = [  # Championship Course
-  G('Fairways and Greens', 'Play 5 holes, one ball, full routine. Count fairways and greens.', ['5 of 5 tee shots in play.', '5 of 5 fairways.', '5 of 5 fairways and 5 of 5 greens.']),
-  G('Par-5 Attack', 'Play every par 5 on the course, one ball, a full plan for each.', ['Even par or better.', '1 under or better.', '2 under or better.']),
-  G('Stableford 9', 'Play 9 holes. Bogey 1 point, par 2, birdie 3, eagle 4.', ['14 points.', '16 points.', '18 points.']),
-  G('No Driver', 'Play 6 holes without your driver.', ['3 over or better.', '2 over or better.', '1 over or better.']),
-  G('Finish Strong', 'Play the last 3 holes as if you are 1 up in a tournament.', ['1 over or better.', 'Even par or better.', 'Even par, no bogeys.']),
-  G('Better Ball', 'Two against two, 6 holes, better-ball match play.', ['Win or halve.', 'Win the match.', 'Win 2 up or better.']),
-  G('Recovery Game', 'Play 6 holes. Every tee shot, drop the ball in the rough or behind a tree and play on.', ['5 over or better.', '4 over or better.', '3 over or better.']),
-  G('Beat Your Nine', 'Play 9 holes and beat your last 9-hole score on the Championship Course.', ['Tie it.', 'Beat it by 1.', 'Beat it by 2.']),
+CHAMP = [  # Championship Course, 9 or 18 holes. Course rule: every green in regulation, never over par.
+  G('Fairways and Greens', 'Play 9 holes, one ball, full routine.', ['Every green in regulation, even par or better.', 'Every fairway and every green, even par or better.', 'Every fairway and every green, 1 under or better.']),
+  G('Par-5 Attack', 'Play 18 holes with a full plan for every par 5.', ['Every green in regulation, even par or better.', 'Every green in regulation, birdie on a par 5.', 'Every green in regulation, 2 under or better.']),
+  G('Front Nine', 'Play the front 9, one ball, full routine.', ['Every green in regulation, even par or better.', 'Every green in regulation, 1 under or better.', 'Every green in regulation, 2 under or better.']),
+  G('No Driver', 'Play 9 holes without your driver.', ['Every green in regulation, even par or better.', 'Every green in regulation, 1 under or better.', 'Every green in regulation, 2 under or better.']),
+  G('Finish Strong', 'Play the back 9 as if you are 1 up in a tournament.', ['Every green in regulation, even par or better.', 'Every green in regulation, no 3-putts, even par.', 'Every green in regulation, 1 under or better.']),
+  G('Better Ball', 'Two against two, 9 holes, better-ball match play. Both players hit every green.', ['Every green for both of you, win or halve.', 'Every green for both of you, win the match.', 'Every green for both of you, win 2 up or better.']),
+  G('Recovery Game', 'Play 9 holes. Drop every tee shot in the first cut of rough and play on.', ['Every green in regulation, even par or better.', 'Every green in regulation, 1 under or better.', 'Every green in regulation, 2 under or better.']),
+  G('Full Eighteen', 'Play all 18 holes, one ball, full routine. Tournament rules.', ['Every green in regulation, even par or better.', 'Every green in regulation, 1 under or better.', 'Every green in regulation, 2 under or better.']),
 ]
 
 # ---------- FRIDAY ----------

@@ -108,14 +108,14 @@ def tue_thu(d, wk, ph, plan, workouts, advice, title, label):
 
 def wed(d, wk, ph, w):
     o = [head(f'Week {wk} · {PHASES[ph]} · {fmt(d)}', 'Wednesday · Course Games', 'Warm up, then play your game.',
-              'Do the workout together, then your coach gives each group one of the four games below. Two are on the Harmon Course, our short par 3 course, and two are on the Championship Course.'),
+              'Do the workout together, then your coach gives each group one of the four games below. Two are on the Harmon Course, our 9-hole par 3 course, and two are on the Championship Course (9 or 18 holes).'),
          f'<div class="wwo"><div class="no"><b>W</b><span>Warm-up</span></div>{wo_html(w)}</div><div class="games">']
     gs = [('h', 'Harmon Course · Par 3', HARMON[(2 * (wk - 1)) % 8]), ('h', 'Harmon Course · Par 3', HARMON[(2 * (wk - 1) + 1) % 8]),
           ('c', 'Championship Course', CHAMP[(2 * (wk - 1)) % 8]), ('c', 'Championship Course', CHAMP[(2 * (wk - 1) + 1) % 8])]
     for i, (k, course, g) in enumerate(gs, 1):
         o.append(f'<div class="gm"><span class="chip {k}">Game {i} · {e(course)}</span><div class="tn">{e(g["game"])}</div><div class="tx">{e(g["text"])}</div>'
                  f'<div class="pf"><div class="ok"><em>To win</em>{e(g["wins"][ph])}</div><div class="ck"><em>Score</em><i></i></div></div></div>')
-    o.append('</div><div class="intro" style="margin-top:10px">Every game is a gate. Miss the target and you start the game over: do the workout again, then replay it from the first hole. Post your result in the TeamFLO basecamp.</div>')
+    o.append('</div><div class="intro" style="margin-top:10px">Course rule: hit every green and never go over par. Miss a green, go over par or miss the target and you start over: do the workout again, then replay from the first hole. Post your result in the TeamFLO basecamp.</div>')
     o.append(foot(ADVICE[(wk + 4) % 21], 'Wednesday · Course games')); return ''.join(o)
 
 def fri(d, wk, ph):

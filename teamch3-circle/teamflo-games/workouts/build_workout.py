@@ -26,8 +26,8 @@ SESSIONS = [dict(
    dict(area='Course game', wo='Finisher', time='About 2 min',
         moves=['20 mountain climbers', '10 squat jumps', '30-second squat hold'],
         task='Close It Out',
-        text='Go to the closing hole on the Harmon and play it with your full routine. One ball. No mulligans.',
-        win='Par or better.', fail="Do the finisher again and replay the hole until you make par."),
+        text='Play the Harmon closing hole with your full routine. One ball, no mulligans.',
+        win='Green hit, par or better.', fail='Start over: finisher, then replay the hole.'),
   ],
   advice="Scoring well with an elevated heart rate is a skill. Train it, and the last holes of a tournament feel normal.")]
 
