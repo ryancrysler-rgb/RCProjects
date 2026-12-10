@@ -38,10 +38,18 @@ POSTS = {
       one_percent='One less double bogey.'),
 }
 
+# Weeks 3-21 live in ig_content_weeks.py; map them onto the Tue-Fri dates.
+import datetime as _dt
+from ig_content_weeks import WEEKS
+for _w, (_theme, _days) in enumerate(WEEKS, start=3):
+    _tue = _dt.date(2027, 1, 5) + _dt.timedelta(weeks=_w - 1)
+    for _i, (_h, _m, _o) in enumerate(_days):
+        POSTS[(_tue + _dt.timedelta(days=_i)).isoformat()] = dict(headline=_h, mindset=_m, one_percent=_o, theme=_theme)
+
 HASHTAGS = '#TeamFLO #TeamCH3 #1PercentBetter #ButchHarmonFloridian #golftraining #juniorgolf'
 
 def caption(day_no, dayname, p, training):
-    head = p['headline'].replace('|', '').replace('  ', ' ').strip()
+    head = p['headline'].replace('|', '').replace('  ', ' ').strip().rstrip('.')
     return (f"Day {day_no} of 84. {head}.\n\n"
             f"Today: {training.rstrip('.')}.\n"
             f"Mindset: {p['mindset']}\n"
