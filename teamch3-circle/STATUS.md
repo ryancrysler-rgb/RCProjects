@@ -286,5 +286,5 @@ Reusable 8.5 x 11 gift card in `gift-cards/` (template, fonts, logos, render scr
 ## Dec 10 2026: new TeamCH3 TeamFLO logo
 - Instagram logo, 1080 navy plus transparent versions: brand/instagram/ (make-instagram-logo.py.txt).
 - TeamFLO header card tile: head snippet **v3.15** points the TeamFLO logo to https://assets-v2.circle.so/h7jpazzedv44x1e849dtmkyx4bzh (navy text, transparent, stacked).
-  **To do (Ryan): paste circle-head-snippet-v3.html into Circle, Site > Code snippets > head.** The API can't change snippets.
+  **To do (Ryan): paste circle-head-snippet-v3.html into Circle: Website (left sidebar) > Code snippets > Head, or ch3.circle.so/settings/code_snippets.** The API can't change snippets.
 - A TeamFLO space cover (1960x400) is uploaded but NOT applied (cover signed_id eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCTjhqZVEwPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--2dc140c4e9a73278adef4cc240f6a27a69d786e4). Use it only if Ryan wants a space cover.
