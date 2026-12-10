@@ -1,0 +1,30 @@
+# TeamFLO "Opening Day" post cover, 2000x1125. Run: python3 make-teamflo-opening-day-cover.py.txt
+import numpy as np
+from PIL import Image, ImageDraw
+exec(open('../iphone/make-iphone-backgrounds.py.txt').read().split('W,H=1290,2796')[0])
+W,H=2000,1125
+yy,xx=np.mgrid[0:H,0:W].astype(np.float32)
+t=np.clip(np.hypot((xx-W/2)/(W*.7),(yy-H/2)/(H*.9)),0,1)[...,None]**1.3
+b=NAVY*(1-t)+DEEP*t
+rng=np.random.default_rng(7); f=np.zeros((H,W),np.float32)
+for _ in range(9):
+    cx,cy=rng.uniform(0,W),rng.uniform(0,H); s=rng.uniform(300,700); a=rng.uniform(-1,1)
+    f+=a*np.exp(-(((xx-cx)**2+(yy-cy)**2)/(2*s*s)))
+lv=f*12; frac=np.abs(lv-np.round(lv)); gy,gx=np.gradient(lv); d_=frac/(np.hypot(gx,gy)+1e-6)
+al=np.clip(1.6-d_,0,1)*np.where(np.round(lv).astype(int)%5==0,0.16,0.07)
+im=Image.fromarray((b*(1-al[...,None])+np.array([150,175,195.])*al[...,None]).clip(0,255).astype('uint8')).convert('RGBA')
+d=ImageDraw.Draw(im)
+def spaced(txt,font,sp,y,fill):
+    w=sum(d.textlength(c,font=font)+sp for c in txt)-sp; x=(W-w)/2
+    for c in txt: d.text((x,y),c,font=font,fill=fill); x+=d.textlength(c,font=font)+sp
+mh=220; m=mark(mh)
+big=F('Anton.ttf',260); bb=big.getbbox('TEAMFLO'); th=bb[3]-bb[1]
+wa,wb=d.textlength('TEAM',font=big),d.textlength('FLO',font=big)
+eb=F('Barlow700.ttf',44); od=F('Anton.ttf',96)
+odb=od.getbbox('JANUARY 5, 2027'); oh=odb[3]-odb[1]
+block=mh+60+th+60+44+30+oh; y=(H-block)//2
+im.alpha_composite(m,((W-m.width)//2+16,y)); y+=mh+60
+x=(W-(wa+wb))/2; d.text((x,y-bb[1]),'TEAM',font=big,fill=WHITE); d.text((x+wa,y-bb[1]),'FLO',font=big,fill=OR); y+=th+60
+spaced('OPENING DAY',eb,14,y,OR); y+=44+30
+ow=d.textlength('JANUARY 5, 2027',font=od); d.text(((W-ow)/2,y-odb[1]),'JANUARY 5, 2027',font=od,fill=WHITE)
+im.convert('RGB').save('TeamCH3 TeamFLO Opening Day cover 2000x1125.jpg',quality=90)
