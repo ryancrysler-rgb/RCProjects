@@ -94,7 +94,9 @@ def fmt(d): return d.strftime('%A, %B ') + str(d.day) + d.strftime(', %Y')
 
 def tue_thu(d, wk, ph, plan, workouts, advice, title, label):
     o = [head(f'Week {wk} · {PHASES[ph]} · {fmt(d)}', title, 'Get the heart rate up, then execute.',
-              'Four rounds. A short workout, no equipment, right where you practice, then straight into the task while your heart is still pounding.'),
+              'Four rounds. A short workout, no equipment, right where you practice, then straight into the task while your heart is still pounding. '
+              + ('The gate is 5 of 5: any miss starts the task over.' if d.weekday() == 1 else
+                 'The gate is 9 of 10: one miss is allowed, a second miss starts the task over.')),
          '<div class="rounds">']
     for i, ((area, lib), w) in enumerate(zip(plan, workouts), 1):
         t = lib[(wk - 1) % 7]
