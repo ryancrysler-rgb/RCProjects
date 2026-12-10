@@ -1,0 +1,19 @@
+# TeamFLO logo for the white header-card tile in the Circle head snippet (stacked, navy text, transparent). Run: python3 make-teamflo-header-tile.py.txt
+import numpy as np
+from PIL import Image, ImageDraw
+exec(open('../iphone/make-iphone-backgrounds.py.txt').read().split('W,H=1290,2796')[0])
+NV=(37,55,70)
+mh=230; m=mark(mh); a=np.array(m); wm=(a[...,0]>240)&(a[...,1]>240); a[wm,:3]=NV; m=Image.fromarray(a)
+big=F('Anton.ttf',250); tmp=ImageDraw.Draw(Image.new('RGBA',(10,10)))
+bb=big.getbbox('TEAMFLO'); th=bb[3]-bb[1]; wa=tmp.textlength('TEAM',font=big); wb=tmp.textlength('FLO',font=big)
+tw=int(wa+wb); gap=34
+W=max(tw,m.width)+40; H=mh+gap+th+20
+im=Image.new('RGBA',(W,H),(0,0,0,0)); d=ImageDraw.Draw(im)
+im.alpha_composite(m,((W-m.width)//2+20,0))
+x=(W-tw)/2; y=mh+gap
+d.text((x,y-bb[1]),'TEAM',font=big,fill=NV); d.text((x+wa,y-bb[1]),'FLO',font=big,fill=OR)
+im=im.crop(im.getbbox())
+# pad the sides so, at 86% of the 120x64 tile's width, the logo stays inside the tile with a margin
+w,h=im.size; need=int(h*1.95)
+if w<need: c=Image.new('RGBA',(need,h),(0,0,0,0)); c.alpha_composite(im,((need-w)//2,0)); im=c
+im.save('TeamCH3 TeamFLO logo header tile (navy, transparent).png',optimize=True); print(im.size)
