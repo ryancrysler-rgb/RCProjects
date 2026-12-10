@@ -27,6 +27,6 @@ for s in json.load(open(os.path.join(ROOT, 'pdf', 'TeamFLO Season 2027', 'index.
         circle_publish_at=et(d, '06'), buffer_due_at=et(d, '07'),
         pdf=meta(pdf), jpg=meta(jpg), ig=meta(ig),
         ig_caption=caption(n, s['day'], p, TRAINING[s['day']]),
-        ig_alt=f'TeamFLO Day {n} of 84: {p["headline"].replace("|", "").replace("  ", " ").strip()}. 1% better: {p["one_percent"]}'))
+        ig_alt=f'TeamFLO Day {n} of 84: {p["headline"].replace("|", "").replace("  ", " ").strip().rstrip(".")}. 1% better: {p["one_percent"]}'))
 json.dump(plan, open(os.path.join(HERE, 'plan.json'), 'w'), indent=1)
 print(len(plan), 'days')
