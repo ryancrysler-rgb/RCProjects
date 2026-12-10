@@ -39,9 +39,6 @@ Inside TeamCH3, players get:
 [Button] Join TeamCH3 → https://TeamCH3.com
 
 ### Head Coach:
-Claude Harmon III
-
-### Total Game Coordinator:
 Ryan Crysler
 
 ### On-Course Tactics:

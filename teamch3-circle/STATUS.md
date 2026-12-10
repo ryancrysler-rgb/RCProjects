@@ -294,3 +294,4 @@ Reusable 8.5 x 11 gift card in `gift-cards/` (template, fonts, logos, render scr
 - PDF https://assets-v2.circle.so/04r9kng4xjxzpizovkjljyv3iwhl · card image https://assets-v2.circle.so/3lojkpobw106i1msinxg9pbfl8zl
 - Builder: teamflo-games/workouts/build_workout.py (add more sessions to SESSIONS).
 - Welcome post 37341676 rewritten: "Welcome To TeamFLO · Opening Day January 5, 2027" (Tuesday), Opening Day cover (brand/instagram/TeamCH3 TeamFLO Opening Day cover 2000x1125.jpg), coaches per the Floridian page, pinned, truncation off, signed Claude.
+- Dec 10: Ryan is TeamFLO Head Coach (not Claude). Welcome post, website copy and profile updated.

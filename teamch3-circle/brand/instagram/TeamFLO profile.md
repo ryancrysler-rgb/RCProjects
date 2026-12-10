@@ -29,8 +29,7 @@ Everything is a competition. TeamFLO players train every day on pre-designed pra
 
 ### The coaches
 
-- **Head Coach:** Claude Harmon III
-- **Total Game Coordinator:** Ryan Crysler
+- **Head Coach:** Ryan Crysler
 - **On-Course Tactics:** Jason Sedan
 - **LTD and Athletics:** Josh Littell
 - **Advisory Board:** Jason Bohan, Nico Darras, Seth Pepper, Josh Richards and James Ross
