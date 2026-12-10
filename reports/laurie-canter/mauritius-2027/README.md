@@ -1,0 +1,6 @@
+# Laurie Canter · Mauritius (DP World event 2027103)
+Card-only reports (no shot tracker this week): Raw from the card vs every player finished when he finished + page 2 vs the 2027 House Rules.
+Kit: `europeantour/mauritius-2027/run.sh ROUND` (pull.py → build.py → race.js → pdf.js); checks fit.js (letter portrait) + gate.js (run on a copy with `<section class="sheet">`).
+Par from the cards' own score classes (all cards agree): 4 4 4 3 5 4 5 3 4 | 4 3 5 4 5 3 4 3 5 = 72.
+Data pulls: `data/mauritius-2027/`.
+- R1 (Thu 10 Dec 2026, built 3:30 am ET): 69 (−3) from the 10th, +1.41 strokes on the 44 finished, holes won–lost 12–6, 12T. Fit 2 pages 0 problems; Gate geo/ink/consistency/math 0, 0 claim findings.
