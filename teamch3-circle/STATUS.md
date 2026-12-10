@@ -280,3 +280,4 @@ Reusable 8.5 x 11 gift card in `gift-cards/` (template, fonts, logos, render scr
 - Dec 8: Global post 39168846 (pinned): Laurie Canter Mauritius Open R1 tee times; Claude teaching at the Floridian this week (banner updated to match).
 - Dec 8: Laurie cover photo added to post 39168846 (brand/Laurie Canter 2000x1125.jpg; signed_id eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCRm9BY1EwPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--61c0808914e0c16822a84db8f7527d688478f32c) — reuse for future Laurie posts.
 - Dec 10: Live banner: Laurie R2 12:35pm Fri Mauritius (3:35am Fri Florida), same group; until Dec 12 05:00Z.
+- Dec 10: Scheduled task trig_016JB97qXrm6RsPAdX9zsBs4 fires Dec 11 17:30Z: check Laurie's cut; if made, R3 tee time to banner + post 39168846, then schedule R4 check (~Dec 12 17:30Z).
