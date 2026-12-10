@@ -18,7 +18,7 @@ Everything is a competition. TeamFLO players are chosen athletes, discovered and
 - Pre-designed daily practice programming
 - Regular play and practice with competitive players
 - Tournament game plans before you play and reviews after
-- Coaching from PGA Tour and LIV Tour players and coaches
+- Coaching from PGA Tour players and coaches
 - College placement and recruiting education for juniors and transfers
 - Membership in TeamCH3, our online community with the CH3 Dubai and CH3 Thailand academy teams
 - A place to call home
@@ -36,7 +36,7 @@ Inside TeamCH3, players get:
 - **Son Of A Butch:** every podcast episode first, plus live recordings with CH3 and special guests
 - **Junior Basecamp:** a juniors-only feed for ages 13 to 19 across every academy, with a separate space for parents
 
-[Button] Join TeamCH3 → https://ch3.circle.so
+[Button] Join TeamCH3 → https://TeamCH3.com
 
 ### Head Coach:
 Claude Harmon III
@@ -55,4 +55,4 @@ Jason Bohan · Nico Darras · Seth Pepper · Josh Richards · James Ross
 
 ---
 
-Follow TeamFLO on Instagram: @teamflo_bhf
+Follow TeamFLO on Instagram: @TeamFLOgolf
