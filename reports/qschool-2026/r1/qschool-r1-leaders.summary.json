@@ -1,0 +1,41 @@
+[
+ {
+  "name": "Travis Trace",
+  "score": 64,
+  "toPar": "-6",
+  "vs": "+5.96",
+  "wl": "14\u20134",
+  "course": "Sawgrass Country Club",
+  "fw": "8/14",
+  "gir": "13/18",
+  "putts": 25,
+  "strong": 4,
+  "nxt": 3
+ },
+ {
+  "name": "John Pak",
+  "score": 64,
+  "toPar": "-6",
+  "vs": "+5.96",
+  "wl": "13\u20135",
+  "course": "Sawgrass Country Club",
+  "fw": "12/14",
+  "gir": "17/18",
+  "putts": 29,
+  "strong": 4,
+  "nxt": 5
+ },
+ {
+  "name": "Adrien Dumont de Chassart",
+  "score": 64,
+  "toPar": "-6",
+  "vs": "+6.08",
+  "wl": "11\u20136",
+  "course": "Dye's Valley Course",
+  "fw": "7/14",
+  "gir": "15/18",
+  "putts": 27,
+  "strong": 4,
+  "nxt": 5
+ }
+]

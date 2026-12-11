@@ -1,2 +1,3 @@
 - aus-pga-2027/: Australian PGA 2027 (DP World 2027100) leaderboard + finished scorecards at the moment Cam Smith finished each round (no shot tracker that week), and the round report PDFs.
 - nedbank-2027/: Nedbank 2027 (DP World 2027102, Sun City) final leaderboard, every card, tee times (What Winners Do · Sun City).
+- qschool-2026/r1-*.tgz (pulled 10 Dec 2026 ~9:45 pm ET): PGA TOUR Q-School final stage R2026088 round 1 — leaderboard, course stats (both courses), shots of the three co-leaders at 64 (Trace 56490, Pak 59160, Dumont de Chassart 50497), derived CSVs + grades. Parse.bot 7f7abae7, 5 credits.

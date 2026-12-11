@@ -15,3 +15,4 @@ Never in the rc-greenlight (website) repo. The session scratch folder is erased 
 - Blake Waidlich, Providence GC: R1 Raw, R2 Raw, tournament summary (PDFs were sent in the session)
 - 2027 House Rules PDFs (full + rules only), player Rulebook PDF (can be re-printed from the site)
 Rebuildable if the Clippd PDFs are uploaded again.
+- Q-School 2026 (PGA TOUR final stage, Ponte Vedra Beach): R1 leaders report (Trace, Pak, Dumont de Chassart, 64 each), 6 pages — emailed to the owner, Claude Harmon III and Matt Gallant.
