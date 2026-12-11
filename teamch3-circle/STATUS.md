@@ -308,3 +308,8 @@ Reusable 8.5 x 11 gift card in `gift-cards/` (template, fonts, logos, render scr
 - Phases tighten the target, not the count. Wednesday games are gates too (count games 5 of 5; miss the target = workout + replay the game).
 - Heart Rate Session 1 card rebuilt (5 of 5, 10 of 10) and post 39237996 updated: PDF https://assets-v2.circle.so/42858kuwqe90ghozz6jqbut4d1ga · image https://assets-v2.circle.so/ybghkkxl9f6qun9jbpk8ej3cfi5f · re-pinned.
 - Instagram: all 84 @teamflogolf recap posts done (season/instagram/out, captions.md, ig_content_weeks.py). Times approved: Circle 6:00am ET, Instagram 7:00am ET. Scheduling waits on Ryan's go.
+
+## Dec 11 2026: Laurie Canter, Mauritius Open
+- Missed the cut: 69-73 (-2, T88); cut fell at -4. No weekend tee times.
+- Banner (ontour.json) now reads "Laurie Canter misses the cut in Mauritius", until 2026-12-14T05:00Z; deployed and verified live. Fallback in build_paste.py and paste file rebuilt.
+- Circle post 39168846 already had the cut note; re-pinned (it had come back unpinned) with truncation disabled. No Sunday check scheduled.
