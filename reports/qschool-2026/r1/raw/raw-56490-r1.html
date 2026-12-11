@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="omelette-owns-print" content="1">
+<title>RC Greenlight — Raw</title>
+<!--
+  RC GREENLIGHT — RAW ONE-PAGER TEMPLATE (rev raw-1, 2026-09-02)
+  ---------------------------------------------------------------
+  ONE fixed 816×1056 sheet. Renders from window.__REPORT_DATA (injected by the builder) via the
+  render() function below — same DATA_SLOT / DEFAULT_DATA convention as every other template in
+  automation/. DEFAULT_DATA is a junior's Rivermont GC round, 1 Sep 2026, under a made-up name (rev266) — the
+  same numbers verified by hand in research/ (the Rivermont raw intake) and built as the handcrafted
+  Rivermont Raw in deliverables/ — so a standalone open of this file previews as the gold standard it was
+  converted from, per project convention (see lesson-report.template.html's own header comment).
+
+  TOP 3 / BOTTOM 3 (rev313, owner 2026-10-18): a round with d.topBottom (raw-report-builder.js rankHoles — every round
+  with no plan, built from rev313 on) prints a score strip, the three holes that gained most and the three that gave most
+  back against the field (the leader beside them), and one decision per bottom-3 hole in place of the into-next bar. A
+  report built before rev313 and a plan-graded round print the 18-row grid below, unchanged.
+
+  GRID MODE is data-driven: d.gridMode === 'plan' prints PLAN → LEAVE · LEAVE · RULE (a graded round
+  with no leaderboard — the plan itself is the comparator, and RULE carries the non-negotiable or
+  house-rule broken on that hole, tinted). d.gridMode === 'liv' prints the LIV anatomy VLDR · VFLD ·
+  FIELD (a round with a leader/field on file). One template, one branch — never two files.
+
+  THE FIVE, GRADED: printed straight off nn-grade.js's states (kept/broken/attention/no-opportunity/
+  not-measurable/level) via ruleColor()/ruleLabel() below — GOLD-STANDARD-RULES.md's 2026-08-31
+  vocabulary (ATTENTION=red only for rules 1–2, NOT CONFIRMED=amber for 3–4, LOW/MEDIUM/HIGH for 5).
+  Never re-derive these words on the sheet; they come from the row the engine already graded.
+
+  FIT: this sheet is FIXED HEIGHT with an 18-row grid at flex:1 — the shape that has clipped
+  silently four times on this project. automation/raw-fit-gate.js runs BEFORE this template ever
+  sees the data and throws (holds the build) rather than let a long string squeeze a row.
+-->
+<script>window.__REPORT_DATA={"player":"Travis Trace","event":"Q-School · Sawgrass Country Club · R1","par":70,"yards":7054,"round":{"score":64,"toPar":"-6","note":""},"putts":25,"birdies":7,"gridMode":"liv","units":"yd","facets":{"ott":{"avg":"—","avgNote":"yd avg · clubs from bag","cap":"var(--bog)","rows":[["Driver FIR","5 / 9","a"],["3W FIR","3 / 5","f"],["Tee penalties","0","a"],["Good drive","12 / 14","n"]],"chipLabel":"Longest","chipVal":"—"},"app":{"girTotal":"13/18","bands":[["under 40",0,null],["40–74",0,null],["75–100",3,100],["101–120",1,100],["121–140",3,67],["141–160",2,100],["161–180",1,100],["181–200",4,25],["201–220",3,67],["220+",1,100]],"unit":"yd","cap":"var(--g500)","chipLabel":"Inside 160","chipVal":"8 of 9"},"arg":{"scrambled":"4/5","cap":"var(--red6)","rows":[["Greens missed","5","a"],["Green or fringe","13 / 18","n"],["Full wedge → green","6 / 7","g"],["Chips → green","5 / 5","g"],["Chips to \u003c6 ft","3 / 5","a"]],"chipLabel":"Sand saves","chipVal":"1 of 1"},"putt":{"total":25,"totalNote":"putts · 13 greens","cap":"var(--red6)","rows":[["One-putts","11","a"],["Three-putts","0","g"],["Inside 6 ft","11 / 11","g"],["Avg 1st · GIR","23.5 ft","a"],["Ft made · missed","137·237 ft","n"],["Putts / GIR","1.46","g"]],"ftMade":137,"ftMissed":237,"chipLabel":"6–12 ft","chipVal":"1 of 1"}},"swot":{"strengths":["Putter: 25 putts, 11 of 11 holed inside 6 ft","Par 4s: −5 on twelve, +4.94 on the field"],"next":["Fairways: 8 of 14 found; six tee shots in the rough or sand","Par 3s: +1 on four, the one place the field gained (−0.57)"],"opportunities":["13 greens hit: approach inside 40 ft on 11 of 18 regulation approaches","Both par 5s birdied (−2) from a lay-up or a rough lie"],"threats":["Tee shots in the rough on 1, 2, 9, 11 and 17","One wedge finished short of the green (H1, 124 yd from the rough to 10 yd short)"]},"rules":[{"n":1,"name":"Lay back and you hit the fairway","state":"broken","stat":"2","level":null,"cause":null,"detail":"H9 · 3W → Rough"},{"n":2,"name":"Wedges always find the green","state":"broken","stat":"1","level":null,"cause":null,"detail":"H1 · PW from 134 yd → Fairway"},{"n":3,"name":"Never leave 40–74 yards","state":"kept","stat":"","level":null,"cause":null,"detail":"No approach was faced from 40–74 yards — the leaves landed in…"},{"n":4,"name":"Carry by 15, or lay back by 15","state":"kept","stat":"","level":null,"cause":null,"detail":"No penalty strokes — the margins held everywhere the round was tested."},{"n":5,"name":"Choose to play stress free","state":"level","stat":"","level":"MEDIUM STRESS","cause":"the tee shot — in play, fairways","detail":"57%FW · 13GIR · 25P"}],"holes":[{"h":1,"par":4,"yds":394,"score":4,"tee":"Dr","teeColor":"bogT","plan":"","leave":"","vldr":"","vfld":"+0.01","field":"+0.01","ruleFlag":"","tint":"","keyShot":""},{"h":2,"par":4,"yds":398,"score":3,"tee":"Dr","teeColor":"bogT","plan":"","leave":"","vldr":"","vfld":"+0.81","field":"-0.19","ruleFlag":"","tint":"","keyShot":""},{"h":3,"par":3,"yds":198,"score":3,"tee":"5i","teeColor":"ink7","plan":"","leave":"","vldr":"","vfld":"+0.14","field":"+0.14","ruleFlag":"","tint":"","keyShot":""},{"h":4,"par":5,"yds":508,"score":4,"tee":"3w","teeColor":"ink7","plan":"","leave":"","vldr":"","vfld":"+0.72","field":"-0.28","ruleFlag":"","tint":"","keyShot":""},{"h":5,"par":4,"yds":419,"score":4,"tee":"Dr","teeColor":"bogT","plan":"","leave":"","vldr":"","vfld":"+0.15","field":"+0.15","ruleFlag":"","tint":"","keyShot":""},{"h":6,"par":3,"yds":182,"score":3,"tee":"7i","teeColor":"ink7","plan":"","leave":"","vldr":"","vfld":"+0.04","field":"+0.04","ruleFlag":"","tint":"","keyShot":""},{"h":7,"par":4,"yds":421,"score":4,"tee":"Dr","teeColor":"ink7","plan":"","leave":"","vldr":"","vfld":"-0.06","field":"-0.06","ruleFlag":"","tint":"","keyShot":""},{"h":8,"par":4,"yds":493,"score":3,"tee":"Dr","teeColor":"ink7","plan":"","leave":"","vldr":"","vfld":"+1.12","field":"+0.12","ruleFlag":"","tint":"","keyShot":""},{"h":9,"par":4,"yds":422,"score":4,"tee":"3w","teeColor":"bogT","plan":"","leave":"","vldr":"","vfld":"-0.12","field":"-0.12","ruleFlag":"","tint":"","keyShot":""},{"h":10,"par":4,"yds":408,"score":3,"tee":"3w","teeColor":"ink7","plan":"","leave":"","vldr":"","vfld":"+1.14","field":"+0.14","ruleFlag":"","tint":"","keyShot":""},{"h":11,"par":5,"yds":564,"score":4,"tee":"3w","teeColor":"bogT","plan":"","leave":"","vldr":"","vfld":"+0.88","field":"-0.12","ruleFlag":"","tint":"","keyShot":""},{"h":12,"par":3,"yds":192,"score":4,"tee":"6i","teeColor":"ink7","plan":"","leave":"","vldr":"","vfld":"-0.90","field":"+0.10","ruleFlag":"","tint":"","keyShot":""},{"h":13,"par":4,"yds":458,"score":4,"tee":"3w","teeColor":"ink7","plan":"","leave":"","vldr":"","vfld":"+0.18","field":"+0.18","ruleFlag":"","tint":"","keyShot":""},{"h":14,"par":4,"yds":367,"score":3,"tee":"Dr","teeColor":"ink7","plan":"","leave":"","vldr":"","vfld":"+0.68","field":"-0.32","ruleFlag":"","tint":"","keyShot":""},{"h":15,"par":3,"yds":204,"score":3,"tee":"5i","teeColor":"ink7","plan":"","leave":"","vldr":"","vfld":"+0.16","field":"+0.16","ruleFlag":"","tint":"","keyShot":""},{"h":16,"par":4,"yds":378,"score":3,"tee":"Dr","teeColor":"ink7","plan":"","leave":"","vldr":"","vfld":"+0.88","field":"-0.12","ruleFlag":"","tint":"","keyShot":""},{"h":17,"par":4,"yds":433,"score":4,"tee":"Dr","teeColor":"bogT","plan":"","leave":"","vldr":"","vfld":"-0.20","field":"-0.20","ruleFlag":"","tint":"","keyShot":""},{"h":18,"par":4,"yds":516,"score":4,"tee":"Dr","teeColor":"ink7","plan":"","leave":"","vldr":"","vfld":"+0.35","field":"+0.35","ruleFlag":"","tint":"","keyShot":""}],"totals":{"fw":"8/14","par":70,"yards":6955,"gir":"13/18","putts":25,"flags":""},"intoNext":null,"topBottom":{"by":"field","nField":18,"nLeader":0,"best":[10,8,11],"worst":[12,17,9],"gain":3.14,"loss":-1.22,"leader":null},"decisions":[{"hole":12,"text":"Tee shot just short in the fairway, pitch to 38 ft, two putts. Take a club more and play to the middle."},{"hole":17,"text":"Rough off the tee, 162 yd to 30 ft, two putts. Par is the win from the rough on a 433-yd hole."},{"hole":9,"text":"Rough off the tee, 211 yd from the rough to 31 yd short, chip to 3 ft. Par saved: the miss went short, not long."}],"clutch":{"putting":{"label":"Clutch Factor Putting","made":2,"att":3},"ballStriking":{"label":"Clutch Factor Ball Striking","made":2,"att":2,"holes":[{"h":3,"toPar":0},{"h":5,"toPar":0}]},"response":{"label":"Clutch Factor Response","att":1,"stopped":1,"answered":1},"damageControl":{"label":"Clutch Factor Damage Control","made":2,"att":2},"closing":{"label":"Clutch Factor Closing","behind":0,"toPar":-3,"vsField":null,"from":1,"to":9},"rating":{"clutchRating":16.6,"comebackFactor":122,"comebacks":2,"tested":2,"expected":1.6,"clean":15,"lost":0,"strokesAboveCut":7.4,"rulePlusMinus":{"kept":5.8,"broken":0.2,"total":6,"won":{"kept":{"won":12,"lost":4},"notKept":{"won":2,"lost":0}}},"bigTimeShot":{"value":1,"chances":20,"holes":[8]},"tour":{"clutchRating":14.4,"clutchRatingWinners":16,"comebackFactor":100,"comebackFactorWinners":112,"plusMinusKept":0.18,"plusMinusBroken":-0.47,"plusMinusWinners":3.5,"wonKeptPct":63,"wonNotKeptPct":25,"strokesAboveCut":0,"strokesAboveCutTour":2.2,"strokesAboveCutWinners":5.1,"bigTime":1,"bigTimeWinners":1.3}},"dominance":{"label":"Clutch Factor Dominance","achieved":false,"tested":{"putting":3,"ballStriking":2,"response":1,"damageControl":2},"total":8,"def":"A round with 2 or fewer Clutch Factor Putting attempts and no Clutch Factor Ball Striking, Clutch Factor Response or Clutch Factor Damage Control attempt. Say \"Clutch Factor Dominance\" in full."}},"decision":null,"patterns":{"version":"round-patterns-v3 (2026-11-25)","startGiven":true,"start":10,"order":[10,11,12,13,14,15,16,17,18,1,2,3,4,5,6,7,8,9],"birdies":7,"bogeys":1,"makers":{"Off the tee":[],"Approach":[{"h":8,"note":"4i 222 → 6 ft","toPar":-1},{"h":14,"note":"PW 86 → 8 ft","toPar":-1}],"Short game":[],"Putting":[{"h":2,"note":"17-ft putt","toPar":-1},{"h":4,"note":"17-ft putt","toPar":-1},{"h":10,"note":"29-ft putt","toPar":-1},{"h":11,"note":"16-ft putt","toPar":-1},{"h":16,"note":"14-ft putt","toPar":-1}]},"roots":{"Off the tee":[],"Approach":[{"h":12,"note":"6i 192 → fairway","penalty":false,"toPar":1}],"Short game":[],"Putting":[]},"bounce":{"made":1,"att":1,"missed":[]},"parType":[{"par":3,"holes":4,"toPar":1,"vsField":null},{"par":4,"holes":12,"toPar":-5,"vsField":null},{"par":5,"holes":2,"toPar":-2,"vsField":null}],"stretches":[{"name":"Opening","from":10,"to":15,"toPar":-2},{"name":"Middle","from":16,"to":3,"toPar":-2},{"name":"Closing","from":4,"to":9,"toPar":-2}],"par5":[{"h":4,"went":false,"green":false,"toPar":-1,"leave":83,"unit":"yd","band":"75–100"},{"h":11,"went":false,"green":false,"toPar":-1,"leave":145,"unit":"yd","band":"141–160"}],"response":{"label":"Clutch Factor Response","att":1,"stopped":1,"answered":1,"stopPct":100,"answerPct":100,"holes":[{"hole":12,"stop":true,"answer":true}],"def":"After a bogey or worse, the next three holes played: \"stopped\" = no bogey or worse in them, \"answered\" = a birdie or better in them. Say \"Clutch Factor Response\" in full."},"closing":{"label":"Clutch Factor Closing","behind":0,"from":1,"to":9,"toPar":-3,"vsField":null,"def":"The last nine holes played of a round started within 3 shots of the lead: score to par, and against the field when the field is on file (+ = better). Say \"Clutch Factor Closing\" in full."}},"footnote":"Clubs: no stock yardages found for this player, so every club is read from the tour-average bag (TrackMan PGA TOUR carries), an ESTIMATE · field = every player on Sawgrass Country Club this round (the tour’s hole averages) · Clubs the shot file does not name are read from the player’s bag by distance (the most likely club) · Ft made · missed = start distances of holed putts, then of putts not holed; a ball holed from off the green is in neither","identity":"RC Greenlight · Raw","roundNumber":1,"rulesPage":{"version":"summary-rules-v10 (2026-12-01)","houseRules":"house-rules-v20.2","houseRulesName":"2027 House Rules","units":"yd","rounds":[1],"groups":[{"title":"The purpose: raise the floor","rules":[{"name":"The house rules exist to raise the floor: to make your worst round of the week better.","rows":[{"kind":"na","label":"The worst round against the player’s own average (par is the tour line)","why":"two rounds with a graded table are needed"}]}]},{"title":"The five non-negotiables","rules":[{"n":1,"name":"Lay back and you hit the fairway","rows":[{"kind":"state","label":"The grade","cells":["broken"]},{"kind":"rate","label":"Lay-back tee shots in the fairway","good":true,"cells":["3/5"],"week":[3,5],"weekPct":60}]},{"n":2,"name":"Wedges always find the green","rows":[{"kind":"state","label":"The grade","cells":["broken"]},{"kind":"rate","label":"Wedge shots on the green","good":true,"cells":["11/12"],"week":[11,12],"weekPct":92},{"kind":"rate","label":"Full wedges (40 yd+)","good":true,"cells":["6/7"],"week":[6,7],"weekPct":86},{"kind":"rate","label":"Chips, pitches and bunker shots","good":true,"cells":["5/5"],"week":[5,5],"weekPct":100}]},{"n":3,"name":"Never leave 40–74 yards","rows":[{"kind":"state","label":"The grade","cells":["kept"]},{"kind":"count","label":"Leaves in 40–74 yd","good":"lo","cells":["0"],"week":0}]},{"n":4,"name":"Carry by 15, or lay back by 15","rows":[{"kind":"state","label":"The grade","cells":["kept"]},{"kind":"count","label":"Penalty strokes (the stand-in: no hazard lines in the files)","good":"lo","cells":["0"],"week":0}]},{"n":5,"name":"Choose to play stress free","rows":[{"kind":"level","label":"Stress level","cells":["MEDIUM"]}]}]},{"title":"House rules, ranked (2027 House Rules)","rules":[{"name":"1 Inside 6 feet is sacred","rows":[{"kind":"rate","label":"Holed inside 6 ft","good":true,"cells":["11/11"],"week":[11,11],"weekPct":100},{"kind":"rate","label":"Holed from 3–6 ft","good":true,"cells":["2/2"],"week":[2,2],"weekPct":100}]},{"name":"2 Every par 5 on the green in three, with the go line","rows":[{"kind":"rate","label":"Par 5s on the green in 3 or fewer","good":true,"cells":["2/2"],"week":[2,2],"weekPct":100}]},{"name":"3 Approach inside 40 feet","rows":[{"kind":"rate","label":"Regulation approaches on the green, under 40 ft","good":true,"cells":["11/18"],"week":[11,18],"weekPct":61}]},{"name":"4 Beyond 24 feet, the target is the leave","rows":[{"kind":"rate","label":"First putts from 24 ft and out, left within 10%","good":true,"cells":["6/6"],"week":[6,6],"weekPct":100}]},{"name":"5 Take the bogey before the double","rows":[{"kind":"rate","label":"Bad lies played with a driver or wood","good":false,"cells":["0/2"],"week":[0,2],"weekPct":0},{"kind":"count","label":"Doubles or worse","good":"lo","cells":["0"],"week":0}]},{"name":"6 Short game finishes inside 6 feet","rows":[{"kind":"rate","label":"Chips and bunker shots finishing inside 6 ft","good":true,"cells":["3/5"],"week":[3,5],"weekPct":60}]},{"name":"7 Birdie conversion","rows":[{"kind":"rate","label":"Birdie or better, of greens hit","good":true,"cells":["7/13"],"week":[7,13],"weekPct":54}]},{"name":"8 Long par 4s: bogey is the enemy","rows":[{"kind":"rate","label":"Bogey or worse on par 4s of 400 yd+ (a reading)","good":false,"cells":["0/8"],"week":[0,8],"weekPct":0}]},{"name":"9 The reset hole","rows":[{"kind":"rate","label":"Bogey or worse after a bogey","good":false,"cells":["0/1"],"week":[0,1],"weekPct":0}]},{"name":"10 A par-5 lay-up stays in the fairway, as close as it allows","rows":[{"kind":"rate","label":"Par-5 lay-ups in the fairway","good":true,"cells":["1/2"],"week":[1,2],"weekPct":50}]},{"name":"11 Miss on the long side / open side","rows":[{"kind":"na","label":"Misses on the long side / open side, front pins included","why":"no pin positions in the files"}]}]},{"title":"House stats and mistakes","rules":[{"name":"Clutch Factor Dominance","rows":[{"kind":"text","label":"Times tested. Dominance = 2 or fewer Clutch Factor Putting attempts and no Clutch Factor Ball Striking, Clutch Factor Response or Clutch Factor Damage Control attempt","good":true,"cells":["tested 8"],"weekText":"0 of 1 round"}]},{"name":"Clutch Factor Ball Striking","rows":[{"kind":"rate","label":"Par or better after trouble","good":true,"cells":["2/2"],"week":[2,2],"weekPct":100}]},{"name":"Clutch Factor Putting","rows":[{"kind":"rate","label":"Par-saving putts from 5 ft+ holed","good":true,"cells":["2/3"],"week":[2,3],"weekPct":67}]},{"name":"Clutch Factor Response","rows":[{"kind":"rate","label":"No bogey in the 3 holes after one","good":true,"cells":["1/1"],"week":[1,1],"weekPct":100}]},{"name":"Clutch Factor Damage Control","rows":[{"kind":"rate","label":"Trouble held to bogey or better","good":true,"cells":["2/2"],"week":[2,2],"weekPct":100}]},{"name":"Clutch Rating","rows":[{"kind":"text","label":"Holes kept, of 18 (tour 14.4, winners 16.0)","good":true,"cells":["16.6"],"weekText":"16.6 a round"}]},{"name":"Comeback Factor","rows":[{"kind":"text","label":"Comebacks against the tour’s odds from the same spots (tour 100, winners 112)","good":true,"cells":["122"],"weekText":"122"}]},{"name":"Rule Plus/Minus","rows":[{"kind":"text","label":"Holes won–lost vs the field: every rule kept (week: kept / one not kept)","good":true,"cells":["12–4"],"weekText":"12–4 / 2–0"}]},{"name":"Strokes Above The Cut","rows":[{"kind":"text","label":"Strokes a round better than the cut-line player (a winner’s week about +5)","good":true,"cells":["+7.4"],"weekText":"+7.4 a round"}]},{"name":"Big Time Shot","rows":[{"kind":"text","label":"Inside 6 ft from 40 yd+, a par-3 tee or a short par 4 drive (tour 1.0, winners 1.3 a round)","good":true,"cells":["1"],"weekText":"1 (1.0 a round)"}]},{"name":"Mistakes","rows":[{"kind":"count","label":"Bogeys or worse","good":"lo","cells":["1"],"week":1},{"kind":"count","label":"Doubles or worse","good":"lo","cells":["0"],"week":0}]}]}],"read":{"headline":"Lay-backs 3 of 5 in the fairway; wedge shots 11 of 12 on the green (clubs read from the bag). The non-negotiables held 2 of 4 round grades.","next":null,"decision":null},"levels":[{"n":1,"level":"MEDIUM"}],"notes":["R1: read again from the round’s own stored files (built before its graded table was saved), its holes adding up to its card","carry by 15, or lay back by 15: penalty strokes are its stand-in (no hazard lines in the files)","not measured: the long side / open side, front pins included (no pin positions in the files)","long par 4s: a reading, never graded (house rules v19)","Rule Plus/Minus: holes won 75% with every rule kept (5.8 strokes gained), 100% with one not kept (0.2 strokes gained); tour 63% / 25%","clubs the files do not name are read from the player’s bag (the most likely club); rules 01 and 02 are graded literally: one miss and the rule is not kept"],"graded":[{"n":1,"name":"Lay back and you hit the fairway","graded":1,"kept":0,"flagged":["R1"]},{"n":2,"name":"Wedges always find the green","graded":1,"kept":0,"flagged":["R1"]},{"n":3,"name":"Never leave 40–74 yards","graded":1,"kept":1,"flagged":[]},{"n":4,"name":"Carry by 15, or lay back by 15","graded":1,"kept":1,"flagged":[]},{"n":5,"name":"Choose to play stress free","graded":0,"kept":0,"flagged":[]}],"bagRules":[1,2],"workOrder":{"version":"work-order-v2 (2026-11-24)","houseRules":"house-rules-v20.2","items":[{"kind":"house","rank":3,"study":"inside40","label":"House rule 3","name":"Approach inside 40 feet","says":"Plan every approach to finish inside 40 feet. For most golfers, inside 40 feet is a great shot.","plan":"Aim at the part of the green that leaves 40 feet or less, not at a tucked flag. When the pin is tight to trouble, the middle of the green is usually inside 40 feet and is the shot.","gate":"Every approach planned to finish inside 40 feet.","reading":false,"number":"11 of 18 (61%)"},{"kind":"house","rank":10,"study":"par5Third","label":"House rule 10","name":"A par-5 lay-up stays in the fairway, as close as it allows","says":"From the fairway on a par 5, the lay-up has to stay in the fairway, and leave the third shot as close as the fairway allows. Two dead zones: 40–74 yards and 121 yards or more.","plan":"Take the club that is sure to find the fairway, then the number inside your best band, as close as that band allows. Rough, sand or a penalty area fails it, whatever number it leaves.","gate":"Every par-5 lay-up in the fairway: 100%.","reading":false,"number":"1 of 2 (50%)"}],"leaveAlone":[{"kind":"nn","n":3,"key":"deadzone","label":"Non-negotiable 3","name":"Never leave 40–74 yards","says":"Don’t plan a shot that leaves 40–74 yards. Leave a distance you hit greens from, full wedge or three-quarter.","plan":"On a short par 4, lay back to your best number. On a par 5, lay up to your band, not as close as you can get. A lay-up has a second dead zone: never leave 121 yards or more. Two players on the same hole get different numbers, and that is the rule working.","number":"1 of 1 round kept","rounds":[],"gate":"Don’t plan a shot that leaves 40–74 yards. Leave a distance you hit greens from, full wedge or three-quarter."},{"kind":"nn","n":4,"key":"margins","label":"Non-negotiable 4","name":"Carry by 15, or lay back by 15","says":"Clear every hazard by at least 15 yards, or stop at least 15 yards short of it. Never play to the edge.","plan":"There are two clubs: the one that clears by 15 and the one that stops 15 short. The club in between is never the answer. If your misses spread wider than most, take a wider margin.","number":"1 of 1 round kept","rounds":[],"gate":"Clear every hazard by at least 15 yards, or stop at least 15 yards short of it. Never play to the edge."},{"kind":"nn","n":5,"key":"stress","label":"Non-negotiable 5","name":"Choose to play stress free","says":"Play the shot you know works, not the one that might. When two options are close, take the one you can commit to.","plan":"The plan picks the option you can commit to without hesitation, and says so, so the choice is made before you get there. Plan every six holes to be level or better: holes 1–6, 7–12 and 13–18. A calm start is the easiest stress to avoid, and it has to last all 18.","number":"1 of 1 round kept","rounds":[],"gate":"Play the shot you know works, not the one that might. When two options are close, take the one you can commit to."},{"kind":"house","rank":1,"study":"inside6","label":"House rule 1","name":"Inside 6 feet is sacred","says":"Make every putt from 6 feet and in. 100%, every round. One miss is noted.","plan":"Putting practice starts inside 6 feet and doesn’t move on until it holds. It is repetition, not technique.","gate":"Every putt from 6 feet and in holed: 100%.","reading":false,"number":"2 of 2 (100%)","tour":"field 84%"},{"kind":"house","rank":2,"study":"par5","label":"House rule 2","name":"Every par 5 on the green in three, with the go line","says":"Every par 5 is on the green in three or fewer. Going for it in two is your call if either is true: you hit 40% of greens from that distance, or the likely miss finishes within 40 yards of the green. If both are true, the go is the plan. On a par 4 of 360 yards or less, if your tee club finishes inside 40 yards, going is the plan, unless water or out of bounds is in play.","plan":"Lay up to the distance you hit greens from, not as close as possible. The likely miss is read from your longest club off the deck. Clear both tests and you go; clear one and it is your call; clear neither and the lay-up is the plan, with the go still shown at its real odds.","gate":"Every par 5 on the green in three: 100%.","reading":false,"number":"2 of 2 (100%)","tour":"field 83%"},{"kind":"house","rank":4,"study":"leave24","label":"House rule 4","name":"Beyond 24 feet, the target is the leave","says":"From 24 feet and out, putt to a distance, not the hole. Finish within a tenth of the putt: from 30 feet, inside 3.","plan":"On a long first putt, commit to the distance, not a line into the cup. That keeps the second putt inside tap-in range.","gate":"Every first putt from 24 feet and out left within a tenth.","reading":false,"number":"6 of 6 (100%)"},{"kind":"house","rank":5,"study":"recovery","label":"House rule 5","name":"Take the bogey before the double","says":"When a hole goes wrong, the job is a bogey at worst. From a bad lie (waste area, native grass, cart path, a bunker off the tee), take the club that gets you back to a normal lie, never a driver or fairway wood; then the middle of the green and two putts.","plan":"An iron, hybrid or wedge back to the fairway or a full-swing number, even if it gives up ground; then the middle of the green. The escape is judged on the lie it leaves, not the yards.","gate":"From a bad lie, never a driver or fairway wood; no double.","reading":false,"number":"0 of 2 (0%)"},{"kind":"house","rank":6,"study":"shortGame","label":"House rule 6","name":"Short game finishes inside 6 feet","says":"Every chip and pitch aims at a 6-foot circle. The green is the minimum; inside 6 feet is the target.","plan":"Take the lower shot that runs to the hole rather than the high one that has to land perfectly.","gate":"Every chip and bunker shot on the green, half of them inside 6 feet.","reading":false,"number":"3 of 5 (60%)","tour":"field 35%"},{"kind":"house","rank":7,"study":"birdieConv","label":"House rule 7","name":"Birdie conversion","says":"Birdies (eagles count) divided by greens hit in regulation. Elite is 35%; a winning week is 41%.","plan":"Low conversion with long approaches means the irons are the work; low with close approaches means the putter.","gate":"Birdie conversion at 41%, a winning week.","reading":false,"number":"7 of 13 (54%)","tour":"field 33%"},{"kind":"house","rank":9,"study":"resetHole","label":"House rule 9","name":"The reset hole","says":"After a bogey or a double, the next hole is about righting the ship: your normal club, fully committed, then the middle of the green. A par is the job.","plan":"No heroics on the hole after a bogey. A par there is a win; the birdie comes from the putt, not from forcing the approach.","gate":"After a bogey, par or better on the next hole every time.","reading":false,"number":"0 of 1 (0%)","tour":"field 19%"}],"notMeasured":[{"kind":"house","rank":11,"study":"longSide","label":"House rule 11","name":"Miss on the long side / open side","says":"Your safe miss is the long side or the open side of the green. Never short-side yourself. When the pin is at the front, the long side is past it: play at least 5 yards past, wedges included.","plan":"On a tucked flag, start the approach at the long side and let the miss be long. Front pin: add 5 yards or more to the number, then pick the club; chipping, land it 5 yards further on and still finish inside 6 feet.","gate":"Every miss on the long side / open side.","reading":false}],"readings":[{"kind":"house","rank":8,"study":"longPar4","label":"House rule 8","name":"Long par 4s: bogey is the enemy","says":"On a par 4 of 400 yards or more, bogey is the enemy. Take the tee club that finds a good drive, not the longest one; play the approach to finish inside 40 feet, on the long side / open side; a par is a good score.","plan":"One tee club that finds a good drive, an approach to the safe part of the green, two putts. Printed as a reading: bogey or worse on par 4s of 400 yards or more.","gate":"Bogey or worse on long par 4s under the winners’ 8%.","reading":true,"number":"0 of 8 (0%)","tour":"field 17%","behindField":false}],"byBag":[{"kind":"nn","n":1,"key":"fairway","label":"Non-negotiable 1","name":"Lay back and you hit the fairway","says":"If you leave the driver in the bag to play safe, the safer club has to find the fairway. Every time.","plan":"Every par 4 and par 5 gets one tee club. If your driver finds 70% of fairways or more, hit it: the distance is free. Lay back only when driver would leave the dead zone, or finds fewer fairways than the shorter club.","number":"0 of 1 round kept","rounds":["R1"],"gate":"If you leave the driver in the bag to play safe, the safer club has to find the fairway. Every time.","fromBag":true},{"kind":"nn","n":2,"key":"wedges","label":"Non-negotiable 2","name":"Wedges always find the green","says":"Any shot with a wedge finishes on the green: full swing, pitch, chip or bunker shot. The green is the minimum; inside 6 feet is the target.","plan":"Leave yourself the wedge distance you actually hit greens from. Around the green, pick the lower shot that lands on the green and runs, not the high one that has to land perfectly. A wedge means PW, GW, SW or LW; a 9-iron is not a wedge.","number":"0 of 1 round kept","rounds":["R1"],"gate":"Any shot with a wedge finishes on the green: full swing, pitch, chip or bunker shot. The green is the minimum; inside 6 feet is the target.","fromBag":true}]}}};</script>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap");
+:root{--g950:#0E2018;--g900:#163024;--g800:#1B5238;--g700:#1E7048;--g600:#2A9460;--g500:#34B873;--g400:#5BD891;--g300:#97E9BB;--g200:#C5F2D7;--lime:#B4EA32;--lime4:#CDF36A;--paper:#FBF9F3;--paper1:#F4F0E6;--paper2:#E9E2D1;--ink9:#101914;--ink7:#33433B;--ink5:#5F6E64;--bog:#E0A23C;--bogT:#8A5A12;--red:#E8736B;--red6:#D8503E;--redT:#B03A22;--bs:color-mix(in oklch,var(--ink9) 13%,transparent);--bi:color-mix(in oklch,#fff 16%,transparent);--fd:"Archivo",system-ui,sans-serif;--fs:"Hanken Grotesk",system-ui,sans-serif;--fm:"JetBrains Mono",ui-monospace,monospace;}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;background:#5c6b62;color:var(--ink7);font-family:var(--fs);-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%;text-size-adjust:100%;}
+h1,h2,h3,h4,p{margin:0;}
+a{color:var(--g700);}a:hover{color:var(--g500);}
+::selection{background:var(--lime);color:var(--g950);}
+.desk{display:flex;flex-direction:column;align-items:center;gap:32px;padding:32px;min-width:880px;}   /* Rev 415: two sheets, stacked */
+.rt{display:grid;align-items:center;padding:0 10px;min-height:17.5px;border-bottom:1px solid var(--bs);font-size:8.6px;gap:0 6px;}
+.rt .nm{font-family:var(--fd);font-weight:700;color:var(--ink9);font-size:8.8px;line-height:1.05;}
+.rt .ms{color:var(--ink7);line-height:1.05;}
+.rt .c{font-family:var(--fm);text-align:center;color:var(--ink7);font-size:8.4px;}
+.rt .w{font-family:var(--fm);text-align:right;color:var(--ink9);font-weight:700;font-size:8.6px;}
+.rg{padding:3px 10px;background:var(--paper1);border-bottom:1px solid var(--bs);}
+.sheet{width:816px;height:1056px;background:var(--paper);position:relative;overflow:hidden;box-shadow:0 8px 40px rgba(0,0,0,.35);display:flex;flex-direction:column;}
+.mono{font-family:var(--fm);}
+.kick{font-family:var(--fm);font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;}
+.fcard{background:#fff;border:1px solid var(--bs);border-radius:12px;padding:7px 11px 6px;display:flex;flex-direction:column;position:relative;overflow:hidden;}
+.fcard .cap{position:absolute;left:0;top:0;height:3px;width:100%;}
+.frow{display:flex;align-items:baseline;justify-content:space-between;font-size:10px;padding:1px 0;border-bottom:1px solid color-mix(in oklch,var(--ink9) 7%,transparent);}
+.frow:last-child{border-bottom:none;}
+.frow .l{color:var(--ink5);font-family:var(--fm);font-size:9px;letter-spacing:.02em;}
+.frow .v{color:var(--ink9);font-family:var(--fd);font-weight:700;font-size:12px;}
+.frow .l,.frow .v{white-space:nowrap;}
+.swot{background:#fff;border:1px solid var(--bs);border-radius:12px;padding:5px 10px;display:flex;flex-direction:column;position:relative;overflow:hidden;}
+.swot li{font-size:9.1px;line-height:1.1;color:var(--ink7);margin-bottom:2px;padding-left:12px;position:relative;list-style:none;}
+.swot li:last-child{margin-bottom:0;}
+.swot li::before{content:"";position:absolute;left:0;top:5px;width:5px;height:5px;border-radius:50%;background:var(--d,var(--g500));}
+.swot ul{margin:0;padding:0;}
+.hr{display:grid;grid-template-columns:20px 22px 34px 46px 26px 66px 36px 44px 1fr;align-items:center;padding:0 10px;font-size:9px;line-height:1;min-height:0;overflow:hidden;}
+.hr.row{min-height:12px;}
+.hr .rl{font-family:var(--fm);font-size:7.5px;font-weight:700;letter-spacing:.04em;white-space:nowrap;}
+.bl{margin-top:4px;display:flex;align-items:center;justify-content:space-between;gap:5px;padding:3px 7px;border-radius:7px;}
+.pb{display:flex;align-items:center;gap:7px;padding:0;line-height:1;min-height:13px;}
+.pbl{font-family:var(--fm);font-size:8.5px;color:var(--ink5);width:64px;flex:0 0 auto;}
+.pbt{flex:1;height:6px;background:var(--paper2);border-radius:3px;overflow:hidden;}
+.pbt>div{height:100%;border-radius:3px;}
+.pbv{font-family:var(--fm);font-size:9px;font-weight:700;width:26px;text-align:right;flex:0 0 auto;}
+.box2{display:grid;grid-template-columns:repeat(2,10px);grid-template-rows:repeat(2,10px);gap:2px;flex:0 0 auto;}
+.box2 i{border-radius:2px;background:color-mix(in oklch,#fff 22%,transparent);}
+.box2 i.on{background:var(--red);}
+.nn{background:#fff;border:1px solid var(--bs);border-radius:10px;padding:4px 9px;display:flex;flex-direction:column;gap:2px;position:relative;overflow:hidden;flex:1;}
+.nn .t{position:absolute;top:0;left:0;right:0;height:3px;}
+.nn .s{font-family:var(--fm);font-size:8px;font-weight:700;}
+.nn .d{font-size:8px;color:var(--ink5);line-height:1.2;}
+/* rev313: top 3 / bottom 3 — score strip, six-row table, three decisions */
+.strip{background:#fff;border:1px solid var(--bs);border-radius:12px;padding:2px 9px;display:flex;align-items:center;gap:6px;flex:0 0 auto;}
+.strip .sl{display:flex;flex-direction:column;gap:2px;width:28px;flex:0 0 auto;}
+.strip .sl .kick,.strip .st .kick{font-size:6.5px;color:var(--ink5);}
+.strip .sr{display:flex;flex:1;gap:1px;min-width:0;}
+.strip .sc{display:flex;flex-direction:column;align-items:center;gap:2px;flex:1;min-width:0;}
+.strip .sc>.mono{font-size:7px;color:var(--ink5);line-height:1;}
+.strip .st{display:flex;flex-direction:column;align-items:center;gap:2px;width:30px;flex:0 0 auto;background:var(--paper1);border-radius:5px;padding:1px 0;}
+.strip .st>.mono{font-size:7px;color:var(--ink5);line-height:1;}
+.sm{display:inline-flex;align-items:center;justify-content:center;width:14px;height:14px;font-size:8.5px;font-weight:700;flex:0 0 auto;line-height:1;}
+.tb{display:grid;grid-template-columns:26px 24px 30px 24px 52px 46px 42px 1fr;align-items:center;padding:1px 10px 1px 7px;font-size:9px;line-height:1.15;}
+.tb.tr{min-height:15px;flex:1 1 auto;padding-top:0;padding-bottom:0;}
+/* Rev 362: the six rows give their spare height to the Clutch Factor section, down to their 15px floor. At the floor the row
+   holds its own content with no vertical padding: the 14px score mark + the 1px rule (with 1px padding top and bottom the mark
+   was cut by 2px on a crowded sheet — raw-room-318 A on GitHub's run, 2026-11-08). Cells stay centred (align-items). */
+.tbx{display:flex;flex-direction:column;flex:1 1 auto;min-height:0;}
+.dbx{flex:0 0 auto;background:var(--g900);border-radius:12px;padding:5px 12px 6px;display:flex;flex-direction:column;gap:3px;}
+.dg{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+.dc{display:grid;grid-template-columns:14px 1fr;gap:6px;align-items:start;min-width:0;}
+.dn{font-family:var(--fd);font-weight:800;font-size:14px;color:var(--lime);line-height:1;}
+.dt{font-size:8.8px;line-height:1.2;color:var(--paper2);}
+/* rev314: where the strokes came from — areas on the left, four tiles on the right; one line per row, the holes first */
+.pat{background:#fff;border:1px solid var(--bs);border-radius:12px;padding:4px 10px 5px;flex:0 0 auto;display:grid;grid-template-columns:1.6fr 1fr;gap:10px;}
+.pat .ar{display:grid;grid-template-columns:58px 1fr 1.15fr;gap:6px;align-items:center;font-size:8.4px;line-height:1.1;padding:1px 0;border-bottom:1px solid color-mix(in oklch,var(--ink9) 7%,transparent);}
+.pat .ar:last-child{border-bottom:none;}
+.pat .ar.hd{border-bottom:1px solid var(--bs);padding-top:0;}
+.pat .ar>span{min-width:0;overflow:hidden;color:var(--ink7);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;}
+.pat .ar>span.kick{display:block;}
+/* rev318: the fit steps (fitBottom), in order, only as far as a sheet needs: the SWOT bullets a size smaller, then the rule
+   lines; then the block's rows to one line (the holes first, the notes give way), then its tiles to one line */
+.fit-swot .swot li{font-size:8.4px;line-height:1.06;}
+.fit-rules .nn .d{font-size:7.4px;line-height:1.12;}
+.fit-rows .pat .ar>span{-webkit-line-clamp:1;line-clamp:1;}
+.fit-tiles .pat .ti .s{-webkit-line-clamp:1;line-clamp:1;}
+.pat .cn{font-family:var(--fd);font-weight:800;font-size:12px;line-height:1;margin-right:4px;}
+.pat .tl{display:grid;grid-template-columns:1fr 1fr;gap:4px;align-content:center;}
+.pat .ti{background:var(--paper1);border-radius:7px;padding:2px 7px 3px;min-width:0;}
+/* Rev 362 (2026-11-04, a ranked Raw): a tile value wraps to a second line rather than clipping — "stopped 2 of 5 ·
+   answered 2 of 5" (Clutch Factor Response, Rev 357) and "went 1 −1 · laid up 3 −1" printed with an ellipsis. */
+.pat .ti .v{font-family:var(--fd);font-weight:800;font-size:11.5px;color:var(--ink9);line-height:1.1;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;}
+.pat .ti .s{font-size:7.4px;color:var(--ink7);line-height:1.15;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;}
+.cfx{flex:0 0 auto;background:#fff;border:1px solid var(--bs);border-radius:12px;padding:2px 8px 2px 10px;display:grid;grid-template-columns:54px 1fr;gap:8px;align-items:center;}
+.cfx .cg{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;}
+.cfx .ct{background:var(--paper1);border-radius:6px;padding:1px 6px 1px;min-width:0;}
+.cfx .ct .kick{font-size:6.2px;letter-spacing:.06em;color:var(--ink5);white-space:nowrap;overflow:hidden;line-height:1.1;}
+.cfx .ct .r{display:flex;align-items:baseline;gap:4px;min-width:0;white-space:nowrap;overflow:hidden;}
+.cfx .ct .v{font-family:var(--fd);font-weight:800;font-size:11.5px;line-height:1.1;color:var(--ink9);flex:0 0 auto;}
+.cfx .ct .s{font-size:6.8px;color:var(--ink7);line-height:1.1;overflow:hidden;min-width:0;}
+/* v20 (owner 2026-11-19): the four tour-study Clutch Factor stats, one strip under the tiles */
+.cfx .cs{display:flex;gap:9px;align-items:center;border-top:1px solid var(--bs);margin-top:2px;padding-top:1px;white-space:nowrap;overflow:hidden;height:9px;}
+.cfx .cs span{font-size:6px;color:var(--ink7);line-height:8px;}
+.cfx .cs b{font-family:var(--fd);font-weight:800;font-size:7.4px;color:var(--ink9);}
+#savepdf{position:fixed;right:18px;bottom:16px;z-index:60;font:600 13px/1 ui-monospace,monospace;background:var(--g950);color:#fff;border:none;border-radius:999px;padding:11px 18px;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25);}
+#savepdf:hover{background:var(--g900);}
+@media print{#savepdf{display:none!important;}}
+@media print{@page{size:8.5in 11in;margin:0;}html,body{background:#fff;}.desk{padding:0;gap:0;display:block;}.sheet{box-shadow:none;margin:0;break-after:page;page-break-after:always;}.sheet:last-child{break-after:auto;page-break-after:auto;}}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<button id="savepdf" type="button" onclick="window.print()">⤓ Save as PDF</button>
+<script>
+/* ---- DEFAULT_DATA — Jamie Rowe (a made-up name) · Rivermont GC · 1 Sep 2026 (plan-graded mode) ---- */
+var DEFAULT_DATA = {
+  player: 'Jamie Rowe', event: 'Rivermont GC · 1 Sep 2026', par: 72, yards: 7069,
+  round: { score: 77, toPar: '+5', note: 'plan 73' }, putts: 34, birdies: 3,
+  gridMode: 'plan',
+  felt: { label: 'Your read on it — his own words', text: '“Have got to hit the ball better, especially with irons.”',
+    evidenceLabel: 'The card agrees on two of three', evidenceHead: '12 GREENS HIT · TWO DRIVER MISSES COST 4',
+    evidence: 'H16 lost off the tee; H12 sand, then the go. Putter and short game as he said.' },
+  facets: {
+    ott: { avg: 290, avgNote: 'yd avg · 12', rows: [['Driver FIR','8 / 12','a'],['2-wood FIR','0 / 1','f'],['4-iron FIR','1 / 1','g'],['Tee penalties','1 · H16','f']], chipLabel: 'Longest', chipVal: '334 yd · H12 · sand', cap: 'var(--bog)' },
+    app: { girTotal: '12/18', bands: [['under 40',0,null],['40–74',0,null],['75–100',0,null],['101–120',3,100],['121–140',1,0],['141–160',3,67],['161–180',6,67],['181–200',1,100],['201–220',1,100],['220+',1,100]], chipLabel: 'Inside 160', chipVal: '5 of 7', cap: 'var(--g500)' },
+    arg: { scrambled: '0/6', rows: [['Greens missed','6','a'],['Full wedge → green','4 / 6','a'],['Chips → green','5 / 5','g'],['Chips to <6 ft','0 / 5','f']], chipLabel: 'Clutch Factor Ball Striking', chipVal: '0 of 1 · H13 bogey', cap: 'var(--red6)' },
+    putt: { total: 34, totalNote: 'putts · 12 greens', rows: [['One-putts','2','a'],['Three-putts','0','g'],['Inside 6 ft','16 / 17','f'],['Avg 1st · GIR','18.1 ft','a'],['Ft made · missed','65·246 ft','n'],['Clutch Factor Putting','2 / 8','f']], chipLabel: '6–12 ft', chipVal: '0 of 6', cap: 'var(--red6)' }
+  },
+  swot: {
+    strengths: ['<b>12 of 18 greens</b> — the rule 5 line, and 161–180 went 4 of 6 where the plan’s chart read 58%. The irons were not the problem.',
+      '<b>Driver in play 8 of 12,</b> averaging 290; drove the green at H11 for birdie, as the plan asked.',
+      '<b>Never once in 40–74.</b> Every leave, lay-up and chip stayed out of the dead zone — rule 3 kept.'],
+    next: ['<b>Five chips, none inside 6 ft</b> — 14, 12, 12, 15 and 11 ft — and 0 of 6 scrambles. The green every time, the 6-foot circle never.',
+      '<b>0 of 6 from 6–12 ft.</b> The most predictive band on the card, and the 5-footer for birdie at H10 also missed.',
+      '<b>Three lay-ups finished 104, 112 and 108</b> — all in 101–120. The plan named 95, the 75–100 band that reads 92%.'],
+    opportunities: ['<b>Both doubles began with a driver miss</b> — H16 lost, H12 into the bunker. Par on those two and the card reads 73, the number the plan said it plays to.',
+      '<b>Par 5s: 3 of 3 greens from the lay-up,</b> no birdie — looks of 13, 32 and 5 ft. Lay to the 75–100 band and the look shortens.',
+      '<b>Two first putts holed, 15 and 24 ft</b> — the birdies that were not the drive. The work is the read from 6–12 ft.'],
+    threats: ['<b>H12 was the plan’s one refusal.</b> ★REC lay to 90; the go read 18%. He went from the fairway bunker, took a penalty, made 7.',
+      '<b>Three of four driver misses ended in sand or lost</b> — H2, H12, H16. The miss that costs a full shot is the threat, not the count.',
+      '<b>H8: gap wedge from 133, 26 yd short</b> in the fairway — the one full wedge at a green that missed. Bogey.']
+  },
+  rules: [
+    { n:1, name:'Lay-back = fairway', state:'broken', stat:'1/2', detail:'H3’s 2-wood missed the fairway.' },
+    { n:2, name:'Wedges find the green', state:'broken', stat:'9/11', detail:'H8 gap wedge short; H2 lay-up wedge.' },
+    { n:3, name:'Never 40–74', state:'kept', stat:'', detail:'No leave in the dead zone.' },
+    { n:4, name:'Carry or lay back by 15', state:'attention', stat:'2 pen', detail:'Penalties at H12, H16 — proxy read.' },
+    { n:5, name:'Stress is graded', state:'level', level:'HIGH STRESS', cause:'the tee shot', detail:'64%FW · 12GIR · 34P · 5GS on 6 · 2 doubles' }
+  ],
+  holes: [
+    {h:1,par:4,yds:456,score:5,tee:'Driver',teeColor:'g700',plan:'Dr → 194',leave:'160',ruleFlag:'6 FT',tint:'bog',keyShot:'296 off the tee; 9-iron rough, chip to 14 ft, missed.'},
+    {h:2,par:5,yds:526,score:5,tee:'Driver',teeColor:'bogT',plan:'Lay 95 ★',leave:'104',ruleFlag:'',tint:'',keyShot:'Fairway bunker; wedge out to 104, lob wedge to 13 ft. Par.'},
+    {h:3,par:4,yds:443,score:4,tee:'2-wood',teeColor:'redT',plan:'Dr → 162',leave:'172',ruleFlag:'R01',tint:'red6',keyShot:'Lay-back into the rough. 8-iron from 172 to 15 ft saved par.'},
+    {h:4,par:3,yds:170,score:3,tee:'—',teeColor:'ink5',plan:'green',leave:'170',ruleFlag:'',tint:'',keyShot:'Green from 170 to 17 ft; 5-footer holed for par.'},
+    {h:5,par:4,yds:444,score:4,tee:'Driver',teeColor:'g700',plan:'Dr → 164',leave:'153',ruleFlag:'',tint:'',keyShot:'9-iron on, 43 ft away; lag to 3 ft. A green, not a look.'},
+    {h:6,par:3,yds:173,score:3,tee:'—',teeColor:'ink5',plan:'green',leave:'173',ruleFlag:'',tint:'',keyShot:'8-iron to 10 ft, missed; 3 ft in.'},
+    {h:7,par:5,yds:581,score:5,tee:'Driver',teeColor:'g700',plan:'Lay 95 ★',leave:'112',ruleFlag:'',tint:'',keyShot:'311 off the tee, laid up to 112, wedge to 32 ft. Two putts.'},
+    {h:8,par:4,yds:430,score:5,tee:'Driver',teeColor:'g700',plan:'Dr → 149',leave:'133',ruleFlag:'R02 · 6FT',tint:'red6',keyShot:'Gap wedge 26 yd short, in the fairway. Chip to 12 ft, missed.'},
+    {h:9,par:4,yds:378,score:4,tee:'4-iron',teeColor:'g700',plan:'Dr → 99 ★',leave:'170',ruleFlag:'',tint:'',keyShot:'Took the plan’s B option: 4-iron found the fairway, 8-iron to 8 ft, missed.'},
+    {h:10,par:5,yds:550,score:5,tee:'Driver',teeColor:'g700',plan:'Lay 95 ★',leave:'108',ruleFlag:'6 FT',tint:'bog',keyShot:'Wedge to 5 ft for birdie — missed. The one inside-6 miss of the round.'},
+    {h:11,par:4,yds:294,score:3,tee:'Driver',teeColor:'g700',plan:'Dr → 30 ★',leave:'green',ruleFlag:'',tint:'lime',keyShot:'Drove the green, 291. Two putts from 10 ft for birdie.'},
+    {h:12,par:5,yds:544,score:7,tee:'Driver',teeColor:'bogT',plan:'Lay 90 ★',leave:'pen',ruleFlag:'R04 · 6FT',tint:'red6',keyShot:'Went for it from the fairway bunker against ★REC — penalty, 4-iron again, chip to 12 ft.'},
+    {h:13,par:4,yds:373,score:5,tee:'Driver',teeColor:'bogT',plan:'Dr → 94 ★',leave:'180',ruleFlag:'6 FT',tint:'bog',keyShot:'Driver 193 into a recovery lie; 5-iron to the rough, chip to 15 ft.'},
+    {h:14,par:3,yds:160,score:2,tee:'—',teeColor:'ink5',plan:'green',leave:'160',ruleFlag:'',tint:'lime',keyShot:'9-iron to 15 ft, holed.'},
+    {h:15,par:4,yds:450,score:5,tee:'Driver',teeColor:'g700',plan:'Dr → 159',leave:'162',ruleFlag:'6 FT',tint:'bog',keyShot:'Plan leave to the yard; 9-iron into the rough, pitch from 38 to 11 ft.'},
+    {h:16,par:4,yds:418,score:6,tee:'Driver',teeColor:'redT',plan:'Dr → 139',leave:'pen',ruleFlag:'R04',tint:'red6',keyShot:'Drive lost, re-teed 313 into the rough. Lob wedge from 110 on; two putts from 32 ft.'},
+    {h:17,par:3,yds:205,score:3,tee:'—',teeColor:'ink5',plan:'green',leave:'205',ruleFlag:'24 FT',tint:'bog',keyShot:'Green from 205 — a band the plan read at 18%. 25-footer left 5 ft; the leave rule is 2½.'},
+    {h:18,par:4,yds:474,score:3,tee:'Driver',teeColor:'g700',plan:'Dr → 204',leave:'182',ruleFlag:'',tint:'lime',keyShot:'292 off the tee, 7-iron to 24 ft — holed.'}
+  ],
+  totals: { fw: '9/14', par: 72, yards: 7069, gir: '12 GIR', flags: '9 holes' },
+  intoNext: { kick: 'Into the next round', text: 'The plan held where followed — 12 greens, no dead-zone leave, driver on the H11 green. It broke on one decision: <b style="color:var(--lime4);">H12, the go the plan refused</b>. Two shots to take back: <b style="color:var(--lime4);">lay the par 5s to 95, not 108</b>, and <b style="color:var(--lime4);">every chip to a 6-foot circle</b>.' },
+  footnote: 'Data = Clippd shot-by-shot, 75 rows, reconciled to the Clippd card (77 · 9/14 FW · 12/18 GIR · 0/6 up-and-down) · a missing shot number is a penalty stroke (H12, H16), both excluded from the band chart · <b>leave = card yardage less tee travel</b>, the plan’s own arithmetic · full derivation and disclosures on file in house.',
+  identity: 'RC Greenlight · Raw<br>Rivermont GC · 1 Sep 2026'
+};
+
+var D = (window.__REPORT_DATA && Object.keys(window.__REPORT_DATA).length) ? window.__REPORT_DATA : DEFAULT_DATA;
+
+function esc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+/* rev292 (owner 2026-10-15: the coach's logo on their reports): THE COACH'S LOGO on a coach-built sheet, top right of the
+   header. Which logo is decided once, server-side (report-theme.js coachLogoFor): '' for an academy-led lockup, which draws
+   the logo in the lockup itself. Kept whole (contain, never cropped), light artwork on the dark header. None on file →
+   nothing, and the sheet is exactly as before. */
+function coachLogoMark(d){ var u=String((d&&d.coachLogo)||''); if(!/^(https?:|data:image\/)/i.test(u)) return '';
+  return '<img src="'+u.replace(/"/g,'%22')+'" alt="'+esc(((d.academy||d.coachName||'')+' logo').trim()).replace(/"/g,'&quot;')+'" style="display:block;height:26px;max-width:120px;object-fit:contain;">'; }
+/* THE FELT BAR IS NEVER DROPPED (rev169, 2026-09-22). rev164 told the model to OMIT `felt` when no player
+ * or coach words were supplied — correct — but render() read d.felt.label unguarded, so every Raw built
+ * without a quote threw and rendered a blank desk. The gold standard's rule: the bar stays, in its
+ * not-on-file state, until the player's own sentence arrives. */
+var NOFELT = { label: 'Your read on it \u2014 not yet on file', text: 'Send one sentence on how this round felt.', evidenceLabel: '', evidenceHead: '', evidence: '' };
+function rich(s){ return String(s==null?'':s); } // pre-escaped inline markup (bold spans) — trusted, builder-composed only
+/* MISSING RENDERS AN EM DASH, NEVER THE LITERAL STRING "undefined"/"null" (fixed 2026-09-15, the
+ * a junior's test-build PDF: PAR UNDEFINED, BIRDIES null, and "undefined" leaking into every hole
+ * row's PAR/YDS/SCORE cell — every one was a raw `+d.par+`/`+h.yds+` concatenation with no guard,
+ * same class of defect CLAUDE.md already names for colour-coded cells ("a blank cell is a grade,
+ * not a gap"). Use for every scalar that CAN legitimately be missing on thin input data. */
+function fld(v){ return v==null||v===''?'—':v; }
+/* NUMBERS PRINT AT TWO DECIMALS AT MOST (rev219, owner 2026-10-07, a junior's West Pines R1 printed
+ * "-0.5900000000000001" and "+0.6699999999999999" in the field columns: floating-point sums passed through
+ * as raw text). Any numeric cell is rounded to 2 dp, trailing zeros dropped, a + kept on positives
+ * when the source carried a sign. Words ("E", "—") pass through untouched. */
+function num2(v){
+  if(v==null||v==='') return '—';
+  var s=String(v).trim().replace(/\u2212/g,'-');
+  if(!/^[+-]?\d*\.?\d+(e[+-]?\d+)?$/i.test(s)) return v;
+  var n=Math.round(parseFloat(s)*100)/100; if(n===0) n=0;
+  var signed=/^[+-]/.test(s)||typeof v==='number';
+  return (n>0&&signed?'+':'')+String(n);
+}
+
+/* ---- rule verdict → colour/label, straight off nn-grade.js's states (never re-derive) ---- */
+function ruleTone(r){
+  if (r.state === 'level') return { s: r.level || 'NOT MEASURED', c: /HIGH/.test(r.level) ? 'redT' : (/MEDIUM/.test(r.level) ? 'bogT' : 'g700'), bar: /HIGH/.test(r.level) ? 'red6' : (/MEDIUM/.test(r.level) ? 'bog' : 'g500') };
+  if (r.state === 'kept') return { s: 'KEPT', c: 'g700', bar: 'g500' };
+  if (r.state === 'broken') return { s: 'ATTENTION · ' + (r.stat||''), c: 'redT', bar: 'red6' };
+  if (r.state === 'attention') return { s: 'NOT CONFIRMED · ' + (r.stat||''), c: 'bogT', bar: 'bog' };
+  if (r.state === 'no-opportunity') return { s: 'NO OPPORTUNITY', c: 'ink5', bar: 'ink5' };
+  return { s: 'NOT MEASURED', c: 'ink5', bar: 'ink5' };
+}
+function tintOf(t){ return t ? 'background:color-mix(in oklch,var(--'+t+') '+(t==='lime'?9:10)+'%,transparent);' : ''; }
+
+/* TOP 3 / BOTTOM 3 (rev313, owner 2026-10-18) — the score strip, the three holes that gained most and gave most back
+ * (ranked in raw-report-builder.js rankHoles, never here: this only draws the hole numbers it was handed), the leader
+ * beside them, and one decision per bottom-3 hole. Every figure is read off the hole's own row in d.holes. A report
+ * built before rev313 carries no topBottom and keeps its 18-row grid; so does a plan-graded round. */
+function numIn(v){ if(v==null||v==='') return null; var s=String(v).trim().replace(/−/g,'-'); if(/^E$/i.test(s)) return 0; var n=parseFloat(s); return isFinite(n)?n:null; }
+function signed(n){ if(n==null) return '—'; n=Math.round(n*100)/100; if(n===0) return 'E'; return (n>0?'+':'−')+String(Math.abs(n)); }
+function signInk(n){ return n==null ? 'ink5' : (n>0 ? 'g700' : (n<0 ? 'bogT' : 'ink7')); }
+function scoreMark(h){
+  var s=numIn(h.score), p=numIn(h.par), dl=(s!=null&&p!=null)?s-p:null;
+  var st = dl==null?'color:var(--ink5);':(dl<=-2?'background:var(--g700);color:#fff;border-radius:50%;':(dl===-1?'background:color-mix(in oklch,var(--g500) 28%,#fff);color:var(--g700);border-radius:50%;box-shadow:inset 0 0 0 1px var(--g500);':(dl===0?'color:var(--ink7);':(dl===1?'background:color-mix(in oklch,var(--bog) 25%,#fff);color:var(--bogT);box-shadow:inset 0 0 0 1px var(--bog);border-radius:3px;':'background:var(--red6);color:#fff;border-radius:3px;'))));
+  return '<span class="mono sm" style="'+st+'">'+esc(fld(h.score))+'</span>';
+}
+function stripHtml(d){
+  var hs=(d.holes||[]).slice().sort(function(a,b){return a.h-b.h;});
+  var sum=function(a,k){ var t=0, any=false; a.forEach(function(h){ var v=numIn(h[k]); if(v!=null){ t+=v; any=true; } }); return any?t:'—'; };
+  var cell=function(h){ return '<div class="sc"><span class="mono">'+esc(fld(h.h))+'</span><span class="mono">'+esc(fld(h.par))+'</span>'+scoreMark(h)+'</div>'; };
+  var tot=function(lbl,a){ return '<div class="st"><span class="kick">'+lbl+'</span><span class="mono">'+sum(a,'par')+'</span><span class="mono" style="font-size:10px;font-weight:700;color:var(--ink9);">'+sum(a,'score')+'</span></div>'; };
+  var out=hs.slice(0,9), inn=hs.slice(9);
+  return '<div class="strip"><div class="sl"><span class="kick">Hole</span><span class="kick">Par</span><span class="kick" style="margin-top:3px;">Score</span></div>'+
+    '<div class="sr">'+out.map(cell).join('')+'</div>'+tot('Out',out)+
+    '<div class="sr">'+inn.map(cell).join('')+'</div>'+tot('In',inn)+tot('Tot',hs)+'</div>';
+}
+/* WHERE THE STROKES CAME FROM (rev314, owner 2026-10-18) — drawn from d.patterns (automation/round-patterns.js, counted by
+ * the builder from the shot log; nothing here counts). Owner 2026-10-18: "put the birdie and other positive data first followed
+ * by bogey roots": each birdie under the area of the shot that made it, then each bogey under the shot that started it; then
+ * bounce-back, par 3s / 4s / 5s, three six-hole stretches and the par 5s, in the order played from the start hole (hole 1 unless
+ * someone said otherwise: "Most likely the starting hole is one"). */
+/* Rev 362 (owner 2026-11-04: "Clutch factor needs its own section"): the five Clutch Factors in one band, each in full,
+   each from the builder's own count; a measure with nothing to count reads "—" and says why. */
+/* Rev 362 (owner 2026-11-04: "We could put decisions gained where the read was"): DECISION GAINED — the choice apart from the
+   strike (decision-gained.js, counted by the builder): the par-5 go / lay-up record against the house rules' own plan, and
+   Played / Converted in band against the player's good bands from their OTHER rounds. Nothing invented: a part with nothing
+   to count says so. */
+function decisionHtml(d){
+  var G=d.decision; if(!G) return '';
+  var planWord=function(p){ return p==='call'?'the player’s call':(p==='go'?'the go was the plan':(p==='lay up'?'the lay-up was the plan':'no plan read')); };
+  var did=function(c){ return c==='lay up'?'laid up':(c==='go'?'went for it':esc(c)); };
+  var p5=G.par5||[], B=G.band, one=function(f){ return p5.length && p5.every(function(x){ return f(x)===f(p5[0]); }); };
+  var p5v = G.graded ? 'held '+esc(G.held)+' of '+esc(G.graded) : (p5.length ? '—' : 'none');
+  var p5s = !p5.length ? 'no par-5 second shot from 200–299 yd'
+    : (one(function(x){ return x.chose; })
+        ? p5.map(function(x){ return 'H'+esc(x.hole); }).join(' · ')+' '+did(p5[0].chose)+(p5.some(function(x){ return x.leave!=null; }) ? ' → '+p5.filter(function(x){ return x.leave!=null; }).map(function(x){ return esc(x.leave); }).join(', ') : '')
+        : p5.map(function(x){ return 'H'+esc(x.hole)+' '+did(x.chose); }).join(' · '))+
+      (one(function(x){ return x.plan; }) ? ' · '+planWord(p5[0].plan) : '')+
+      (p5.some(function(x){ return x.deadZone; }) ? ' · a dead-zone leave' : '');
+  var cell=function(k,v,sub){ return '<div style="min-width:0;"><div class="kick" style="color:var(--g300);font-size:6.8px;line-height:1.1;">'+k+'</div>'+
+    '<div style="display:flex;align-items:baseline;gap:6px;min-width:0;"><span style="font-family:var(--fd);font-weight:800;font-size:13px;color:var(--lime4);line-height:1.1;flex:0 0 auto;">'+v+'</span>'+
+    '<span class="mono dgs" style="font-size:7.2px;color:var(--g200);line-height:1.2;min-width:0;">'+sub+'</span></div></div>'; };
+  var played = B ? esc(B.played)+' of '+esc(B.approaches) : '—';
+  var playedSub = B ? 'good bands '+esc((B.bands||[]).join(' · ')) : 'good bands need more rounds on file';
+  var conv = B ? esc(B.converted)+' of '+esc(B.played) : '—';
+  var convSub = B ? 'other bands '+esc(B.otherGreens)+' of '+esc(B.other) : 'once the bands are known';
+  return '<div style="background:var(--g900);border-radius:11px;padding:5px 13px;display:grid;grid-template-columns:128px 1.7fr 1.2fr .8fr;gap:10px;align-items:center;flex:0 0 auto;">'+
+    '<div style="min-width:0;"><div style="font-family:var(--fd);font-weight:800;font-size:13px;color:var(--paper2);line-height:1;white-space:nowrap;">Decision Gained</div><div class="mono" style="font-size:6.6px;color:var(--g300);line-height:1.2;margin-top:2px;white-space:nowrap;">the choice, not the strike</div>'+(B&&B.from?'<div class="mono" style="font-size:6.6px;color:var(--g300);line-height:1.2;white-space:nowrap;">bands from '+esc(B.from)+' other round'+(B.from===1?'':'s')+'</div>':'')+'</div>'+
+    cell('Par-5 go or lay-up', p5v, p5s)+cell('Played in band', played, playedSub)+cell('Converted in band', conv, convSub)+'</div>';
+}
+/* Rev 362 (owner 2026-11-04: "Yes versus field"): the header names what the round is graded against — the plan on a plan
+   round, the field (or the leader / the low round) on a ranked one, nothing when neither was read. */
+function vsLine(d){
+  if (d.gridMode==='plan') return 'vs the plan';
+  var T=d.topBottom; if(!T) return '';
+  return T.by==='field' ? 'vs the field' : (T.by==='leader' ? (d.compKind==='low' ? 'vs the low round' : 'vs the leader') : '');
+}
+function clutchHtml(d){
+  var C=d.clutch; if(!C) return '';
+  var sg=function(n){ return n==null?'—':(n===0?'E':(n>0?'+':'−')+Math.abs(n)); };
+  var frac=function(r){ return r&&r.att ? esc(r.made)+' / '+esc(r.att) : '—'; };
+  var bsHoles=(C.ballStriking&&C.ballStriking.holes||[]).map(function(x){ return 'H'+esc(x.h)+' '+(x.toPar===0?'par':(x.toPar<0?'birdie':(x.toPar===1?'bogey':'+'+esc(x.toPar)))); }).join(' · ');
+  var R=C.response, CL=C.closing;
+  /* v18.3 (owner 2026-11-13: "if there are no clutch factor putting stats...the player is doing something really good and stress
+     free"): a stat the round never tested reads CLEAN in green, never a dash; the fraction's denominator is its times tested. */
+  var D=C.dominance||null, T=(D&&D.tested)||{};
+  var clean='<span style="color:var(--g700);">Clean</span>';
+  var known=function(r){ return !!r; };
+  var tiles=[
+    ['Clutch Factor Putting', C.putting&&C.putting.att ? frac(C.putting) : (known(C.putting)?clean:'—'), C.putting&&C.putting.att ? 'holed, 5 ft+ for par' : 'none from 5 ft+'],
+    ['Clutch Factor Ball Striking', C.ballStriking&&C.ballStriking.att ? frac(C.ballStriking) : (D&&D.achieved!=null?clean:'—'), C.ballStriking&&C.ballStriking.att ? bsHoles : 'no trouble hole'],
+    ['Clutch Factor Response', R&&R.att ? esc(R.stopped)+' / '+esc(R.att)+' · '+esc(R.answered)+' / '+esc(R.att) : (R?clean:'—'), R&&R.att ? 'stopped · answered' : 'no bogey to answer'],
+    ['Clutch Factor Damage Control', C.damageControl&&C.damageControl.att ? frac(C.damageControl) : (D&&D.achieved!=null?clean:'—'), C.damageControl&&C.damageControl.att ? 'held to bogey' : 'no trouble hole'],
+    ['Clutch Factor Closing', CL ? sg(CL.toPar)+(CL.vsField!=null?' · '+(CL.vsField>=0?'+':'−')+Math.abs(CL.vsField).toFixed(1):'') : '—', CL ? 'last nine, '+(CL.behind?esc(CL.behind)+' back':'led') : 'gap to lead not given']
+  ].map(function(t){ return '<div class="ct"><div class="kick">'+t[0]+'</div><div class="r"><span class="v">'+t[1]+'</span><span class="s">'+t[2]+'</span></div></div>'; }).join('');
+  /* v18.3: Clutch Factor Dominance — 2 or fewer Clutch Factor Putting attempts and no Ball Striking, Response or Damage Control
+     attempt (metrics.dominanceOf). Achieved: the label itself reads "Clutch Factor Dominance"; otherwise the round's times tested. */
+  var dom = D&&D.achieved===true
+    ? '<div class="kick" style="font-size:8.5px;font-weight:800;color:var(--g700);line-height:1.1;">Dominance</div><div class="mono" style="font-size:6.2px;color:var(--ink5);line-height:1.2;">tested '+esc(D.total)+(D.total===1?' time':' times')+'</div>'
+    : (D&&D.achieved===false ? '<div class="mono" style="font-size:6.2px;color:var(--ink5);line-height:1.2;">tested '+esc(D.total)+' times</div>' : '<div class="mono" style="font-size:6.2px;color:var(--ink5);line-height:1.2;">our own measures</div>');
+  /* v20 (house rules v20): Clutch Rating, Comeback Factor, Rule Plus/Minus, Strokes Above The Cut (clutch-rating.js), tour lines beside. */
+  var K=C.rating, sgn=function(v){ return v==null?'—':(v>0?'+':(v<0?'−':''))+Math.abs(v).toFixed(1); };
+  var strip = K ? '<div class="cs">'+
+    '<span>Clutch Rating <b>'+esc(K.clutchRating.toFixed(1))+'</b> holes kept of 18 · tour '+esc(K.tour.clutchRating.toFixed(1))+'</span>'+
+    '<span>Comeback Factor <b>'+(K.comebackFactor==null?'<span style="color:var(--g700);font-size:7.4px;">Clean</span>':esc(K.comebackFactor))+'</b> '+(K.comebackFactor==null?'no bad shot':esc(K.comebacks)+' of '+esc(K.tested)+' saved · tour 100')+'</span>'+
+    /* Rev 395 (house rules v20.1, owner: "maybe plus minus is simply a win / loss"): holes won against the field, W–L, every rule kept / one not kept */
+    '<span>Rule Plus/Minus <b>'+(K.rulePlusMinus&&K.rulePlusMinus.won?esc(K.rulePlusMinus.won.kept.won+'–'+K.rulePlusMinus.won.kept.lost)+' / '+esc(K.rulePlusMinus.won.notKept.won+'–'+K.rulePlusMinus.won.notKept.lost):(K.rulePlusMinus?sgn(K.rulePlusMinus.kept)+' / '+sgn(K.rulePlusMinus.broken):'—'))+'</b> '+(K.rulePlusMinus?(K.rulePlusMinus.won?'won–lost vs field, kept / not':'kept / not kept vs field'):'field not on file')+'</span>'+
+    '<span>Strokes Above The Cut <b>'+sgn(K.strokesAboveCut)+'</b> winners +5</span>'+
+    /* Rev 418 (house rules v20.2): Big Time Shot — from 40+ yd, a par-3 tee shot or a short par 4 drive, inside 6 ft or holed (clutch-rating bigTime) */
+    (K.bigTimeShot?'<span>Big Time Shot <b>'+esc(K.bigTimeShot.value)+'</b> inside 6 ft · tour '+esc(K.tour.bigTime!=null?K.tour.bigTime.toFixed(1):'1.0')+'</span>':'')+'</div>' : '';
+  return '<div class="cfx"><div><div class="kick" style="font-size:8.5px;font-weight:700;color:var(--ink9);line-height:1.1;">Clutch<br>Factor</div>'+dom+'</div><div><div class="cg">'+tiles+'</div>'+strip+'</div></div>';
+}
+function patHtml(d){
+  var P=d.patterns; if(!P||!P.roots||!P.makers) return '';
+  var AREAS=['Off the tee','Approach','Short game','Putting'];
+  var sg=function(n){ return n==null?'—':(n===0?'E':(n>0?'+':'−')+Math.abs(n)); };
+  // the holes first (so a long row can only lose its notes), then the cause once when every hole shares it
+  var list=function(a){ if(!a.length) return '';
+    var holes=a.map(function(x){ return '<b>H'+esc(x.h)+'</b>'; }).join(' ');
+    var notes=a.map(function(x){ return x.note; }), same=notes.every(function(n){ return n===notes[0]; });
+    var pen=a.filter(function(x){ return x.penalty; }).map(function(x){ return 'H'+esc(x.h); });
+    var why=same ? esc(notes[0]) : a.map(function(x){ return 'H'+esc(x.h)+' '+esc(x.note); }).join(' · ');
+    return holes+' <span style="color:var(--ink5);">'+why+(pen.length?' · '+pen.join(' ')+' + penalty':'')+'</span>';
+  };
+  var rows=AREAS.map(function(a){ var r=P.roots[a]||[], m=P.makers[a]||[];
+    return '<div class="ar"><span class="kick" style="font-size:7px;color:var(--ink5);">'+a+'</span>'+
+      '<span><span class="cn" style="color:var(--'+(m.length?'g700':'ink5')+');">'+m.length+'</span>'+list(m)+'</span>'+
+      '<span><span class="cn" style="color:var(--'+(r.length?'bogT':'ink5')+');">'+r.length+'</span>'+list(r)+'</span></div>'; }).join('');
+  var pt=P.parType||[], vfOk=pt.length&&pt.every(function(t){ return t.vsField!=null; });
+  var vf=vfOk ? 'vs field '+pt.map(function(t){ return '<b style="color:var(--'+signInk(t.vsField)+');">'+signed(t.vsField)+'</b>'; }).join(' · ') : 'field not on file';
+  var p5=P.par5||[], went=p5.filter(function(x){ return x.went; }), lay=p5.filter(function(x){ return !x.went; });
+  var sum=function(a){ return a.reduce(function(t,x){ return t+x.toPar; },0); };
+  // rev318: each band named once, in the order played — "128, 130 (121–140) · 152 (141–160)"
+  var bandLeaves=function(a){ var g=[]; a.forEach(function(x){ var k=x.band||'', o=g.filter(function(y){ return y.k===k; })[0]; if(!o){ o={k:k,v:[]}; g.push(o); } o.v.push(esc(x.leave)); });
+    return g.map(function(o){ return o.v.join(', ')+(o.k?' ('+esc(o.k)+')':''); }).join(' · '); };
+  var b=P.bounce||{made:0,att:0,missed:[]};
+  /* v17.2 (owner 2026-11-01: "Build all" of the new Clutch Factor Response, Damage Control and Closing): Clutch Factor Response, counted by the builder in the order
+     played (metrics.clutchFactorResponse), takes the bounce-back tile; bounce-back stays as its second line. Clutch Factor
+     Closing rides the six-hole tile when the coach gave the gap at the start of the round. Rounds built before keep the tile. */
+  var R=d.clutch ? null : P.response, C=d.clutch ? null : P.closing;   // Rev 362: the Clutch Factor section carries both
+  var bb=(b.att ? 'bounce-back '+b.made+' of '+b.att : 'no bogeys');
+  var resp = R ? ['Clutch Factor Response', R.att ? 'stopped '+R.stopped+' of '+R.att+' · answered '+R.answered+' of '+R.att : '—',
+      (R.att ? 'the 3 holes after a bogey · ' : 'no bogey with 3 holes to play · ')+bb]
+    : ['Bounce-back', b.att ? b.made+' of '+b.att+' <span style="font-family:var(--fs);font-weight:500;font-size:7.4px;color:var(--ink5);">par or better next</span>' : '—',
+      (b.att ? (b.missed.length?'missed after '+b.missed.map(function(n){ return 'H'+esc(n); }).join(' '):'after every bogey') : 'no bogeys')];
+  var closeLine = C ? 'Clutch Factor Closing, from '+(C.behind? C.behind+' back':'the lead')+': '+sg(C.toPar)+(C.vsField!=null?' · '+(C.vsField>=0?'+':'−')+Math.abs(C.vsField).toFixed(1)+' vs field':'') : '';
+  var tiles=[
+    resp,
+    ['Par 3s · 4s · 5s', pt.map(function(t){ return sg(t.toPar); }).join(' · '), 'to par · '+vf],
+    ['Six-hole stretches', (P.stretches||[]).map(function(x){ return sg(x.toPar); }).join(' · '), closeLine ? esc(closeLine) : 'opening · middle · closing · from H'+esc(P.start)],
+    ['Par 5s', p5.length ? 'went '+went.length+' '+(went.length?sg(sum(went)):'')+' · laid up '+lay.length+' '+(lay.length?sg(sum(lay)):'') : '—',
+      lay.length ? 'left '+bandLeaves(lay) : (p5.length?'no lay-ups':'no par 5s')]
+  ].map(function(t){ return '<div class="ti"><div class="kick" style="font-size:6.8px;color:var(--ink5);">'+t[0]+'</div><div class="v">'+t[1]+'</div><div class="s">'+t[2]+'</div></div>'; }).join('');
+  return '<div class="pat"><div><div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1px;"><span class="kick" style="font-size:8.5px;font-weight:700;color:var(--ink9);">Where the strokes came from</span><span class="mono" style="font-size:7.5px;color:var(--ink5);">the earliest link on each hole</span></div>'+
+    '<div class="ar hd"><span></span><span class="kick" style="font-size:7px;color:var(--g700);">Birdies made · '+esc(P.birdies)+'</span><span class="kick" style="font-size:7px;color:var(--bogT);">Bogeys started · '+esc(P.bogeys)+'</span></div>'+rows+'</div>'+
+    '<div class="tl">'+tiles+'</div></div>';
+}
+function topBottomHtml(d){
+  var T=d.topBottom, byH={}; (d.holes||[]).forEach(function(h){ byH[h.h]=h; });
+  /* rev324 (owner 2026-10-21): the card handed in may be the LOW ROUND OF THE DAY, not the leader's — the builder's leader
+     check says which (d.compKind 'low'), and the column and every line under it name that round. */
+  var LOW = d.compKind==='low', vsWho = LOW ? 'the low round' : 'the leader';
+  var byWord = T.by==='field' ? 'ranked vs the field (course stats)' : (T.by==='leader' ? 'ranked vs '+vsWho : 'ranked by score to par');
+  var head='<div class="tb" style="background:var(--g950);color:var(--g200);padding-top:2px;padding-bottom:2px;flex:0 0 auto;">'+['H','PAR',(d.units==='m'?'M':'YDS'),'SC','VS FIELD','FIELD',(LOW?'VS LOW':'VS LDR'),'KEY SHOT'].map(function(t){ return '<span class="kick" style="font-size:7px;">'+t+'</span>'; }).join('')+'</div>';
+  var row=function(n,good,last){
+    var h=byH[n]||{h:n}, f=numIn(h.vfld), l=numIn(h.vldr), tone=good?'g500':'bog';
+    return '<div class="tb tr" style="border-left:3px solid var(--'+tone+');background:color-mix(in oklch,var(--'+tone+') 6%,#fff);'+(last?(good?'border-bottom:2px solid var(--bs);':''):'border-bottom:1px solid var(--bs);')+'">'+
+      '<span class="mono" style="font-weight:700;color:var(--ink9);">'+esc(fld(h.h))+'</span><span class="mono" style="color:var(--ink5);">'+esc(fld(h.par))+'</span><span class="mono" style="color:var(--ink5);">'+esc(fld(h.yds))+'</span>'+
+      '<span>'+scoreMark(h)+'</span><span class="mono" style="font-weight:700;color:var(--'+signInk(f)+');">'+signed(f)+'</span><span class="mono" style="color:var(--ink5);">'+signed(numIn(h.field))+'</span><span class="mono" style="color:var(--'+signInk(l)+');">'+signed(l)+'</span>'+
+      '<span style="color:var(--ink7);font-size:8.8px;line-height:1.15;">'+rich(h.keyShot)+'</span></div>';
+  };
+  var best=T.best||[], worst=T.worst||[];
+  var sums = (T.gain!=null&&T.loss!=null) ? '<span class="mono" style="font-size:8px;flex:0 0 auto;"><b style="color:var(--'+signInk(T.gain)+');">top 3 '+signed(T.gain)+'</b> <span style="color:var(--ink5);">·</span> <b style="color:var(--'+signInk(T.loss)+');">bottom 3 '+signed(T.loss)+'</b></span>' : '';
+  var lname=function(a){ return a.map(function(x){ return 'H'+esc(x.h)+' ('+signed(x.v)+')'; }).join(' · '); };
+  var foot = T.leader
+    ? '<span class="kick" style="font-size:7.5px;color:var(--ink5);flex:0 0 auto;">vs '+vsWho+'</span><span style="font-size:8.6px;color:var(--ink7);">best 3 vs '+vsWho+' <b style="color:var(--g700);">'+lname(T.leader.best)+'</b> · worst 3 vs '+vsWho+' <b style="color:var(--bogT);">'+lname(T.leader.worst)+'</b></span>'
+    : '<span style="font-size:8.6px;color:var(--ink5);">'+(T.by==='field' ? 'Leader’s card not read this round, so VS LDR reads —.' : (T.by==='leader' ? 'Course stats not read this round, so the holes are ranked vs '+vsWho+' and FIELD reads —.' : 'No course stats or leader card read this round, so the holes are ranked by score to par.'))+'</span>';
+  var dec=(d.decisions||[]).map(function(x,i){ return '<div class="dc"><span class="dn">'+(i+1)+'</span><span class="dt"><b style="color:var(--lime4);">H'+esc(x.hole)+'</b> — '+esc(x.text)+'</span></div>'; }).join('');
+  return '<div class="tbw" style="margin-top:6px;display:flex;flex-direction:column;gap:5px;flex:1;min-height:0;">'+
+    stripHtml(d)+
+    '<div class="tbx" style="background:#fff;border:1px solid var(--bs);border-radius:12px;overflow:hidden;">'+
+      '<div style="display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:3px 10px 2px;flex:0 0 auto;"><span class="kick" style="font-size:8.5px;font-weight:700;color:var(--ink9);">Where the round was won and lost <span style="color:var(--ink5);font-weight:400;">· '+byWord+'</span></span>'+sums+'</div>'+
+      head+best.map(function(n,i){ return row(n,true,i===best.length-1); }).join('')+worst.map(function(n,i){ return row(n,false,i===worst.length-1); }).join('')+
+      '<div style="display:flex;gap:10px;align-items:baseline;padding:2px 10px 3px;border-top:1px solid var(--bs);background:var(--paper1);flex:0 0 auto;">'+foot+'</div></div>'+
+    patHtml(d)+
+    '<div class="dbx"><div style="display:flex;align-items:baseline;justify-content:space-between;gap:10px;"><span class="kick" style="color:var(--lime);font-size:8.5px;font-weight:700;">Into the next '+(d.finalRound?'start':'round')+' · three decisions</span><span class="mono" style="font-size:7.5px;color:var(--g300);">one per bottom-3 hole</span></div>'+
+      '<div class="dg">'+dec+'</div></div>'+
+  '</div>';
+}
+function toneColor(t){ return t==='f' ? 'var(--redT)' : (t==='a' ? 'var(--bogT)' : (t==='g' ? 'var(--g700)' : 'inherit')); }
+
+function render(d){
+  var f = d.facets, mode = d.gridMode;
+  var topMode = mode!=='plan' && !!d.topBottom;   // rev313: a ranked round draws top 3 / bottom 3; old reports + plan rounds keep the grid
+  var head1 = mode==='plan' ? 'PLAN → LEAVE' : (d.compKind==='low' ? 'VLOW' : 'VLDR'), head2 = mode==='plan' ? 'LEAVE' : 'VFLD', head3 = mode==='plan' ? 'RULE' : 'FIELD';
+  var facetHtml = ['ott','app','arg','putt'].map(function(k){
+    var c = f[k];
+    if (k==='app'){
+      return '<div class="fcard"><span class="cap" style="background:'+c.cap+';"></span>'+
+        '<div class="kick" style="color:var(--ink5);margin-bottom:2px;">Approach · GIR ('+(c.unit==='m'?'m':'yd')+')</div>'+
+        '<div style="margin-bottom:6px;"><span style="font-family:var(--fd);font-weight:800;font-size:29px;color:var(--ink9);line-height:.8;">'+esc(c.girTotal)+'</span></div>'+
+        c.bands.map(function(b){
+          var label=b[0], n=b[1], rate=b[2];
+          var barW = rate==null ? 0 : rate, color = rate==null ? 'var(--ink5)' : (rate>=90?'var(--g500)':(rate>=50?'var(--bog)':'var(--red6)'));
+          var tcolor = rate==null ? 'var(--ink5)' : (rate>=90?'var(--g700)':(rate>=50?'var(--bogT)':'var(--redT)'));
+          return '<div class="pb"><span class="pbl">'+esc(label)+'<span style="color:var(--ink5);"> ·'+n+'</span></span><div class="pbt">'+(rate!=null?'<div style="width:'+barW+'%;background:'+color+';"></div>':'')+'</div><span class="pbv" style="color:'+tcolor+';">'+(rate==null?'—':rate+'%')+'</span></div>';
+        }).join('')+
+        '<div class="bl" style="background:color-mix(in oklch,var(--g500) 20%,#fff);"><span class="kick" style="color:var(--g700);font-size:7.5px;">'+esc(c.chipLabel)+'</span><span class="mono" style="font-size:9px;color:var(--g700);font-weight:700;">'+esc(c.chipVal)+'</span></div></div>';
+    }
+    var big = k==='ott' ? c.avg : (k==='arg' ? c.scrambled : c.total);
+    var bigNote = k==='ott' ? c.avgNote : (k==='arg' ? 'scrambled' : c.totalNote);
+    var title = k==='ott' ? 'Off the Tee' : (k==='arg' ? 'Around the Green' : 'Putting');
+    return '<div class="fcard"><span class="cap" style="background:'+c.cap+';"></span>'+
+      '<div class="kick" style="color:var(--ink5);margin-bottom:2px;">'+title+'</div>'+
+      '<div style="display:flex;align-items:baseline;gap:5px;margin-bottom:6px;"><span style="font-family:var(--fd);font-weight:800;font-size:29px;color:var(--ink9);line-height:.8;">'+esc(big)+'</span><span class="mono" style="font-size:9px;color:var(--ink5);">'+esc(bigNote)+'</span></div>'+
+      c.rows.map(function(r){return '<div class="frow"><span class="l">'+esc(r[0])+'</span><span class="v" style="color:'+toneColor(r[2])+';">'+esc(r[1])+'</span></div>';}).join('')+
+      // Rev 362: a card with no chip (the Clutch Factor chips moved to their own section) draws none
+      (c.chipLabel ? '<div class="bl" style="background:color-mix(in oklch,'+c.cap+' 18%,#fff);flex-direction:column;align-items:flex-start;gap:2px;"><span class="kick" style="color:var(--bogT);font-size:7.5px;">'+esc(c.chipLabel)+'</span><span class="mono" style="font-size:9px;color:var(--bogT);font-weight:700;">'+esc(c.chipVal)+'</span></div>' : '')+'</div>';
+  }).join('');
+
+  var swotHtml = [['strengths','Strengths','g700','g500','what held the card'],['next','Next to master','bogT','bog','where the shots are'],['opportunities','Opportunities','g800','lime','the plan’s edge is in here'],['threats','Threats','redT','red6','what to navigate']]
+    .map(function(s){
+      return '<div class="swot"><span class="cap" style="position:absolute;top:0;left:0;right:0;height:3px;background:var(--'+s[3]+');"></span>'+
+        '<div style="display:flex;align-items:baseline;gap:6px;margin:1px 0 3px;"><span class="kick" style="color:var(--'+s[2]+');font-size:9px;font-weight:700;">'+s[1]+'</span><span style="font-size:8px;color:var(--ink5);">'+s[4]+'</span></div>'+
+        '<ul>'+(d.swot[s[0]]||[]).map(function(li){return '<li style="--d:var(--'+s[3]+');">'+rich(li)+'</li>';}).join('')+'</ul></div>';
+    }).join('');
+
+  var rulesHtml = d.rules.map(function(r){
+    var t = ruleTone(r);
+    return '<div class="nn"><span class="t" style="background:var(--'+t.bar+');"></span>'+
+      '<div class="kick" style="color:var(--ink5);font-size:7px;margin-top:2px;">Rule 0'+r.n+' · '+esc(r.name)+'</div>'+
+      '<div class="s" style="color:var(--'+t.c+');">'+esc(t.s)+(r.cause?' · '+esc(r.cause):'')+'</div>'+
+      '<div class="d'+(r.state==='level'?' mono':'')+'"'+(r.state==='level'?' style="font-size:6.6px;color:var(--ink5);"':'')+'>'+esc(r.detail)+'</div></div>';
+  }).join('');
+
+  var gridHead = '<div class="hr" style="background:var(--g950);color:var(--g200);flex:0 0 auto;padding-top:3px;padding-bottom:3px;"><span class="kick" style="font-size:7px;">H</span><span class="kick" style="font-size:7px;">PAR</span><span class="kick" style="font-size:7px;">'+(d.units==='m'?'M':'YDS')+'</span><span class="kick" style="font-size:7px;">TEE</span><span class="kick" style="font-size:7px;">'+esc((d.player||'').split(' ')[0].slice(0,2).toUpperCase())+'</span><span class="kick" style="font-size:7px;">'+head1+'</span><span class="kick" style="font-size:7px;">'+head2+'</span><span class="kick" style="font-size:7px;">'+head3+'</span><span class="kick" style="font-size:7px;">KEY SHOT</span></div>';
+
+  var rows = d.holes.map(function(h,i){
+    var col3 = mode==='plan' ? esc(h.plan) : num2(h.vldr);
+    var col4 = mode==='plan' ? esc(h.leave) : num2(h.vfld);
+    /* EVERY ROW EMITS NINE CELLS (rev170). The FIELD cell was bare text, not a span, so a round with no
+     * field figure emitted EIGHT grid children: KEY SHOT slid into the 44px FIELD column, wrapped to a
+     * word per line and pushed every row past its height (a player's Hendersonville CC Raw). */
+    var col5 = mode==='plan' ? (h.ruleFlag ? '<span class="rl" style="color:var(--'+(h.tint==='red6'?'redT':'bogT')+');">'+esc(h.ruleFlag)+'</span>' : '<span class="rl" style="color:var(--ink5);">—</span>') : '<span class="mono" style="color:var(--ink5);">'+num2(h.field)+'</span>';
+    return '<div class="hr row" style="flex:1;border-bottom:'+(i<17?'1px solid var(--bs);':'none;')+(h.tint?tintOf(h.tint):'')+'">'+
+      '<span class="mono" style="font-weight:700;color:var(--ink7);">'+fld(h.h)+'</span><span class="mono" style="color:var(--ink5);">'+fld(h.par)+'</span><span class="mono" style="color:var(--ink5);">'+fld(h.yds)+'</span>'+
+      '<span class="mono" style="font-size:8.5px;color:var(--'+(h.teeColor||'ink5')+');">'+esc(fld(String(h.tee==null?'':h.tee).trim()))+'</span><span class="mono" style="font-weight:700;color:var(--'+(h.teeColor||'ink5')+');">'+fld(h.score)+'</span>'+
+      '<span class="mono" style="color:var(--ink5);">'+col3+'</span><span class="mono" style="font-weight:700;color:var(--g700);">'+col4+'</span>'+col5+
+      '<span style="color:var(--ink7);">'+rich(h.keyShot)+'</span></div>';
+  }).join('');
+
+  var gridFoot = '<div class="hr" style="background:var(--g900);color:var(--g200);flex:0 0 auto;padding-top:4px;padding-bottom:4px;"><span class="kick" style="font-size:7px;">18</span><span class="mono" style="font-size:9px;font-weight:700;">'+fld(d.totals.par)+'</span><span class="mono" style="font-size:9px;color:var(--g300);">'+fld(d.totals.yards)+'</span><span class="mono" style="font-size:8px;color:var(--g300);">'+esc(d.totals.fw)+' FW</span><span class="mono" style="font-size:9px;font-weight:700;color:var(--lime4);">'+fld(d.round.score)+'</span><span class="mono" style="font-size:8px;color:var(--g300);">'+esc(d.round.note||'')+'</span><span class="mono" style="font-size:8px;color:var(--g300);">'+esc(d.totals.gir)+'</span><span class="rl" style="color:var(--g300);">'+esc(d.totals.flags||'')+'</span><span class="kick" style="font-size:7px;color:var(--g300);">R = non-negotiable · 6 FT / 24 FT = house rule</span></div>';
+
+  var html = '<div class="desk"><div class="sheet" data-screen-label="'+esc(d.player)+' Raw">'+
+    '<div style="background:var(--g950);color:#fff;padding:14px 28px 12px;position:relative;overflow:hidden;flex:0 0 auto;">'+
+      '<div style="position:relative;display:flex;align-items:center;justify-content:space-between;margin-bottom:11px;">'+
+        '<div data-rcgl-lock style="display:flex;align-items:center;gap:11px;"><div style="width:max-content;">'+
+          '<div style="font-family:var(--fd);font-weight:800;font-size:17px;letter-spacing:-.02em;line-height:.9;"><span style="color:#fff;">RCGreen</span><span style="color:var(--g400);">light</span></div>'+
+          '<div class="kick" style="color:var(--g200);margin-top:4px;">Every number ends with a choice</div></div></div>'+
+        '<div style="display:flex;align-items:center;gap:14px;">'+coachLogoMark(d)+'<div class="kick" style="color:var(--g300);">Distances in '+(d.units==='m'?'metres':'yards')+' · putting in feet</div></div></div>'+
+      '<div style="position:relative;display:flex;align-items:flex-end;justify-content:space-between;gap:24px;">'+
+        '<div style="width:max-content;"><div class="kick" style="color:var(--lime);font-size:9.5px;margin-bottom:6px;white-space:nowrap;">'+esc(d.event)+' · Par '+fld(d.par)+(vsLine(d)?' <span style="color:var(--g300);">· '+vsLine(d)+'</span>':'')+'</div>'+
+          '<h1 style="font-family:var(--fd);font-weight:800;font-size:38px;line-height:.88;letter-spacing:-.03em;">'+esc((d.player||'').split(' ')[0])+' <span style="color:var(--g400);">'+esc((d.player||'').split(' ').slice(1).join(' '))+'</span></h1></div>'+
+        '<div style="display:flex;gap:8px;flex:0 0 auto;">'+
+          '<div style="text-align:center;background:color-mix(in oklch,var(--lime) 22%,transparent);border:1px solid color-mix(in oklch,var(--lime) 45%,transparent);border-radius:9px;padding:6px 12px;"><div class="kick" style="color:var(--g200);margin-bottom:5px;">Round</div><div style="font-family:var(--fd);font-weight:800;font-size:22px;color:var(--lime4);line-height:.85;">'+fld(d.round.score)+'</div><div class="mono" style="font-size:9px;color:var(--lime4);margin-top:3px;white-space:nowrap;">'+esc(d.round.toPar)+' · '+esc(d.round.note||'')+'</div></div>'+
+          '<div style="text-align:center;background:rgba(255,255,255,.05);border:1px solid var(--bi);border-radius:9px;padding:6px 12px;"><div class="kick" style="color:var(--g300);margin-bottom:5px;">Putts</div><div style="font-family:var(--fd);font-weight:800;font-size:22px;color:#fff;line-height:.85;">'+fld(d.putts)+'</div></div>'+
+          '<div style="text-align:center;background:rgba(255,255,255,.05);border:1px solid var(--bi);border-radius:9px;padding:6px 12px;"><div class="kick" style="color:var(--g300);margin-bottom:5px;">Birdies</div><div style="font-family:var(--fd);font-weight:800;font-size:22px;color:var(--g400);line-height:.85;">'+fld(d.birdies)+'</div></div></div></div></div>'+
+    '<div style="flex:1;padding:8px 28px 0;display:flex;flex-direction:column;min-height:0;">'+
+    /* Rev 362 (owner 2026-11-04: "Drop the bar. Tough to get a read."): the read bar prints only when a read is on file. */
+    (d.felt && String(d.felt.text||'').trim() ? '' +
+    '<div style="background:var(--g900);border-radius:11px;padding:6px 13px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex:0 0 auto;">'+
+      '<div style="display:flex;align-items:center;gap:11px;flex:1 1 auto;min-width:0;"><div class="box2" aria-hidden="true"><i></i><i></i><i></i><i class="on"></i></div>'+
+        '<div style="min-width:0;flex:1;"><div class="kick" style="color:var(--g300);margin-bottom:3px;white-space:nowrap;">'+esc((d.felt||NOFELT).label)+'</div>'+
+          '<div style="font-family:var(--fd);font-weight:700;font-size:12.5px;color:var(--paper2);line-height:1.05;">'+esc((d.felt||NOFELT).text)+'</div></div></div>'+
+      '<div style="display:flex;align-items:center;gap:11px;flex:0 0 auto;"><div style="text-align:right;"><div class="kick" style="color:var(--g300);margin-bottom:3px;">'+esc((d.felt||NOFELT).evidenceLabel)+'</div>'+
+        '<div style="font-family:var(--fd);font-weight:800;font-size:12.5px;color:var(--lime4);line-height:1.05;white-space:nowrap;">'+esc((d.felt||NOFELT).evidenceHead)+'</div></div>'+
+        '<div class="mono" style="font-size:8.5px;color:var(--g200);line-height:1.28;border-left:1px solid var(--bi);padding-left:11px;width:150px;">'+esc((d.felt||NOFELT).evidence)+'</div></div></div>' : '')+
+    (d.decision ? '<div style="margin-top:'+(d.felt && String(d.felt.text||'').trim() ? 6 : 0)+'px;"></div>'+decisionHtml(d) : '')+
+    /* Rev 362 (owner 2026-11-05: "Move clutch factor section below decisions gained section") */
+    (d.clutch ? '<div style="margin-top:6px;"></div>'+clutchHtml(d) : '')+
+    '<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:'+((d.felt && String(d.felt.text||'').trim()) || d.decision ? 6 : 0)+'px;flex:0 0 auto;">'+facetHtml+'</div>'+
+    '<div style="display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:7px;flex:0 0 auto;">'+swotHtml+'</div>'+
+    '<div style="display:flex;gap:6px;margin-top:7px;flex:0 0 auto;">'+rulesHtml+'</div>'+
+    (topMode ? topBottomHtml(d) :
+    '<div style="margin-top:7px;flex:1;display:flex;flex-direction:column;min-height:0;background:#fff;border:1px solid var(--bs);border-radius:12px;overflow:hidden;">'+gridHead+'<div style="flex:1;display:flex;flex-direction:column;min-height:0;overflow:hidden;">'+rows+'</div>'+gridFoot+'</div>'+
+    (d.intoNext ? '<div style="display:flex;align-items:center;gap:14px;background:var(--g950);border-radius:11px;padding:9px 16px;margin-top:7px;flex:0 0 auto;"><span class="kick" style="color:var(--lime);flex:0 0 auto;">— '+esc(d.intoNext.kick)+'</span><span style="font-size:12px;color:var(--paper2);line-height:1.3;">'+rich(d.intoNext.text)+'</span></div>' : ''))+
+    '<div style="display:flex;align-items:center;justify-content:space-between;padding:3px 0 3px;gap:10px;flex:0 0 auto;"><div class="mono" style="font-size:6.6px;color:var(--ink5);line-height:1.28;">'+rich(d.footnote)+'</div><div class="kick" style="color:var(--ink5);text-align:right;line-height:1.6;flex:0 0 auto;white-space:nowrap;">'+rich(d.identity)+'</div></div>'+
+    '</div></div>'+
+    /* Rev 415 — PAGE 2 ON EVERY RAW (owner 2026-11-25: "lets go with 2"): the player vs the house rules, this round */
+    (d.rulesPage ? '<div class="sheet" id="sheet2" data-screen-label="'+esc(d.player)+' Raw · The house rules"></div>' : '')+
+    '</div>';
+  document.getElementById('root').innerHTML = html;
+  /* one round: the purpose row (the week's worst round vs the player's average) needs two rounds, so the Raw leaves it to the summary */
+  if (d.rulesPage) drawRulesPage(document.getElementById('sheet2'), d, (d.rulesPage.groups ? Object.assign({}, d.rulesPage, { groups: d.rulesPage.groups.filter(function (g) { return !/purpose/i.test(g.title || ''); }) }) : d.rulesPage), { single: true, kick: (d.event||'')+' · Round '+(d.roundNumber||(d.rulesPage.rounds||[])[0]||'')+' · Page 2 of 2', right: 'Round '+(d.roundNumber||(d.rulesPage.rounds||[])[0]||''), week: 'Round',
+    src: 'Counted from this round’s graded shot table, the same table page 1 was graded from', weekNote: 'Round = this round', foot: 'RC Greenlight · Raw<br>Page 2' });
+  fitBottom();
+}
+/* Rev 415: THE SAME RENDERER as tournament-summary.template.html, character for character (tools/tests/raw-page2-415.js) */
+  function drawRulesPage(el,d,P,T){
+    if(!el) return;
+    if(!P){ el.parentNode.removeChild(el); return; }
+    var mast2='<div style="background:var(--g950);color:#fff;padding:14px 28px 12px;flex:0 0 auto;">'+
+      '<div style="display:flex;align-items:flex-end;justify-content:space-between;gap:18px;">'+
+        '<div style="min-width:0;"><div class="kick" style="color:var(--lime);font-size:9.5px;margin-bottom:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">'+esc(T.kick)+'</div>'+
+        '<h2 style="font-family:var(--fd);font-weight:800;font-size:26px;line-height:.92;letter-spacing:-.03em;">'+esc(d.player)+' <span style="color:var(--g400);">vs the house rules</span></h2></div>'+
+        '<div style="flex:0 0 auto;display:flex;align-items:center;gap:14px;">'+coachLogoMark(d)+'<div class="kick" style="color:var(--g300);text-align:right;line-height:1.6;">'+esc(T.right)+'<br>'+esc(P.units==='m'?'Distances in metres':'Distances in yards')+' · putting in feet</div></div></div></div>';
+    if(P.error){ el.innerHTML=mast2+'<div style="padding:28px;font-size:12px;color:var(--ink7);">'+esc(P.error)+'</div>'; return; }
+    var R=P.read||{};
+    var read='<div style="background:var(--g950);border-radius:11px;padding:9px 14px;color:#fff;flex:0 0 auto;">'+
+      '<div class="kick" style="color:var(--lime);margin-bottom:4px;">The read</div>'+
+      '<div style="font-family:var(--fd);font-weight:800;font-size:15px;line-height:1.12;">'+esc(R.headline||'')+(R.next?' Next to master: <span style="color:var(--lime4);">'+esc(R.next.name)+'</span> ('+esc(R.next.rounds.join(', '))+').':'')+'</div>'+
+      (R.decision?'<div style="margin-top:6px;padding-top:6px;border-top:1px solid rgba(255,255,255,.15);font-size:10.5px;color:var(--lime4);font-weight:600;">The decision: '+esc(R.decision)+'</div>':'')+
+      /* Rev 395 (house rules v20.1): THE ORDER OF WORK, counted by work-order.js — non-negotiables first, then the house rules by rank */
+      (P.workOrder&&P.workOrder.items?'<div style="margin-top:2px;font-size:9px;color:var(--g200);line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;"><b style="color:#fff;">The order of work:</b> '+(P.workOrder.items.length?P.workOrder.items.slice(0,4).map(function(it,i){return (i+1)+' '+esc(it.kind==='nn'?'NN'+it.n:'HR'+it.rank)+' '+esc(it.name);}).join(' · ')+(P.workOrder.items.length>4?' · +'+(P.workOrder.items.length-4)+' more':''):'nothing behind; keep it.')+'</div>':'')+'</div>';
+    var lvTone=function(l){ l=String(l||'').toUpperCase(); return l==='LOW'?'g700':(l==='MEDIUM'?'bogT':(l==='HIGH'?'redT':'ink5')); };
+    var stTone=function(s){ s=String(s||'').toLowerCase(); return s==='kept'?'g700':(s==='attention'?'bogT':(s==='broken'?'redT':'ink5')); };
+    var stWord=function(s){ s=String(s||''); var l=s.toLowerCase(); return l==='kept'?'Kept':(l==='attention'?'Attention':(l==='broken'?'Not kept':(/not/.test(l)?'n/m':(s||'—')))); };
+    var levels='<div style="display:flex;gap:7px;margin-top:4px;flex:0 0 auto;">'+(P.levels||[]).map(function(x){
+      return '<div style="flex:1;text-align:center;background:#fff;border:1px solid var(--bs);border-radius:9px;padding:5px 4px;"><div class="kick" style="color:var(--ink5);font-size:7px;">Rule 05 · R'+esc(x.n)+'</div>'+
+        '<div style="font-family:var(--fd);font-weight:800;font-size:14px;color:var(--'+lvTone(x.level)+');">'+esc(x.level||'—')+'</div></div>';}).join('')+'</div>';
+    /* Rev 415: T.single = one round (the Raw's page 2): one value column, the round's figure with its rate, no repeated R1 column */
+    var one=!!T.single, rn=P.rounds||[], cols=one?'196px 1fr 190px':'196px 1fr '+rn.map(function(){return '44px';}).join(' ')+' 62px';
+    var head='<div class="rt" style="grid-template-columns:'+cols+';background:var(--g950);color:var(--g200);min-height:17px;border-bottom:none;">'+
+      '<span class="kick" style="font-size:6.8px;">Rule</span><span class="kick" style="font-size:6.8px;">Measured as</span>'+(one?[]:rn).map(function(n){return '<span class="kick" style="font-size:6.8px;text-align:center;">R'+esc(n)+'</span>';}).join('')+'<span class="kick" style="font-size:6.8px;text-align:right;">'+esc(T.week)+'</span></div>';
+    var body=(P.groups||[]).map(function(g){
+      return '<div class="rg"><span class="kick" style="color:var(--g800);font-size:7.2px;">'+esc(g.title)+'</span></div>'+
+        g.rules.map(function(r){ return (r.rows||[]).map(function(row,i){
+          var nm='<span class="nm">'+(i===0?esc(r.n?('0'+r.n+' '+r.name):r.name):'')+'</span>';
+          if(row.kind==='na') return '<div class="rt" style="grid-template-columns:'+cols+';">'+nm+'<span class="ms">'+esc(row.label)+'</span><span class="c" style="grid-column:span '+(one?1:rn.length+1)+';text-align:right;color:var(--ink5);">not measured · '+esc(row.why)+'</span></div>';
+          var cells=(row.cells||[]).map(function(c){
+            if(row.kind==='state') return '<span class="c" style="color:var(--'+stTone(c)+');font-weight:700;">'+esc(stWord(c))+'</span>';
+            if(row.kind==='level') return '<span class="c" style="color:var(--'+lvTone(c)+');font-weight:700;">'+esc(c)+'</span>';
+            /* v18.3 (Rev 383): Clutch Factor Dominance a round, and a Clutch Factor stat the round never tested reads Clean */
+            if(row.kind==='text'||c==='Clean') return '<span class="c" style="'+(c==='Dominance'||c==='Clean'?'color:var(--g700);font-weight:700;':'')+'">'+esc(c)+'</span>';
+            return '<span class="c">'+esc(c)+'</span>'; }).join('');
+          var wk=row.weekText?'<span style="color:var(--'+(/^0 of/.test(row.weekText)?'ink5':'g700')+');">'+esc(row.weekText)+'</span>':row.kind==='rate'?(row.weekPct!=null?row.weekPct+'% <span style="color:var(--ink5);font-weight:500;">'+row.week[0]+'/'+row.week[1]+'</span>':'—'):
+                 (row.kind==='count'&&row.week!=null?String(row.week):'');
+          if(one) return '<div class="rt" style="grid-template-columns:'+cols+';">'+nm+'<span class="ms">'+esc(row.label)+'</span>'+((row.kind==='state'||row.kind==='level'||!wk)?'<span style="text-align:right;">'+cells+'</span>':'<span class="w">'+wk+'</span>')+'</div>';
+          return '<div class="rt" style="grid-template-columns:'+cols+';">'+nm+'<span class="ms">'+esc(row.label)+'</span>'+cells+'<span class="w">'+wk+'</span></div>';
+        }).join(''); }).join('');
+    }).join('');
+    var table='<div style="margin-top:5px;flex:1;min-height:0;display:flex;flex-direction:column;background:#fff;border:1px solid var(--bs);border-radius:12px;overflow:hidden;">'+head+'<div style="flex:1;">'+body+'</div></div>';
+    var foot2=esc(T.src)+', by the RC Greenlight engine ('+esc(P.version||'')+'); rule names and wording are the house rules’ own · '+
+      (P.gradeNote?esc(P.gradeNote)+' · ':'the grade = each non-negotiable graded on the round’s shot table by today’s house rules ('+esc(P.houseRulesName||P.houseRules||'')+'), which can differ from an older Raw sheet; rule 05 levels by round, never averaged · ')+esc(T.weekNote)+' · '+(P.notes||[]).map(esc).join(' · ');
+    var footer2='<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:6px;flex:0 0 auto;"><div class="mono" style="font-size:6.4px;color:var(--ink5);line-height:1.25;">'+foot2+'</div>'+
+      '<div class="kick" style="color:var(--ink5);text-align:right;line-height:1.6;flex:0 0 auto;white-space:nowrap;">'+T.foot+'</div></div>';
+    el.innerHTML=mast2+'<div style="flex:1;padding:12px 28px 8px;display:flex;flex-direction:column;min-height:0;">'+read+levels+table+footer2+'</div>';
+  }
+
+/* FIT STEPS (rev318, owner 2026-10-19: "The formatting in our new section is a little cramped. We should have more room.")
+ * Where the strokes came from takes two lines a row and a tile, and the top 3 / bottom 3 rows give back the height the
+ * sheet has left. A sheet crowded past its height steps down, one step at a time, until the block fits: the SWOT bullets a
+ * size smaller (9.1 → 8.4px), then the rule lines (8 → 7.4px) — no words cut — and only then the block's rows to one line
+ * (the holes first, so only notes give way — rev314) and its tiles to one line. Run again once the fonts arrive. */
+function fitBottom(){
+  var w=document.querySelector('.tbw'), sh=document.querySelector('.sheet'); if(!w||!sh) return;
+  var steps=['fit-swot','fit-rules','fit-rows','fit-tiles'];
+  steps.forEach(function(c){ sh.classList.remove(c); });
+  /* Rev 362: the six ranked rows shrink to give the Clutch Factor section its height, so a crowded sheet shows up as the
+     table cut short (.tbx) as well as the block overflowing (.tbw); either one takes the next step. */
+  var x=w.querySelector('.tbx'), rowsWhole=function(){ return [].every.call(w.querySelectorAll('.tb.tr'), function(r){ return r.scrollHeight<=r.clientHeight+0.5; }); },
+    fits=function(){ return w.scrollHeight<=w.clientHeight+0.5 && (!x || x.scrollHeight<=x.clientHeight+0.5) && rowsWhole(); };
+  steps.some(function(c){ if(fits()) return true; sh.classList.add(c); return false; });
+}
+render(D);
+if(document.fonts&&document.fonts.ready) document.fonts.ready.then(fitBottom);
+</script>
+</body>
+</html>
