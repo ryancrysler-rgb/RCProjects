@@ -1,0 +1,268 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Laurie Canter · Mauritius R2</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,600;0,800;1,800&family=Hanken+Grotesk:wght@400;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--g950:#0E2018;--g900:#163024;--g800:#1B5238;--g700:#1E7048;--g600:#2A9460;--g400:#5BD891;--g300:#97E9BB;--g200:#C5F2D7;--lime:#B4EA32;
+--paper:#FBF9F3;--paper2:#E9E2D1;--ink9:#101914;--ink7:#33433B;--ink5:#5F6E64;--bogT:#9A5B12;--redT:#A3262A;
+--fd:"Archivo",system-ui,sans-serif;--fs:"Hanken Grotesk",system-ui,sans-serif;--fm:"JetBrains Mono",ui-monospace,monospace}
+@page{size:8.5in 11in;margin:0}
+html,body{margin:0;background:var(--paper);color:var(--ink9);font-family:var(--fs)}
+section{width:8.5in;height:11in;box-sizing:border-box;position:relative;overflow:hidden;page-break-after:always;background:var(--paper)}
+.top{background:var(--g950);color:#fff;padding:22px 34px 18px;display:flex;justify-content:space-between;align-items:center}
+.lock{--lk:1;display:flex;align-items:center;gap:calc(13px * var(--lk));flex:0 0 auto}
+.lock .mark{width:calc(38px * var(--lk));height:calc(38px * var(--lk));flex:0 0 auto;color:var(--g300,#97E9BB)}
+.lock .wm{font-family:var(--fd,"Archivo",sans-serif);font-weight:800;font-size:calc(20px * var(--lk));letter-spacing:-.02em;line-height:.92;color:#fff}
+.lock .wm b{color:var(--g400,#5BD891);font-weight:800}
+.lock .desc{font-family:var(--fm,"JetBrains Mono",monospace);font-size:calc(8px * var(--lk));letter-spacing:.18em;text-transform:uppercase;color:var(--g200,#C5F2D7);margin-top:calc(6px * var(--lk));padding-top:calc(6px * var(--lk));border-top:1px solid rgba(255,255,255,.16)}
+.lock .desc .s{color:var(--lime,#B4EA32);margin:0 calc(4px * var(--lk))}
+.ttl{text-align:right} .ttl .k{font-family:var(--fm);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--g300)}
+.ttl h1{font-family:var(--fd);font-style:italic;font-weight:800;font-size:30px;margin:4px 0 0;letter-spacing:-.01em;color:#fff}
+.body{padding:20px 34px}
+.hero{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
+.tile{background:#fff;border:1px solid var(--paper2);padding:10px 12px}
+.tile .l{font-family:var(--fm);font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink5)}
+.tile .v{font-family:var(--fd);font-weight:800;font-size:28px;color:var(--g900);margin-top:2px}
+.tile .s{font-size:11.5px;color:var(--ink7)}
+h2{font-family:var(--fd);font-style:italic;font-weight:800;font-size:17px;margin:14px 0 6px;color:var(--g900)}
+table.card{width:100%;border-collapse:collapse;font-family:var(--fm);font-size:11px;margin-bottom:8px}
+table.card th,table.card td{border:1px solid var(--paper2);padding:3px 2px;text-align:center}
+table.card tr.hd th{background:var(--g900);color:#fff} table.card th:first-child{text-align:left;padding-left:6px;width:62px;color:var(--ink7);background:#fff}
+table.card tr.hd th:first-child{background:var(--g900);color:#fff}
+.sc{display:inline-block;min-width:18px;padding:1px 2px;font-weight:600}
+.sc.bir{border-radius:50%;border:1.6px solid var(--g700);color:var(--g700)} .sc.eag{border-radius:50%;border:3px double var(--g700);color:var(--g700)}
+.sc.bog{border:1.6px solid var(--bogT);color:var(--bogT)} .sc.dbl{border:3px double var(--redT);color:var(--redT)}
+td.pos{color:var(--g700);font-weight:600} td.neg{color:var(--redT);font-weight:600}
+table.g{width:100%;border-collapse:collapse;font-size:12.5px} table.g td,table.g th{border-bottom:1px dashed var(--paper2);padding:6px 4px;text-align:left;vertical-align:top}
+table.g th{font-family:var(--fm);font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink5);font-weight:500}
+.pill{display:inline-block;font-family:var(--fm);font-size:10px;padding:2px 7px;transform:skewX(-10deg);font-weight:600}
+.pill.ok{background:var(--g200);color:var(--g900)} .pill.no{background:#F6DADA;color:var(--redT)} .pill.rd{background:var(--paper2);color:var(--ink7)}
+.nm{font-size:11.5px;color:var(--ink5)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.note{font-size:11px;color:var(--ink5);line-height:1.45}
+.call{background:var(--g950);color:#fff;padding:12px 16px;margin-top:12px} .call b{color:var(--lime)} .call p{margin:4px 0;font-size:13px;line-height:1.45}
+.foot{position:absolute;left:34px;right:34px;bottom:26px;font-family:var(--fm);font-size:9px;color:var(--ink5);letter-spacing:.06em}
+</style><style id="rcgl-racing-css">:root{--rc-acc:var(--orn,var(--lime,#B4EA32));}
+html.rc-race h1,html.rc-race h2,html.rc-race h3,html.rc-race .dsp{font-style:italic;}
+.rc-it{font-style:italic!important;}
+.rc-wm{font-style:italic!important;font-stretch:118%;font-weight:900!important;text-transform:uppercase;letter-spacing:-.03em!important;white-space:nowrap;}
+.rc-lights{display:inline-flex;gap:3px;margin-left:8px;vertical-align:middle;position:relative;top:-1px;}
+.rc-lights i{display:block;width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.18);}
+.rc-lights.lt i{background:rgba(16,25,20,.16);}
+.rc-lights i.on{background:#B4EA32;box-shadow:0 0 6px rgba(180,234,50,.85);}
+@media screen and (prefers-reduced-motion:no-preference){
+.rc-lights i{animation:1.9s steps(1,end) 1 both;}
+.rc-lights i:nth-child(1){animation-name:rcL1}.rc-lights i:nth-child(2){animation-name:rcL2}.rc-lights i:nth-child(3){animation-name:rcL3}.rc-lights i:nth-child(4){animation-name:rcL4}.rc-lights i:nth-child(5){animation-name:rcL5}
+@keyframes rcL1{10%,74%{background:#D8503E;box-shadow:0 0 6px rgba(216,80,62,.85)}}
+@keyframes rcL2{25%,74%{background:#D8503E;box-shadow:0 0 6px rgba(216,80,62,.85)}}
+@keyframes rcL3{40%,74%{background:#D8503E;box-shadow:0 0 6px rgba(216,80,62,.85)}}
+@keyframes rcL4{55%,74%{background:#D8503E;box-shadow:0 0 6px rgba(216,80,62,.85)}}
+@keyframes rcL5{0%,59%{background:rgba(127,140,132,.25);box-shadow:none}60%,74%{background:#D8503E;box-shadow:0 0 6px rgba(216,80,62,.85)}75%,84%{background:rgba(127,140,132,.25);box-shadow:none}}
+}
+.rc-sec{position:absolute;left:0;right:0;top:0;height:13px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;z-index:3;pointer-events:none;}
+.rc-sec span{display:flex;align-items:center;gap:6px;padding-left:12px;font:600 7.5px/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;background:rgba(255,255,255,.06);color:rgba(197,242,215,.75);clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%);}
+.rc-sec span.done{background:color-mix(in oklch,var(--rc-acc) 22%,transparent);color:#E9F5EC;}
+.rc-sec span.on{background:var(--rc-acc);color:#0E2018;}
+.rc-kerb{position:absolute;left:0;right:0;bottom:0;height:5px;z-index:3;pointer-events:none;background:repeating-linear-gradient(-60deg,var(--rc-acc) 0 9px,transparent 9px 18px);}
+.rc-kerb.lt{background:repeating-linear-gradient(-60deg,var(--rc-acc) 0 9px,#0E2018 9px 18px);}
+.rc-lapbar{position:absolute;left:0;right:0;top:0;height:5px;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:2px;z-index:3;pointer-events:none;}
+.rc-lapbar i{display:block;background:rgba(127,140,132,.22);transform:skewX(-24deg);}
+.rc-lapbar i.d{background:color-mix(in oklch,var(--rc-acc) 55%,transparent);}
+.rc-lapbar i.c{background:var(--rc-acc);}
+.rc-laptag{position:absolute;right:18px;top:11px;z-index:3;display:flex;align-items:baseline;gap:6px;padding:3px 14px 4px;background:#07120c;color:#97E9BB;font:600 8px/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%);pointer-events:none;}
+.rc-laptag b{font-family:"Archivo",sans-serif;font-style:italic;font-stretch:116%;font-weight:900;font-size:13px;letter-spacing:0;color:#CDF36A;}
+.rc-laptag em{font-style:normal;color:#fff;margin-left:4px;}
+@media print{.rc-laptag{display:none}}</style>
+<script>(function install(opts) {
+    opts = opts || {};
+    var d = document, seen = [];
+    function go() {
+      if (d.documentElement.classList.contains('rc-race')) return;
+      d.documentElement.classList.add('rc-race');
+      if (!d.getElementById('rcgl-racing-css') && typeof window.RCGL_RACING === 'object' && window.RCGL_RACING.CSS) {
+        var st = d.createElement('style'); st.id = 'rcgl-racing-css'; st.textContent = window.RCGL_RACING.CSS; d.head.appendChild(st);
+        var fl = d.createElement('link'); fl.rel = 'stylesheet'; fl.href = window.RCGL_RACING.FONT; d.head.appendChild(fl);
+      }
+      d.body.insertAdjacentHTML('afterbegin', '<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><pattern id="rcChqR" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#0E2018"></rect><rect width="3" height="3" fill="#B4EA32"></rect><rect x="3" y="3" width="3" height="3" fill="#B4EA32"></rect></pattern></defs></svg>');
+      shapes();
+      kit();
+      /* Pages that render late (the arc fetches its rounds after the session gate) get the shape pass
+       * again as content lands; observing stops after 15 s so a live page is not watched forever. */
+      if (window.MutationObserver) {
+        var tm = 0, mo = new MutationObserver(function () { clearTimeout(tm); tm = setTimeout(function () { mo.disconnect(); shapes(); mo.observe(d.body, { childList: true, subtree: true }); }, 150); });
+        mo.observe(d.body, { childList: true, subtree: true }); setTimeout(function () { mo.disconnect(); }, 15000);
+      }
+    }
+    function shapes() {
+      /* 1 · the flag on the RC mark */
+      [].forEach.call(d.querySelectorAll('path'), function (p) {
+        if (!/^M40 9 (L40 9 )?L54 13\.5 L41\.6 18\.6 Z$/.test(p.getAttribute('d') || '')) return;
+        p.setAttribute('d', 'M40 9 C45 7 49 12 56 10 L56 21 C49 23 45 18 40.5 20 Z');
+        p.setAttribute('fill', 'url(#rcChqR)'); p.setAttribute('stroke', '#B4EA32'); p.setAttribute('stroke-width', '1');
+      });
+      /* 2 · the wordmark + five lights */
+      [].forEach.call(d.querySelectorAll('span,div'), function (s) {
+        if (s.children.length || !/^RC ?Green$/.test((s.textContent || '').trim())) return;
+        var wm = s.parentElement; if (!wm || wm.classList.contains('rc-wm') || !/light/i.test(wm.textContent)) return;
+        seen.push(wm); s.textContent = 'RC Green'; wm.classList.add('rc-wm');
+        var bg = 'rgba(0,0,0,0)', n = wm;
+        while (n && n !== d.body) { var b = getComputedStyle(n).backgroundColor; if (b && !/rgba\(0, 0, 0, 0\)|transparent/.test(b)) { bg = b; break; } n = n.parentElement; }
+        var m = bg.match(/\d+/g), lum = m ? (0.2126 * m[0] + 0.7152 * m[1] + 0.0722 * m[2]) / 255 : 0;
+        wm.insertAdjacentHTML('beforeend', '<span class="rc-lights' + (lum > 0.6 ? ' lt' : '') + '" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="on"></i></span>');
+      });
+      /* 2b · the same wordmark written as a bare text node + a "light" span (pocket card, site .wm) */
+      [].forEach.call(d.querySelectorAll('.wm,[class*="wm"]'), function (wm) {
+        if (wm.classList.contains('rc-wm')) return;
+        var t0 = wm.firstChild;
+        if (!t0 || t0.nodeType !== 3 || !/^\s*RC ?Green\s*$/.test(t0.nodeValue) || !/light/i.test(wm.textContent)) return;
+        t0.nodeValue = 'RC Green'; wm.classList.add('rc-wm'); seen.push(wm);
+        wm.insertAdjacentHTML('beforeend', '<span class="rc-lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="on"></i></span>');
+      });
+      /* 3 · shapes, rules and type, read off the rendered page so inline styles are covered too */
+      var all = d.body.getElementsByTagName('*');
+      for (var i = 0; i < all.length && i < 9000; i++) {
+        var el = all[i]; if (el.closest && el.closest('svg')) continue;
+        var cs = getComputedStyle(el), r = parseFloat(cs.borderTopLeftRadius) || 0;
+        if (r >= 6) {
+          var w = el.offsetWidth, h = el.offsetHeight;
+          if (Math.abs(w - h) <= 2 && r >= w / 2 - 1) { /* a dot or a ring: keep it round */ }
+          else if (h && r >= h / 2 - 1 && w > h * 1.6 && h <= 40) { el.style.setProperty('border-radius', '1px', 'important'); if (cs.borderTopWidth === '0px') el.style.clipPath = 'polygon(5px 0,100% 0,calc(100% - 5px) 100%,0 100%)'; }
+          else el.style.setProperty('border-radius', Math.min(r, 4) + 'px', 'important');
+        }
+        var bb = cs.borderBottomWidth === '1px' && cs.borderBottomStyle === 'solid', bt = cs.borderTopWidth === '1px' && cs.borderTopStyle === 'solid';
+        var side = cs.borderLeftWidth !== '0px' || cs.borderRightWidth !== '0px';
+        if (!side && bb && cs.borderTopWidth === '0px') el.style.borderBottomStyle = 'dashed';
+        if (!side && bt && cs.borderBottomWidth === '0px') el.style.borderTopStyle = 'dashed';
+        if (/Archivo/.test(cs.fontFamily) && (+cs.fontWeight >= 700) && parseFloat(cs.fontSize) >= 15 && el.firstChild && el.firstChild.nodeType === 3 && el.firstChild.nodeValue.trim()) el.classList.add('rc-it');
+      }
+    }
+    function kit() {
+      /* 4 · the kit: decks get a lap bar + tag + kerb per slide; sheets and pages get a sector bar + kerb on the masthead */
+      var S = +opts.sector || 0, slides = [].slice.call(d.querySelectorAll('deck-stage > section'));
+      function dark(el) { var m = getComputedStyle(el).backgroundColor.match(/\d+/g); return !!m && (0.2126 * m[0] + 0.7152 * m[1] + 0.0722 * m[2]) / 255 < 0.3 && !/, 0\)$/.test(getComputedStyle(el).backgroundColor); }
+      /* The lit sector's label sits ON the coach's accent, and a coach can pick any accent. The house dark ink reads
+         13:1 on the house lime but only 4.3:1 on CH3's coral (#E04E39, small text needs 4.5), so the ink is chosen by
+         measurement (rev245): the house dark where it reads, else black, else white; failing all three, the best. */
+      function inkOnAccent(el) {
+        var bgc = el && getComputedStyle(el).backgroundColor, m = /^rgb/.test(bgc || '') && bgc.match(/[\d.]+/g);
+        if (!m) return;
+        function L(c) { return c.reduce(function (a, v, i) { v /= 255; return a + [0.2126, 0.7152, 0.0722][i] * (v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4)); }, 0); }
+        var lb = L(m.slice(0, 3).map(Number)), inks = [['#0E2018', [14, 32, 24]], ['#000', [0, 0, 0]], ['#fff', [255, 255, 255]]], best = null;
+        for (var i = 0; i < inks.length; i++) {
+          var li = L(inks[i][1]), r = (Math.max(lb, li) + 0.05) / (Math.min(lb, li) + 0.05);
+          if (r >= 4.5) { el.style.color = inks[i][0]; return; }
+          if (!best || r > best[1]) best = [inks[i][0], r];
+        }
+        el.style.color = best[0];
+      }
+      if (slides.length) {
+        var N = slides.length;
+        slides.forEach(function (sl, k) {
+          if (getComputedStyle(sl).position === 'static') sl.style.position = 'relative';
+          var dk = dark(sl), segs = '';
+          for (var j = 0; j < N; j++) segs += '<i class="' + (j < k ? 'd' : j === k ? 'c' : '') + '"></i>';
+          if (k === 0) { sl.insertAdjacentHTML('beforeend', '<div class="rc-kerb' + (dk ? '' : ' lt') + '" aria-hidden="true"></div>'); return; }
+          var lbl = (sl.getAttribute('data-label') || sl.getAttribute('data-screen-label') || '').replace(/&amp;/g, '&');
+          sl.insertAdjacentHTML('beforeend', '<div class="rc-lapbar" aria-hidden="true">' + segs + '</div><div class="rc-laptag" aria-hidden="true"><span>Lap</span><b>' + String(k + 1).padStart(2, '0') + '</b><span>/ ' + N + '</span><em>' + lbl.replace(/</g, '&lt;') + '</em></div><div class="rc-kerb' + (dk ? '' : ' lt') + '" aria-hidden="true"></div>');
+        });
+      } else if (seen.length) {
+        var mast = seen[0];
+        while (mast && mast !== d.body && !(dark(mast) && mast.offsetWidth >= Math.min(700, innerWidth * 0.8))) mast = mast.parentElement;
+        if (mast && mast !== d.body) {
+          if (getComputedStyle(mast).position === 'static') mast.style.position = 'relative';
+          if (S) { var names = ['Lesson', 'Plan', 'Play', 'Arc'], h2 = '';
+            for (var q = 0; q < 4; q++) h2 += '<span class="' + (q + 1 === S ? 'on' : q + 1 < S ? 'done' : '') + '"><b>S' + (q + 1) + '</b>' + names[q] + '</span>';
+            mast.insertAdjacentHTML('afterbegin', '<div class="rc-sec" aria-hidden="true">' + h2 + '</div>');
+            inkOnAccent(mast.querySelector('.rc-sec span.on')); }
+          mast.insertAdjacentHTML('beforeend', '<div class="rc-kerb" aria-hidden="true"></div>');
+        }
+      }
+    }
+    /* Templates render into #root from a script, so wait a tick for that paint before reading the page.
+     * setTimeout, not requestAnimationFrame: rAF never fires in a hidden frame (the coach review's
+     * layout-check copy, print preview), and the skin must be on the copy the check measures. */
+    function later() { setTimeout(go, 30); }
+    if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', later); else later();
+  })({"sector":4});</script>
+<style id="rc-deck-fix">.rc-lapbar{overflow:hidden;}</style>
+</head><body>
+<section>
+<div class="top"><div class="lock" style="--lk:1.15">
+  <svg class="mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+    <ellipse cx="30" cy="36" rx="24" ry="18" stroke="currentColor" stroke-width="2.4" opacity=".3"></ellipse>
+    <ellipse cx="31" cy="35" rx="16.5" ry="12" stroke="currentColor" stroke-width="2.4" opacity=".55"></ellipse>
+    <ellipse cx="32" cy="34" rx="9" ry="6.5" stroke="currentColor" stroke-width="2.4"></ellipse>
+    <circle cx="32.5" cy="33.5" r="2.6" fill="currentColor"></circle>
+    <path d="M32.5 33.5 L40 9" stroke="#EAF3DF" stroke-width="2.6" stroke-linecap="round"></path>
+    <path d="M40 9 L54 13.5 L41.6 18.6 Z" fill="#B4EA32"></path>
+  </svg>
+  <div>
+    <div class="wm">RCGreen<b>light</b></div>
+    <div class="desc">Every number ends with a choice</div>
+  </div>
+</div><div class="ttl"><div class="k">Mauritius · Round 2 · Raw, from the card</div><h1>Laurie Canter</h1></div></div>
+<div class="body">
+<div class="hero">
+ <div class="tile"><div class="l">Score</div><div class="v">73 <span style="font-size:18px">(+1)</span></div><div class="s">started on the 1st</div></div>
+ <div class="tile"><div class="l">vs the field</div><div class="v">−2.04</div><div class="s">strokes vs the 128 who had finished (avg 70.96)</div></div>
+ <div class="tile"><div class="l">Holes won – lost</div><div class="v">10–8</div><div class="s">beat / lost to the field's average on the hole</div></div>
+ <div class="tile"><div class="l">Place when he finished</div><div class="v">86T</div><div class="s">87 of 128 finished players lower, 7 level</div></div>
+</div>
+<h2>The card against the field</h2>
+<table class="card"><tr class='hd'><th>Hole</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>Tot</th></tr><tr><th>Par</th><td>4</td><td>4</td><td>4</td><td>3</td><td>5</td><td>4</td><td>5</td><td>3</td><td>4</td><td><b>36</b></td></tr><tr class='cam'><th>Laurie</th><td><span class="sc bog">5</span></td><td><span class="sc bog">5</span></td><td><span class="sc bir">3</span></td><td><span class="sc par">3</span></td><td><span class="sc bog">6</span></td><td><span class="sc bir">3</span></td><td><span class="sc bir">4</span></td><td><span class="sc par">3</span></td><td><span class="sc bir">3</span></td><td><b>35</b></td></tr><tr><th>Leader</th><td><span class="sc par">4</span></td><td><span class="sc bir">3</span></td><td><span class="sc par">4</span></td><td><span class="sc par">3</span></td><td><span class="sc bir">4</span></td><td><span class="sc par">4</span></td><td><span class="sc eag">3</span></td><td><span class="sc par">3</span></td><td><span class="sc par">4</span></td><td><b>32</b></td></tr><tr><th>Field avg</th><td>4.23</td><td>4.17</td><td>3.88</td><td>3.13</td><td>4.84</td><td>4.09</td><td>4.29</td><td>3.40</td><td>4.09</td><td><b>36.1</b></td></tr><tr><th>vs field</th><td class="neg">−0.77</td><td class="neg">−0.83</td><td class="pos">+0.88</td><td class="pos">+0.13</td><td class="neg">−1.16</td><td class="pos">+1.09</td><td class="pos">+0.29</td><td class="pos">+0.40</td><td class="pos">+1.09</td><td><b>+1.12</b></td></tr></table>
+<table class="card"><tr class='hd'><th>Hole</th><th>10</th><th>11</th><th>12</th><th>13</th><th>14</th><th>15</th><th>16</th><th>17</th><th>18</th><th>Tot</th></tr><tr><th>Par</th><td>4</td><td>3</td><td>5</td><td>4</td><td>5</td><td>3</td><td>4</td><td>3</td><td>5</td><td><b>36</b></td></tr><tr class='cam'><th>Laurie</th><td><span class="sc dbl">6</span></td><td><span class="sc par">3</span></td><td><span class="sc bir">4</span></td><td><span class="sc par">4</span></td><td><span class="sc par">5</span></td><td><span class="sc dbl">5</span></td><td><span class="sc par">4</span></td><td><span class="sc par">3</span></td><td><span class="sc bir">4</span></td><td><b>38</b></td></tr><tr><th>Leader</th><td><span class="sc par">4</span></td><td><span class="sc par">3</span></td><td><span class="sc bir">4</span></td><td><span class="sc bir">3</span></td><td><span class="sc bir">4</span></td><td><span class="sc bir">2</span></td><td><span class="sc par">4</span></td><td><span class="sc par">3</span></td><td><span class="sc par">5</span></td><td><b>32</b></td></tr><tr><th>Field avg</th><td>4.26</td><td>2.88</td><td>4.58</td><td>3.73</td><td>4.59</td><td>3.07</td><td>4.16</td><td>3.12</td><td>4.46</td><td><b>34.8</b></td></tr><tr><th>vs field</th><td class="neg">−1.74</td><td class="neg">−0.12</td><td class="pos">+0.58</td><td class="neg">−0.27</td><td class="neg">−0.41</td><td class="neg">−1.93</td><td class="pos">+0.16</td><td class="pos">+0.12</td><td class="pos">+0.46</td><td><b>−3.16</b></td></tr></table>
+<div class="note">Leader = George Coetzee, 64 (-8), the low round among the finished players; Laurie 9 behind. Field average = every player who had finished round 2 when Laurie finished (128 players). vs field: + = better than the field's average on that hole (golf sign).</div>
+<div class="two">
+<div><h2>By par</h2><table class="g"><tr><th>Holes</th><th>Laurie</th><th>Field</th><th>vs field</th></tr>
+<tr><td>Par 3s (5)</td><td>+2</td><td>+0.6</td><td>−1.40</td></tr><tr><td>Par 4s (8)</td><td>+1</td><td>+0.6</td><td>−0.40</td></tr><tr><td>Par 5s (5)</td><td>-2</td><td>-2.2</td><td>−0.24</td></tr>
+</table></div>
+<div><h2>Every six holes, in playing order</h2><table class="g"><tr><th>Stretch</th><th>Laurie</th><th>Field</th><th>Level or better</th></tr>
+<tr><td>Holes 1–6</td><td>+1</td><td>+0.3</td><td><span class="pill no">Not kept</span></td></tr><tr><td>Holes 7–12</td><td>-1</td><td>-0.5</td><td><span class="pill ok">Kept</span></td></tr><tr><td>Holes 13–18</td><td>+1</td><td>-0.9</td><td><span class="pill no">Not kept</span></td></tr>
+</table></div>
+</div>
+<div class="two">
+<div><h2>Where he gained on the field</h2><table class="g"><tr><td>Hole 6 (par 4)</td><td>3</td><td>field 4.09</td><td>+1.09</td></tr><tr><td>Hole 9 (par 4)</td><td>3</td><td>field 4.09</td><td>+1.09</td></tr><tr><td>Hole 3 (par 4)</td><td>3</td><td>field 3.88</td><td>+0.88</td></tr></table></div>
+<div><h2>Where the field gained on him</h2><table class="g"><tr><td>Hole 15 (par 3)</td><td>5</td><td>field 3.07</td><td>−1.93</td></tr><tr><td>Hole 10 (par 4)</td><td>6</td><td>field 4.26</td><td>−1.74</td></tr><tr><td>Hole 5 (par 5)</td><td>6</td><td>field 4.84</td><td>−1.16</td></tr></table></div>
+</div>
+<div class="call"><p><b>The round in one line.</b> +1, −2.04 strokes on the field, 10 holes won and 8 lost. Strongest: the par 5s (−0.24 on the field). Next to master: the par 3s (−1.40).</p></div>
+</div>
+<div class="foot">No shot tracker at this event: graded from the official hole-by-hole card. Independent analysis by RC Greenlight · built Fri 11 Dec 2026, 8:45 AM ET</div>
+<div class="rc-chq" aria-hidden="true" style="position:absolute;left:0;right:0;bottom:0;height:14px;z-index:4;pointer-events:none;background:conic-gradient(#fff 25%,#0E2018 0 50%,#fff 0 75%,#0E2018 0) 0 0/14px 14px;opacity:.9;"></div></section>
+<section>
+<div class="top"><div class="lock" style="--lk:1.15">
+  <svg class="mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+    <ellipse cx="30" cy="36" rx="24" ry="18" stroke="currentColor" stroke-width="2.4" opacity=".3"></ellipse>
+    <ellipse cx="31" cy="35" rx="16.5" ry="12" stroke="currentColor" stroke-width="2.4" opacity=".55"></ellipse>
+    <ellipse cx="32" cy="34" rx="9" ry="6.5" stroke="currentColor" stroke-width="2.4"></ellipse>
+    <circle cx="32.5" cy="33.5" r="2.6" fill="currentColor"></circle>
+    <path d="M32.5 33.5 L40 9" stroke="#EAF3DF" stroke-width="2.6" stroke-linecap="round"></path>
+    <path d="M40 9 L54 13.5 L41.6 18.6 Z" fill="#B4EA32"></path>
+  </svg>
+  <div>
+    <div class="wm">RCGreen<b>light</b></div>
+    <div class="desc">Every number ends with a choice</div>
+  </div>
+</div><div class="ttl"><div class="k">Mauritius · Round 2 · Page 2</div><h1>Laurie vs the house rules</h1></div></div>
+<div class="body">
+<div class="note" style="margin-bottom:6px">Every rule a scorecard can measure is graded literally. A rule that needs the shots reads "no shot data this week".</div>
+<h2>The five non-negotiables</h2>
+<table class="g"><tr><th>Rule</th><th>Grade</th><th>From the card</th></tr>
+<tr><td>5 · Choose to play stress free</td><td><span class="pill no">HIGH</span></td><td>2 doubles or worse, 5 bogeys or worse · every six holes level or better: 1 of 3 · <span class="nm">the four shot measures and three-putts need shot data</span></td></tr>
+<tr><td>4 · Carry by 15, or lay back by 15</td><td><span class="pill rd">Reading</span></td><td>penalty strokes on the card: 0 <span class="nm">(the rule's stand-in; hazard lines need the shots)</span></td></tr>
+<tr><td colspan="3" class="nm">Need the shots (no shot data this week): 1 · Lay back and you hit the fairway · 2 · Wedges always find the green · 3 · Never leave 40–74 yards (37–68 m)</td></tr>
+</table>
+<h2>The house rules, by rank</h2>
+<table class="g"><tr><th>Rule</th><th>Grade</th><th>From the card</th></tr>
+<tr><td>2 · Every par 5 on the green in three</td><td><span class="pill rd">Reading</span></td><td>par 5s: hole 5 6 (field 4.84), hole 7 4 (field 4.29), hole 12 4 (field 4.58), hole 14 5 (field 4.59), hole 18 4 (field 4.46) · <span class="nm">on the green in three needs the shots</span></td></tr>
+<tr><td>5 · Take the bogey before the double</td><td><span class="pill no">Not kept</span></td><td>doubles or worse: 2 · <span class="nm">the bad-lie club needs the shots</span></td></tr>
+<tr><td>7 · Birdie conversion</td><td><span class="pill rd">Reading</span></td><td>6 birdies or better (field 4.5) · <span class="nm">the rate needs greens hit</span></td></tr>
+<tr><td>9 · The reset hole</td><td><span class="pill no">Not kept</span></td><td>par or better on 4 of 5 holes after a bogey</td></tr>
+<tr><td colspan="3" class="nm">Need the shots (no shot data this week): 1 · Inside 6 feet is sacred · 3 · Approach inside 40 feet · 4 · Beyond 24 feet, the target is the leave · 6 · Short game finishes inside 6 feet · 8 · Long par 4s: bogey is the enemy (hole lengths are not on the card) · 10 · A par-5 lay-up stays in the fairway · 11 · Miss on the long side / open side</td></tr>
+</table>
+<div class="two">
+<div><h2>The field's hardest holes</h2><table class="g"><tr><td>Hole 8 (par 3)</td><td>field +0.4</td><td>Laurie E</td></tr><tr><td>Hole 10 (par 4)</td><td>field +0.3</td><td>Laurie +2</td></tr><tr><td>Hole 1 (par 4)</td><td>field +0.2</td><td>Laurie +1</td></tr></table></div>
+<div><h2>The field's easiest holes</h2><table class="g"><tr><td>Hole 7 (par 5)</td><td>field -0.7</td><td>Laurie -1</td></tr><tr><td>Hole 18 (par 5)</td><td>field -0.5</td><td>Laurie -1</td></tr><tr><td>Hole 12 (par 5)</td><td>field -0.4</td><td>Laurie -1</td></tr></table></div>
+</div>
+<div class="two"><div><h2>Birdies and bogeys</h2><table class="g"><tr><td>Birdies or better</td><td>Laurie 6</td><td>field 4.5</td></tr><tr><td>Bogeys or worse</td><td>Laurie 5</td><td>field 3.1</td></tr></table></div><div></div></div>
+</div>
+<div class="foot">Bag on file: Laurie's club sheet (yards); not used this round (no shots). Independent analysis by RC Greenlight.</div>
+<div class="rc-chq" aria-hidden="true" style="position:absolute;left:0;right:0;bottom:0;height:14px;z-index:4;pointer-events:none;background:conic-gradient(#fff 25%,#0E2018 0 50%,#fff 0 75%,#0E2018 0) 0 0/14px 14px;opacity:.9;"></div></section>
+</body></html>
