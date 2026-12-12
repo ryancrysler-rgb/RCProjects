@@ -313,3 +313,5 @@ Reusable 8.5 x 11 gift card in `gift-cards/` (template, fonts, logos, render scr
 - Missed the cut: 69-73 (-2, T88); cut fell at -4. No weekend tee times.
 - Banner (ontour.json) now reads "Laurie Canter misses the cut in Mauritius", until 2026-12-14T05:00Z; deployed and verified live. Fallback in build_paste.py and paste file rebuilt.
 - Circle post 39168846 already had the cut note; re-pinned (it had come back unpinned) with truncation disabled. No Sunday check scheduled.
+
+- Dec 12: banner taken off at Ryan's request (show false; fallback until set to past). Deployed and verified.
