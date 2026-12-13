@@ -315,3 +315,5 @@ Reusable 8.5 x 11 gift card in `gift-cards/` (template, fonts, logos, render scr
 - Circle post 39168846 already had the cut note; re-pinned (it had come back unpinned) with truncation disabled. No Sunday check scheduled.
 
 - Dec 12: banner taken off at Ryan's request (show false; fallback until set to past). Deployed and verified.
+
+- Dec 13: Jan 4 launch-day welcome banner approved. Draft at live-feed/drafts/ontour-launch-jan4.json; scheduled task trig_01WjMTM1e1nmgKWe8sDL22Bs deploys it 12:01am ET Jan 4 (05:01Z); it hides itself after Jan 4 (until 2027-01-05T05:00Z).
