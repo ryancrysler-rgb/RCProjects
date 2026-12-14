@@ -1,7 +1,8 @@
 # PGA TOUR Q-School final stage 2026 (R2026088) · round leader reports
 Owner 2026-12-10: "pull the leader for q school round 1 and email to me, Claude and Matt Gallant. Do it for each round this week around 9:45 pm."
 Courses: Dye's Valley (922) + Sawgrass CC (927), both par 70, R1–R2 split. Field average = pgatour.com course stats for the leader's course that round.
-1. In the session (Parse.bot 7f7abae7-47ab-46b0-a568-ad8117732086, GET, 1 credit each): get_leaderboard_compact {tournament_id:"R2026088"};
+1. IN HOUSE (2026-12-14, Parse goes offline 15 Jan): python3 -I ../inhouse/pull.py $W/pull R2026088 <R> [ids]  (same files, same layout).
+   WAS (Parse.bot 7f7abae7-47ab-46b0-a568-ad8117732086, GET, 1 credit each): get_leaderboard_compact {tournament_id:"R2026088"};
    get_course_stats {tournament_id, round}; get_player_shots_compact {tournament_id, player_id, round} for each leader (ties = every co-leader).
 2. W=/tmp/claude-0/s/393309832847/scratchpad/qschool; python3 -I extract.py $W/pull
    node conv.js pull <id> <R> <id>-r<R>.csv   (refuses unless every hole = the card)

@@ -1,0 +1,73 @@
+{
+ "HoleStat": {
+  "CourseHoleStats": [
+   "courseHoleNum:Int",
+   "parValue:String",
+   "yards:Int",
+   "scoringAverage:String",
+   "scoringAverageDiff:String",
+   "scoringDiffTendency:ScoringTendency",
+   "eagles:Int",
+   "birdies:Int",
+   "pars:Int",
+   "bogeys:Int",
+   "doubleBogey:Int",
+   "rank:Int",
+   "holeImage:String",
+   "holePickle:HolePickle",
+   "holePickleGreenLeftToRightAsset:ImageAsset",
+   "pinGreen:PointOfInterestCoords",
+   "paceOfPlay:CourseHoleStatsPaceData"
+  ],
+  "SummaryRow": [
+   "rowType:SummaryRowType",
+   "par:Int",
+   "scoringAverage:String",
+   "scoringAverageDiff:String",
+   "scoringDiffTendency:ScoringTendency",
+   "yardage:Int",
+   "eagles:Int",
+   "birdies:Int",
+   "pars:Int",
+   "bogeys:Int",
+   "doubleBogey:Int",
+   "averagePaceOfPlay:String",
+   "paceOfPlay:CourseHoleStatsPaceData"
+  ]
+ },
+ "LeaderboardRowV3": {
+  "PlayerRowV3": [
+   "id:ID",
+   "leaderboardSortOrder:Int",
+   "player:Player",
+   "scoringData:LeaderboardScoringDataV3"
+  ],
+  "InformationRow": [
+   "id:ID",
+   "leaderboardSortOrder:Int",
+   "displayText:String",
+   "mobileDisplayText:String",
+   "sponsorLogo:ImageAsset",
+   "sponsorName:String"
+  ]
+ },
+ "StatDetailsRow": {
+  "StatDetailsPlayer": [
+   "playerId:String",
+   "playerName:String",
+   "country:String",
+   "countryFlag:String",
+   "rank:Int",
+   "rankDiff:String",
+   "rankLogoLight:String",
+   "rankLogoDark:String",
+   "rankChangeTendency:StatRankMovement",
+   "stats:CategoryPlayerStat",
+   "filter:String"
+  ],
+  "StatDetailTourAvg": [
+   "displayName:String",
+   "value:String"
+  ]
+ }
+}

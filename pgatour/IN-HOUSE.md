@@ -39,3 +39,8 @@ courseStatsDetails (get_course_stats) · shotDetailsV3 / shotDetailsV4Compressed
 (get_player_scorecard) · schedule / completeSchedule (get_schedule) · tournaments (get_tournament_details) · statDetails /
 statOverview (get_stat_leaderboard, get_stat_categories) · playerProfileStats (get_player_stats) · teeTimesV2 (tee times, a bonus).
 Next: read each query's arguments + return type, write capture.py, compare with the saved Q-School Parse pull.
+
+## 2026-12-14 BUILT AND PROVEN — pgatour/inhouse/ (README there)
+capture.py (all 12 Parse endpoints + tee times) + pull.py (Parse's folder layout). Q-School check: shots 20/20, course stats
+R1–R4 both courses, leaderboard 161/161 all IDENTICAL to Parse; end to end the R4 shot file is byte-identical. From now on
+recipes use `python3 -I pgatour/inhouse/pull.py` instead of Parse (qschool-2026 README step 1 updated).
