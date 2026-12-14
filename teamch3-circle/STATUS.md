@@ -318,3 +318,5 @@ Reusable 8.5 x 11 gift card in `gift-cards/` (template, fonts, logos, render scr
 
 - Dec 13: Jan 4 launch-day welcome banner approved. Draft at live-feed/drafts/ontour-launch-jan4.json; scheduled task trig_01WjMTM1e1nmgKWe8sDL22Bs deploys it 12:01am ET Jan 4 (05:01Z); it hides itself after Jan 4 (until 2027-01-05T05:00Z).
 - Dec 13: countdown banner live now ("TEAMCH3 · LAUNCHING MONDAY, JANUARY 4" / "Welcome to TeamCH3"), until 2027-01-04T05:00Z; the scheduled task swaps in the "We're live" version at 05:01Z.
+
+- Dec 14: custom domain live (Circle URLs now www.teamch3.com). CH3 Dubai 12 Days of Christmas challenge posted (39339711), card in ch3-dubai/12-days/.

@@ -1,5 +1,7 @@
 # 12 Days of Christmas Challenge
 
+**Posted Dec 14, 2026:** Circle post 39339711, https://www.teamch3.com/c/ch3-dubai/12-days-of-christmas-challenge (pinned, truncation off). PDF https://assets-v2.circle.so/9p7stf30f9cksuse7rr84h23xcuk, image https://assets-v2.circle.so/bl3743rcg2mhatcq6lpqcs1n8yke
+
 **Space:** CH3 Dubai basecamp · pinned, full post shown (truncation off) · card PDF + image attached
 
 A holiday ladder for the CH3 Dubai team. Start at Day 1 and climb. Every day you pass earns 10 Order of Merit points, and finishing all 12 is worth 120.
