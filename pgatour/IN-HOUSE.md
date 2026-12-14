@@ -30,3 +30,12 @@ data stays private (internal use only).
 
 ## Before 15 Jan (while Parse still answers)
 Pull and save to data/ what later studies need (2026 season winners' weeks not yet pulled; tour players' rounds).
+
+## 2026-12-14 test: the site's data service ANSWERS (owner-approved call)
+POST https://orchestrator.pgatour.com/graphql with the page's public key (header x-api-key) + x-pgat-platform: web.
+Schema lists 171 queries. The ones that replace Parse:
+leaderboardV3 / leaderboardCompressedV3 (get_leaderboard_compact, get_tournament_leaderboard) · courseStats / courseHolesStats /
+courseStatsDetails (get_course_stats) · shotDetailsV3 / shotDetailsV4Compressed (get_player_shots[_compact]) · scorecardV3
+(get_player_scorecard) · schedule / completeSchedule (get_schedule) · tournaments (get_tournament_details) · statDetails /
+statOverview (get_stat_leaderboard, get_stat_categories) · playerProfileStats (get_player_stats) · teeTimesV2 (tee times, a bonus).
+Next: read each query's arguments + return type, write capture.py, compare with the saved Q-School Parse pull.
