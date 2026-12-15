@@ -76,7 +76,7 @@ function run(){
  const tot=r.holes.reduce((s,h)=>s+h.yards,0),par=r.holes.reduce((s,h)=>s+h.par,0);
  $('fig').innerHTML=[[C.name,'par '+par+' · '+tot+' yd'],[Math.round(gN)+' greens','expected (file plan '+Math.round(gB)+')'],[chg+' holes','changed against the file']].map(x=>'<div><b>'+esc(x[0])+'</b><small>'+esc(x[1])+'</small></div>').join('');
  $('dist').innerHTML=r.distances.map(x=>'<li>'+esc(x)+'</li>').join('');
- $('foot').textContent='Course measured from OpenStreetMap (© OpenStreetMap contributors, ODbL). Greens % = his greens hit from each leave over 13 rounds; expected greens = the sum of those rates. A typed club with no fairway record is never offered as a lay-back (non-negotiable 1 needs its fairways). Par-5 go % on the 220+ band rests on 2 of 4 shots, a reading. Prototype: nothing is saved or sent.';
+ $('foot').textContent='Course measured from OpenStreetMap (© OpenStreetMap contributors, ODbL). Greens % = his greens hit from each leave over 13 rounds; expected greens = the sum of those rates. A typed 3W or Hybrid with no fairway record is suggested as the lay-back only when the Driver is out (it leaves 40–74 or a hazard is in play), marked "fairways not on file"; while the Driver is clean it never replaces it. A club with no carry on file is checked against hazards on its total. Par-5 go % on the 220+ band rests on 2 of 4 shots, a reading. Prototype: nothing is saved or sent.';
 }
 ['course','driver','three','lb','lbclub'].forEach(id=>$(id).addEventListener('input',run));
 $('clear').addEventListener('click',()=>{['driver','three','lb'].forEach(id=>$(id).value='');run()});

@@ -58,16 +58,20 @@ for (const [n, h] of Object.entries(course.holes)) {
   const opts = teeOptions(h, n, h.par);
   const drv = opts.find(o => /^Driver/.test(o.club));
   // NN1: a lay-back club must find more fairways than the driver to be offered as a lay-back
-  const ok = opts.filter(o => !o.dead && !o.flirt.length && o.leave > 0 && (o === drv || o.fw > drv.fw));
+  /* owner 2026-12-15 ("if there is a hazard like water off the tee, we need to layback and the builder can suggest that"):
+     a club with no fairway record (a typed 3W / Hybrid) is offered only when the driver is out (dead zone or a hazard
+     in play), marked "fairways not on file"; while the driver is clean it never replaces it (NN1 needs its fairways). */
+  const drvOut = drv && (drv.dead || drv.flirt.length > 0);
+  const ok = opts.filter(o => !o.dead && !o.flirt.length && o.leave > 0 && (o === drv || o.fw > drv.fw || (o.fw == null && drvOut)));
   if (h.par === 4) {
-    const pick = ok.sort((a, b) => (mgir(b.leave) - mgir(a.leave)) || (a.leave - b.leave))[0];
+    const pick = ok.sort((a, b) => (mgir(b.leave) - mgir(a.leave)) || (a.leave - b.leave) || ((b.fw == null ? -1 : b.fw) - (a.fw == null ? -1 : a.fw)))[0];
     if (pick) {
       r.play = `${pick.club} → ${pick.leave}`; r.gir = pick.gir; r.tee = pick;
       r.why.push(`${pick.gir}% greens from ${band(pick.leave).band}`);
-      if (pick !== drv) r.why.push(`Driver ${drv.dead ? 'leaves ' + drv.leave + ' (dead zone)' : drv.flirt.length ? 'flirts with the ' + drv.flirt.map(zs).join(', ') : 'is not better'}; ${pick.club} finds ${pick.fw}% fairways vs ${drv.fw}%`);
+      if (pick !== drv) r.why.push(`Driver ${drv.dead ? 'leaves ' + drv.leave + ' (dead zone)' : drv.flirt.length ? 'flirts with the ' + drv.flirt.map(zs).join(', ') : 'is not better'}; ${pick.club} ` + (pick.fw == null ? 'lays back short of it (fairways not on file)' : `finds ${pick.fw}% fairways vs ${drv.fw}%`));
       if (pick.carried.length) r.why.push(`carries ${pick.carried.map(zs).join(', ')} by 15` + (pick.onTotals ? ' on total yards — no carry on file' : ` (carry ${pick.carry})`));
-      const alt = ok.filter(o => o !== pick).sort((a, b) => (mgir(b.leave) - mgir(a.leave)) || (a.leave - b.leave))[0];
-      if (alt) r.alt = `${alt.club} → ${alt.leave} (${alt.gir}%)`;
+      const alt = ok.filter(o => o !== pick).sort((a, b) => (mgir(b.leave) - mgir(a.leave)) || (a.leave - b.leave) || ((b.fw == null ? -1 : b.fw) - (a.fw == null ? -1 : a.fw)))[0];
+      if (alt) r.alt = `${alt.club} → ${alt.leave} (${alt.gir}%)` + (alt.fw == null && alt !== drv ? ', fairways not on file' : '');
     } else {
       const best = opts.filter(o => !o.dead && o.leave > 0).sort((a, b) => (a.flirt.length - b.flirt.length) || (b.gir - a.gir))[0];
       r.play = `${best.club} → ${best.leave}`; r.gir = best.gir; r.flag = 'no tee club is clean: ' + best.flirt.map(zs).join(', ');

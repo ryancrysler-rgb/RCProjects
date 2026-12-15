@@ -218,16 +218,20 @@ for (const [n, h] of Object.entries(course.holes)) {
   const opts = teeOptions(h, n, h.par);
   const drv = opts.find(o => /^Driver/.test(o.club));
   // NN1: a lay-back club must find more fairways than the driver to be offered as a lay-back
-  const ok = opts.filter(o => !o.dead && !o.flirt.length && o.leave > 0 && (o === drv || o.fw > drv.fw));
+  /* owner 2026-12-15 ("if there is a hazard like water off the tee, we need to layback and the builder can suggest that"):
+     a club with no fairway record (a typed 3W / Hybrid) is offered only when the driver is out (dead zone or a hazard
+     in play), marked "fairways not on file"; while the driver is clean it never replaces it (NN1 needs its fairways). */
+  const drvOut = drv && (drv.dead || drv.flirt.length > 0);
+  const ok = opts.filter(o => !o.dead && !o.flirt.length && o.leave > 0 && (o === drv || o.fw > drv.fw || (o.fw == null && drvOut)));
   if (h.par === 4) {
-    const pick = ok.sort((a, b) => (mgir(b.leave) - mgir(a.leave)) || (a.leave - b.leave))[0];
+    const pick = ok.sort((a, b) => (mgir(b.leave) - mgir(a.leave)) || (a.leave - b.leave) || ((b.fw == null ? -1 : b.fw) - (a.fw == null ? -1 : a.fw)))[0];
     if (pick) {
       r.play = `${pick.club} → ${pick.leave}`; r.gir = pick.gir; r.tee = pick;
       r.why.push(`${pick.gir}% greens from ${band(pick.leave).band}`);
-      if (pick !== drv) r.why.push(`Driver ${drv.dead ? 'leaves ' + drv.leave + ' (dead zone)' : drv.flirt.length ? 'flirts with the ' + drv.flirt.map(zs).join(', ') : 'is not better'}; ${pick.club} finds ${pick.fw}% fairways vs ${drv.fw}%`);
+      if (pick !== drv) r.why.push(`Driver ${drv.dead ? 'leaves ' + drv.leave + ' (dead zone)' : drv.flirt.length ? 'flirts with the ' + drv.flirt.map(zs).join(', ') : 'is not better'}; ${pick.club} ` + (pick.fw == null ? 'lays back short of it (fairways not on file)' : `finds ${pick.fw}% fairways vs ${drv.fw}%`));
       if (pick.carried.length) r.why.push(`carries ${pick.carried.map(zs).join(', ')} by 15` + (pick.onTotals ? ' on total yards — no carry on file' : ` (carry ${pick.carry})`));
-      const alt = ok.filter(o => o !== pick).sort((a, b) => (mgir(b.leave) - mgir(a.leave)) || (a.leave - b.leave))[0];
-      if (alt) r.alt = `${alt.club} → ${alt.leave} (${alt.gir}%)`;
+      const alt = ok.filter(o => o !== pick).sort((a, b) => (mgir(b.leave) - mgir(a.leave)) || (a.leave - b.leave) || ((b.fw == null ? -1 : b.fw) - (a.fw == null ? -1 : a.fw)))[0];
+      if (alt) r.alt = `${alt.club} → ${alt.leave} (${alt.gir}%)` + (alt.fw == null && alt !== drv ? ', fairways not on file' : '');
     } else {
       const best = opts.filter(o => !o.dead && o.leave > 0).sort((a, b) => (a.flirt.length - b.flirt.length) || (b.gir - a.gir))[0];
       r.play = `${best.club} → ${best.leave}`; r.gir = best.gir; r.flag = 'no tee club is clean: ' + best.flirt.map(zs).join(', ');
@@ -282,7 +286,7 @@ function run(){
  const tot=r.holes.reduce((s,h)=>s+h.yards,0),par=r.holes.reduce((s,h)=>s+h.par,0);
  $('fig').innerHTML=[[C.name,'par '+par+' · '+tot+' yd'],[Math.round(gN)+' greens','expected (file plan '+Math.round(gB)+')'],[chg+' holes','changed against the file']].map(x=>'<div><b>'+esc(x[0])+'</b><small>'+esc(x[1])+'</small></div>').join('');
  $('dist').innerHTML=r.distances.map(x=>'<li>'+esc(x)+'</li>').join('');
- $('foot').textContent='Course measured from OpenStreetMap (© OpenStreetMap contributors, ODbL). Greens % = his greens hit from each leave over 13 rounds; expected greens = the sum of those rates. A typed club with no fairway record is never offered as a lay-back (non-negotiable 1 needs its fairways). Par-5 go % on the 220+ band rests on 2 of 4 shots, a reading. Prototype: nothing is saved or sent.';
+ $('foot').textContent='Course measured from OpenStreetMap (© OpenStreetMap contributors, ODbL). Greens % = his greens hit from each leave over 13 rounds; expected greens = the sum of those rates. A typed 3W or Hybrid with no fairway record is suggested as the lay-back only when the Driver is out (it leaves 40–74 or a hazard is in play), marked "fairways not on file"; while the Driver is clean it never replaces it. A club with no carry on file is checked against hazards on its total. Par-5 go % on the 220+ band rests on 2 of 4 shots, a reading. Prototype: nothing is saved or sent.';
 }
 ['course','driver','three','lb','lbclub'].forEach(id=>$(id).addEventListener('input',run));
 $('clear').addEventListener('click',()=>{['driver','three','lb'].forEach(id=>$(id).value='');run()});
