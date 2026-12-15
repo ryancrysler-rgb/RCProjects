@@ -320,3 +320,5 @@ Reusable 8.5 x 11 gift card in `gift-cards/` (template, fonts, logos, render scr
 - Dec 13: countdown banner live now ("TEAMCH3 · LAUNCHING MONDAY, JANUARY 4" / "Welcome to TeamCH3"), until 2027-01-04T05:00Z; the scheduled task swaps in the "We're live" version at 05:01Z.
 
 - Dec 14: custom domain live (Circle URLs now www.teamch3.com). CH3 Dubai 12 Days of Christmas challenge posted (39339711), card in ch3-dubai/12-days/.
+
+- Dec 15: CH3 Dubai Nov/Dec 2026 newsletter posted in CH3 Dubai basecamp (39388475), pinned, PDF + 7 page images. ch3-dubai/newsletter/
