@@ -23,3 +23,16 @@ printed in a saved plan would be storing it. Also OSM geometry is ODbL (attribut
 Before any build: ask Grassy (developers@grassy.golf) whether printing hole yardages/carries in a coach's stored plan is allowed,
 or what their data licence costs. Coverage is per course ("verified hole geometry available" flag) — check our players' courses first.
 Not for the public site: never name or compare other platforms in public copy (owner rule).
+
+## TEST 2026-12-15 (owner: "Key added, run the Eagle Trace test using Reid Korody's data")
+Key = a Network secret for api.golfkit.dev (the proxy adds it; scripts send a placeholder Bearer). Account credit $0.999 → $0.916
+(test cost ≈ $0.08). Wind tools are OFF on this key (features.wind false).
+- EAGLE TRACE (TPC at Eagle Trace, id 40047): NOT MAPPED — no tee sets, no scorecard, no hole geometry (free misses).
+- Reid's other courses: Forest Oaks CC NC (id 83) mapped (18 holes, bunkers, water, lidar elevation; 13 tee sets);
+  BallenIsles East (32791) mapped; Floridian (35610) mapped; West Pines FL / Rivermont GA not found; Jonathan's Landing Old Trail
+  courses: Match/Medal not mapped.
+- Forest Oaks with Reid's 265-yd driver (the Eagle Trace plan's tee number): get_hole + get_hazard_distances (reach/carry/side from
+  the tee) + get_layup (landing point, hazards within 15 yd, yards left) for the 14 par 4s/5s worked; non-negotiable 4 (carry by 15,
+  or lay back by 15) flagged 10 of 14 holes with a mapped hazard inside the 15-yd margin. CAVEATS: 265 is a bag TOTAL, the rule needs
+  CARRY; long lateral water reads as one huge "carry" (needs side + line logic, not a carry test); landing is along the centre line,
+  no dispersion, wind or roll. No GolfKit numbers are kept here (their terms: no storing); re-run `gk.py` calls to see them again.
