@@ -14,3 +14,5 @@ Handcraft Gate (`reports/rickie-fowler/2026-state-of-the-game/src/gate.js <html>
 ESTIMATE (Driver 254 … 9i 137, PW 128). Non-negotiable 2 now GRADED: not kept, 13 of 20 on the green from inside 100 yards
 (the only greens the reports print inside the PW); it leads the order of work. Non-negotiable 1 still not measured (every tee
 shot reads as a driver: all-drives distance = driver distance). The owner's "about 140" PW grades the same: the bands break at 100/125.
+
+15 Dec, v3 (owner: "Set PW to 140"): PW 140, the rest of the bag stays 10% below tour average (9i 137). Grades unchanged.
