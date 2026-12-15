@@ -16,7 +16,10 @@ fo = next(c for c in cat if c['key'] == 'forest-oaks'); fo['note'] = 'Scorecard 
 courses['eagle-trace'] = json.load(open(D + '/et.json'))
 cat.insert(0, {'key': 'eagle-trace', 'label': 'Eagle Trace GC (Coral Springs, FL)', 'group': 'reid', 'status': 'ready', 'note': 'Scorecard pars and yards · water mapped, no bunkers'})
 cat.sort(key=lambda c: (c['status'] != 'ready', c['label']))
-data = {'player': json.load(open(D + '/reid.json')), 'catalog': cat, 'courses': courses}
+import os
+MAPS = os.path.join(D, 'maps')
+maps = {f[:-5]: json.load(open(os.path.join(MAPS, f))) for f in os.listdir(MAPS) if f.endswith('.json')}
+data = {'maps': maps, 'player': json.load(open(D + '/reid.json')), 'catalog': cat, 'courses': courses}
 js = json.dumps(data).replace('<', '\\u003c')
 html = open('/tmp/claude-0/s/393309832847/scratchpad/egg/page.html').read()
 html = html.replace('@@DATA@@', js).replace('@@P5@@', mod(p5, 'P5M')).replace('@@DIST@@', mod(rd(D + '/distances.js'), 'DISTM')).replace('@@CORE@@', mod(rd(D + '/plan-core.js'), 'COREM'))

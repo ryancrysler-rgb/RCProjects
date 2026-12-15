@@ -35,3 +35,15 @@ Owner: "Ok let's call it the Elite Gameplan Generator. Let's add fields for the 
 - `plan-core.js` — the planner as one function `plan(course, player, fields, P5, resolve)` for node and the browser; `plan.js` is the CLI: `node plan.js <course.json> <player.json> [fields.json]`. No fields = byte-for-byte the v2 plan (checked, 18/18 holes).
 - Test page: `python3 -I egg-build.py $PWD "Elite Gameplan Generator - test page.html"` (inlines reid.json, et/fo, par5-go.js, distances.js, plan-core.js into egg-page.html). Yellow rows = changed against the file plan.
 - Lay-back with no fairway record (owner 2026-12-15: "if there is a hazard like water off the tee, we need to layback and the builder can suggest that"): a typed 3W/Hybrid (fw null) is offered only when the Driver is out (dead zone or a hazard in play), marked "fairways not on file"; while the Driver is clean it never replaces it. Tie on leave + greens → the club with a fairway record wins. No fields = the v2 plan on both courses (18/18). Forest Oaks with Driver 300 + Hybrid 235: H2 Hybrid → 202 short of the bunker; H6 Hybrid off the tee (carries the water by 15, short of the bunker by 15).
+
+## v4: the yardage book (2026-12-15)
+The test page prints a 3.5 × 7 yardage book: a cover, then one card a hole (map, the plan in lime, leaves, the 40–74 bar,
+greens %, the option, why, hazards in play). "Download the book" saves an HTML file; open it in a browser and print to PDF
+(each card is its own 3.5 × 7 page). Sample: `eagle-trace-yardage-book-sample.pdf` / `.html`.
+- `maps/<course>.json`: each hole in its own frame, in yards (tee at 0,0, green straight up), with the fairways, greens,
+  tees, bunkers and water near it. Made by `data/course-store-2026-12-15/src/mapgeo.py` from the saved OSM pulls
+  (the same 18 hole ways tilepull chose: matched by number, par and mapped length).
+- A scorecard course (Eagle Trace, Forest Oaks) puts the tee at card yards back from the green, past the mapped line's start if needed.
+- A par 5 with no clean lay-up spot draws the second leg dashed: that shot is the coach's call. No lay-up is invented.
+- Eagle Trace has no bunkers or fairways mapped: its cards show the hole corridor and the water only.
+- Build: `python3 -I egg-build.py <this folder> <out.html>` (egg-build reads `egg-page.html`'s path from the scratchpad; edit PAGE if moved).

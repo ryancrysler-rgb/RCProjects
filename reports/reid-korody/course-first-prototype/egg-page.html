@@ -39,6 +39,55 @@ td.play{font-weight:600}tr.chg td{background:var(--chg)}
 .miss{border-left:5px solid var(--lime);background:var(--pine2);padding:16px 18px;margin:18px 0;max-width:70ch}.miss b{display:block;font-size:18px;margin-bottom:4px}
 .note{font-size:13px;color:var(--mute);margin-top:16px;max-width:80ch}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+.book{margin-top:34px;border-top:6px solid var(--lime);padding-top:14px}
+.bookhd{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between;margin-bottom:14px}
+.book h2{font:italic 700 30px/1 'Barlow Condensed',Inter,sans-serif;margin:0}.book h2 small{display:block;font:500 14px Inter,sans-serif;color:var(--mute);margin-top:4px}
+.bookact{max-width:44ch}#dl{background:var(--pine);color:#fff}#dl:disabled{opacity:.55;cursor:default}
+.cards{display:flex;flex-wrap:wrap;gap:16px}
+.cards .pg{box-shadow:0 1px 4px rgba(0,0,0,.25)}
+.pg{width:336px;height:672px;background:#FBF9F3;color:#0E2018;display:flex;flex-direction:column;overflow:hidden;font:400 10px/1.3 Inter,system-ui,sans-serif;position:relative;flex:none}
+.pg .hd{display:flex;align-items:center;gap:9px;background:#0E2018;color:#FBF9F3;padding:6px 10px;height:46px;border-bottom:4px solid #B4EA32}
+.pg .hn{font:italic 700 34px/1 'Barlow Condensed',Inter,sans-serif;color:#B4EA32;min-width:30px}
+.pg .hm b{display:block;font:700 13px/1.1 Inter,sans-serif;letter-spacing:.02em}.pg .hm span{font-size:9.5px;color:#C9D6CE}
+.pg svg{display:block;flex:none}
+.pg .tk{font:600 8px Inter,sans-serif;fill:#FBF9F3;opacity:.85}
+.pg .lv{font:700 10px Inter,sans-serif;fill:#FBF9F3;paint-order:stroke;stroke:#0E2018;stroke-width:2.6px}
+.pg .info{padding:7px 11px 0;flex:1;overflow:hidden}
+.pg .k{font:700 8px Inter,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:#5F6E64;margin-top:4px}
+.pg .play{font:italic 700 21px/1.05 'Barlow Condensed',Inter,sans-serif;margin:1px 0}.pg .pc{font:700 12px Inter,sans-serif;color:#1E7048;font-style:normal}
+.pg .alt{font-size:10px;color:#4A5A53}
+.pg ul{margin:1px 0 0;padding-left:13px;font-size:9.5px;line-height:1.3;color:#22332B}.pg li{margin:1px 0}
+.pg .fl{font-size:9.5px;font-weight:700;color:#A3352C;margin-top:2px}
+.pg .hz{font-size:9px;line-height:1.35;color:#4A5A53}
+.pg .ft{font-size:7.5px;color:#6B7A72;padding:4px 11px 6px;border-top:1px dashed #C9D2CC}
+.pg.cover{background:#0E2018;color:#FBF9F3;padding:26px 22px;justify-content:space-between}
+.pg.cover .kick{font:700 9px Inter,sans-serif;letter-spacing:.14em;color:#B4EA32}
+.pg.cover h3{font:italic 700 40px/.98 'Barlow Condensed',Inter,sans-serif;margin:14px 0 6px}
+.pg.cover p{font-size:11px;line-height:1.45;color:#D7E3DC;margin:8px 0}.pg.cover .mute{font-size:9px;color:#9FB2A8}
+.pg.cover .lt{display:flex;gap:5px}.pg.cover .lt i{width:10px;height:10px;border-radius:50%;background:#B4EA32}
+.pg.cover .tag{font:italic 700 18px 'Barlow Condensed',Inter,sans-serif;color:#B4EA32;border-top:2px dashed #3B5A48;padding-top:10px}
+</style><style id="cardcss" media="not all">.pg{width:336px;height:672px;background:#FBF9F3;color:#0E2018;display:flex;flex-direction:column;overflow:hidden;font:400 10px/1.3 Inter,system-ui,sans-serif;position:relative;flex:none}
+.pg .hd{display:flex;align-items:center;gap:9px;background:#0E2018;color:#FBF9F3;padding:6px 10px;height:46px;border-bottom:4px solid #B4EA32}
+.pg .hn{font:italic 700 34px/1 'Barlow Condensed',Inter,sans-serif;color:#B4EA32;min-width:30px}
+.pg .hm b{display:block;font:700 13px/1.1 Inter,sans-serif;letter-spacing:.02em}.pg .hm span{font-size:9.5px;color:#C9D6CE}
+.pg svg{display:block;flex:none}
+.pg .tk{font:600 8px Inter,sans-serif;fill:#FBF9F3;opacity:.85}
+.pg .lv{font:700 10px Inter,sans-serif;fill:#FBF9F3;paint-order:stroke;stroke:#0E2018;stroke-width:2.6px}
+.pg .info{padding:7px 11px 0;flex:1;overflow:hidden}
+.pg .k{font:700 8px Inter,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:#5F6E64;margin-top:4px}
+.pg .play{font:italic 700 21px/1.05 'Barlow Condensed',Inter,sans-serif;margin:1px 0}.pg .pc{font:700 12px Inter,sans-serif;color:#1E7048;font-style:normal}
+.pg .alt{font-size:10px;color:#4A5A53}
+.pg ul{margin:1px 0 0;padding-left:13px;font-size:9.5px;line-height:1.3;color:#22332B}.pg li{margin:1px 0}
+.pg .fl{font-size:9.5px;font-weight:700;color:#A3352C;margin-top:2px}
+.pg .hz{font-size:9px;line-height:1.35;color:#4A5A53}
+.pg .ft{font-size:7.5px;color:#6B7A72;padding:4px 11px 6px;border-top:1px dashed #C9D2CC}
+.pg.cover{background:#0E2018;color:#FBF9F3;padding:26px 22px;justify-content:space-between}
+.pg.cover .kick{font:700 9px Inter,sans-serif;letter-spacing:.14em;color:#B4EA32}
+.pg.cover h3{font:italic 700 40px/.98 'Barlow Condensed',Inter,sans-serif;margin:14px 0 6px}
+.pg.cover p{font-size:11px;line-height:1.45;color:#D7E3DC;margin:8px 0}.pg.cover .mute{font-size:9px;color:#9FB2A8}
+.pg.cover .lt{display:flex;gap:5px}.pg.cover .lt i{width:10px;height:10px;border-radius:50%;background:#B4EA32}
+.pg.cover .tag{font:italic 700 18px 'Barlow Condensed',Inter,sans-serif;color:#B4EA32;border-top:2px dashed #3B5A48;padding-top:10px}
+
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <header class="band"><div class="in"><div class="lights"><i></i><i></i><i></i><i></i><i></i></div>
 <h1>Elite Gameplan Generator</h1>
@@ -55,6 +104,9 @@ td.play{font-weight:600}tr.chg td{background:var(--chg)}
 <div id="out"><div class="fig" id="fig"></div>
 <ul class="dist" id="dist"></ul>
 <div class="scroll"><table class="stack" id="t"><thead><tr><th>Hole</th><th>Par</th><th>Yds</th><th>The play</th><th>Greens</th><th>Option</th><th>Why</th></tr></thead><tbody></tbody></table></div>
+<section class="book" id="book"><div class="bookhd"><h2>Yardage book <small>3.5 × 7 in, one card a hole</small></h2>
+<div class="bookact"><button type="button" id="dl" disabled><span id="dlt">Getting the download ready…</span></button><div class="hint" id="dlh"></div></div></div>
+<div class="cards" id="cards"></div></section>
 </div><p class="note" id="foot"></p>
 </div></main>
 <script>
@@ -102,8 +154,85 @@ function run(){
  const tot=r.holes.reduce((s,h)=>s+h.yards,0),par=r.holes.reduce((s,h)=>s+h.par,0);
  $('fig').innerHTML=[[C.name,'par '+par+' · '+tot+' yd'],[Math.round(gN)+' greens','expected (file plan '+Math.round(gB)+')'],[chg+' holes','changed against the file']].map(x=>'<div><b>'+esc(x[0])+'</b><small>'+esc(x[1])+'</small></div>').join('');
  $('dist').innerHTML=r.distances.map(x=>'<li>'+esc(x)+'</li>').join('');
+ book(r,C);
  $('foot').textContent='Courses measured from OpenStreetMap (© OpenStreetMap contributors, ODbL). Pars and hole yards come from the mapped hole lines (roughly the back tees), except Eagle Trace and Forest Oaks, which use their scorecards. Greens % = his greens hit from each leave over 13 rounds; expected greens = the sum of those rates. A typed 3W or Hybrid with no fairway record is suggested as the lay-back only when the Driver is out (it leaves 40–74 or a hazard is in play), marked "fairways not on file"; while the Driver is clean it never replaces it. A club with no carry on file is checked against hazards on its total. Par-5 go % on the 220+ band rests on 2 of 4 shots, a reading. Prototype: nothing is saved or sent.';
 }
+/* ---- the yardage book: one 3.5 x 7 in card a hole, map from OpenStreetMap, the plan drawn on it ---- */
+const CARDCSS=document.getElementById('cardcss').textContent;
+const W=336,MH=392,FILL={wa:'#3A82C2',fw:'#5FAE62',te:'#7CC47A',gr:'#9EE07A',bk:'#E9DDBD'};
+const pairs=a=>{const o=[];for(let i=0;i<a.length;i+=2)o.push([a[i],a[i+1]]);return o};
+const seg=(a,b)=>Math.hypot(b[0]-a[0],b[1]-a[1]);
+function at(L,d){if(d<=0){const a=L[0],b=L[1],s=seg(a,b);return[a[0]+(b[0]-a[0])*d/s,a[1]+(b[1]-a[1])*d/s]}
+ for(let i=0;i<L.length-1;i++){const s=seg(L[i],L[i+1]);if(d<=s||i===L.length-2){const a=L[i],b=L[i+1];return[a[0]+(b[0]-a[0])*d/s,a[1]+(b[1]-a[1])*d/s]}d-=s}}
+function proj(L,p){let best=null,run=0;for(let i=0;i<L.length-1;i++){const a=L[i],b=L[i+1],s=seg(a,b);if(!s)continue;const ux=(b[0]-a[0])/s,uy=(b[1]-a[1])/s;
+ let tt=(p[0]-a[0])*ux+(p[1]-a[1])*uy,tc=Math.max(0,Math.min(s,tt));if(i===0&&tt<0)tc=tt;if(i===L.length-2&&tt>s)tc=tt;
+ const d=Math.hypot(p[0]-(a[0]+ux*tc),p[1]-(a[1]+uy*tc));if(!best||d<best[0])best=[d,run+tc];run+=s}return best[1]}
+function stops(h){if(h.par===3||!h.tee)return[];if(h.par===4)return[h.tee.leave];
+ return /go from/.test(h.play)||typeof h.lay!=='number'?[h.tee.leave]:[h.tee.leave,h.lay]}
+const n1=v=>v.toFixed(1);
+function mapSvg(h,m){
+ const L=pairs(m.line),Lm=L.reduce((s,q,i)=>i?s+seg(L[i-1],q):0,0),t0=Lm-h.yards;
+ const F=m.f.map(([k,c])=>[k,pairs(c)]).filter(([k,r])=>{const ps=r.map(q=>proj(L,q));return Math.max(...ps)>=t0-15});
+ const full=F.some(([k])=>k==='fw'||k==='gr');
+ const tee=at(L,t0),line=[tee].concat(L.filter(q=>proj(L,q)>t0));
+ const off=q=>{const d=proj(L,q),p=at(L,d);return Math.hypot(q[0]-p[0],q[1]-p[1])};
+ const box=line.concat(...F.filter(([k,r])=>(k==='fw'||k==='gr')&&Math.min(...r.map(off))<30).map(([,r])=>r));
+ const minx=Math.min(...box.map(q=>q[0]))-40,maxx=Math.max(...box.map(q=>q[0]))+40,miny=Math.min(...box.map(q=>q[1]))-16,maxy=Math.max(...box.map(q=>q[1]))+22;
+ const sc=Math.min((W-16)/(maxx-minx),(MH-10)/(maxy-miny)),cx=(minx+maxx)/2,cy=(miny+maxy)/2;
+ const S=q=>[W/2+(q[0]-cx)*sc,MH/2-(q[1]-cy)*sc],P=d=>S(at(L,d)),pt=q=>{const s=S(q);return n1(s[0])+','+n1(s[1])};
+ const o=['<svg width="'+W+'" height="'+MH+'" viewBox="0 0 '+W+' '+MH+'" role="img" aria-label="Map of hole '+h.n+' with the plan drawn on it"><defs><clipPath id="c'+h.n+'"><rect width="'+W+'" height="'+MH+'"/></clipPath></defs><g clip-path="url(#c'+h.n+')"><rect width="'+W+'" height="'+MH+'" fill="#2F5A3B"/>'];
+ if(!full){o.push('<path d="M'+line.map(pt).join(' L')+'" fill="none" stroke="#4E8A55" stroke-opacity=".6" stroke-width="'+n1(30*sc)+'" stroke-linecap="round" stroke-linejoin="round"/>');
+  const g=S(L[L.length-1]);o.push('<circle cx="'+n1(g[0])+'" cy="'+n1(g[1])+'" r="'+n1(15*sc)+'" fill="#9EE07A" fill-opacity=".6"/>')}
+ for(const k of['wa','fw','te','gr','bk'])for(const[kk,r]of F)if(kk===k)o.push('<path d="M'+r.map(pt).join(' L')+'Z" fill="'+FILL[k]+'" stroke="'+(k==='wa'?'#2B6699':'#24452D')+'" stroke-width=".7"/>');
+ if(h.par>3){const a=P(Lm-74),b=P(Lm-40);o.push('<line x1="'+n1(a[0])+'" y1="'+n1(a[1])+'" x2="'+n1(b[0])+'" y2="'+n1(b[1])+'" stroke="#E8736B" stroke-opacity=".85" stroke-width="8"/>')}
+ o.push('<path d="M'+line.map(pt).join(' L')+'" fill="none" stroke="#FBF9F3" stroke-opacity=".5" stroke-width="1" stroke-dasharray="3 3"/>');
+ for(let d=100;d<h.yards;d+=50){const q=P(Lm-d);o.push('<circle cx="'+n1(q[0])+'" cy="'+n1(q[1])+'" r="1.6" fill="#FBF9F3"/><text x="'+n1(q[0]-7)+'" y="'+n1(q[1]+3)+'" class="tk" text-anchor="end">'+d+'</text>')}
+ const tp=S(tee),fp=S(L[L.length-1]);
+ o.push('<rect x="'+n1(tp[0]-4)+'" y="'+n1(tp[1]-2.5)+'" width="8" height="5" fill="#FBF9F3"/>');
+ o.push('<line x1="'+n1(fp[0])+'" y1="'+n1(fp[1])+'" x2="'+n1(fp[0])+'" y2="'+n1(fp[1]-13)+'" stroke="#0E2018" stroke-width="1.3"/><path d="M'+n1(fp[0])+','+n1(fp[1]-13)+' l8,2.8 l-8,2.8z" fill="#D8503E"/>');
+ const st=stops(h).concat([0]);let prev=t0;
+ const path=(d0,d1)=>[d0].concat(L.map(q=>proj(L,q)).filter(d=>d>d0&&d<d1),[d1]).map(d=>pt(at(L,d)));
+ for(const left of st){const d1=Lm-left;const open=!left&&h.par===5&&!/go from/.test(h.play)&&typeof h.lay!=='number';o.push('<path d="M'+path(prev,d1).join(' L')+'" fill="none" stroke="#B4EA32" stroke-width="2.4" stroke-linejoin="round"'+(open?' stroke-dasharray="5 4"':'')+'/>');prev=d1}
+ for(const left of st){if(!left)continue;const b=P(Lm-left);o.push('<circle cx="'+n1(b[0])+'" cy="'+n1(b[1])+'" r="6" fill="#B4EA32" stroke="#0E2018" stroke-width="1.3"/><text x="'+n1(b[0]+10)+'" y="'+n1(b[1]+4)+'" class="lv">'+left+'</text>')}
+ o.push('</g></svg>');return o.join('')}
+const SIDE={C:'Across',L:'Left',R:'Right'};
+function card(h,m,hz,cname){
+ const play=h.play.replace(/ \(\d+%\)/,''),zs=(hz||[]).slice(0,4).map(z=>SIDE[z.side]+' '+z.kind+' '+z.reach+'–'+z.carry).join(' · ')||'none mapped';
+ return '<section class="pg"><div class="hd"><div class="hn">'+h.n+'</div><div class="hm"><b>PAR '+h.par+' · '+h.yards+' YD</b><span>'+esc(cname)+'</span></div></div>'+
+  (m?mapSvg(h,m):'<div style="height:'+MH+'px;background:#2F5A3B"></div>')+
+  '<div class="info"><div class="k">The play</div><div class="play">'+esc(play)+(h.gir!=null?' <span class="pc">'+h.gir+'% greens</span>':'')+'</div>'+
+  (h.alt?'<div class="alt">or '+esc(h.alt)+'</div>':'')+
+  '<div class="k">Why</div><ul>'+h.why.slice(0,3).map(w=>'<li>'+esc(w)+'</li>').join('')+'</ul>'+(h.flag?'<div class="fl">'+esc(h.flag)+'</div>':'')+
+  '<div class="k">In play (yards from the tee)</div><div class="hz">'+esc(zs)+'</div></div>'+
+  '<div class="ft">Lime = the plan (dashed = the coach’s call), numbers = yards to the green · red bar = 40–74 · Map © OpenStreetMap contributors</div></section>'}
+function cover(C,r,f){
+ const tot=r.holes.reduce((s,h)=>s+h.yards,0),par=r.holes.reduce((s,h)=>s+h.par,0);
+ const typed=[f.driver&&'Driver '+f.driver,f.threeWood&&'3W '+f.threeWood,f.layback&&f.layback.club+' '+f.layback.total].filter(Boolean);
+ return '<section class="pg cover"><div><div class="lt"><i></i><i></i><i></i><i></i><i></i></div><div class="kick" style="margin-top:12px">RC GREENLIGHT · YARDAGE BOOK · PROTOTYPE</div>'+
+ '<h3>'+esc(C.name)+'</h3><div style="font-size:12px;color:#C9D6CE">Par '+par+' · '+tot.toLocaleString('en-US')+' yd</div></div>'+
+ '<div><p><b>Reid Korody</b> · the Elite Gameplan Generator\'s plan: never leave 40–74; carry by 15 or lay back by 15; a lay-back club must find more fairways than his driver; then his best greens band. Par 5s run the published go test.</p>'+
+ '<p>Distances: '+esc(typed.length?'typed for this book: '+typed.join(', ')+'; the rest from his club data on file.':'his club data on file.')+'</p>'+
+ '<p class="mute">'+esc(C.note||'')+'. Map © OpenStreetMap contributors, ODbL. Prototype, not sent to the player.</p></div>'+
+ '<div class="tag">Every number ends with a choice</div></section>'}
+let BOOK=null;
+function book(r,C){const m=DATA.maps[cur.key]||null;
+ const html=[cover(C,r,fields())].concat(r.holes.map(h=>card(h,m&&m.holes[h.n],C.course.holes[h.n].hazards,C.name)));
+ $('cards').innerHTML=html.join('');
+ BOOK={name:C.name,html:html.join('')};}
+let DL=null;
+function bookFile(){return '<!doctype html><html lang="en"><head><meta charset="utf-8"><title>'+esc(BOOK.name)+' yardage book</title>'+
+ '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,600;1,700&family=Inter:wght@400;500;600;700&display=swap">'+
+ '<style>@page{size:3.5in 7in;margin:0}html,body{margin:0;background:#FBF9F3;color:#0E2018}*{box-sizing:border-box}'+CARDCSS+
+ '.pg{width:3.5in;height:7in;break-after:page;page-break-after:always}.pg svg{width:3.5in;height:auto}'+
+ '@media screen{body{background:#ddd;padding:20px;display:flex;flex-wrap:wrap;gap:16px}.pg{width:336px;height:672px}.pg svg{width:336px}}'+
+ '</style></head><body>'+BOOK.html+'</body></html>'}
+$('dl').addEventListener('click',async()=>{if(!DL||!BOOK)return;const slug=BOOK.name.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+ try{await DL.save({filename:slug+'-yardage-book.html',data:bookFile()});$('dlh').textContent='Saved. Open the file in a browser, print it, and pick Save as PDF: each card prints on its own 3.5 × 7 page.'}
+ catch(e){$('dlh').textContent=e&&e.code==='declined'?'Download cancelled.':e&&e.code==='rate_limited'?'A download prompt is already open. Try again in a moment.':'This view can\'t save files. Open the page in claude.ai in a browser to download the book.'}});
+(window.claude&&claude.use?claude.use('downloads'):Promise.resolve(null)).then(d=>{DL=d;
+ if(d){$('dl').disabled=false;$('dlt').textContent='Download the book';$('dlh').textContent='Saves a file you open in a browser and print to PDF at 3.5 × 7.'}
+ else{$('dlt').textContent='Download unavailable here';$('dlh').textContent='This view can\'t save files. Open the page in claude.ai in a browser to download the book.'}}).catch(()=>{$('dlt').textContent='Download unavailable here'});
+
 ['driver','three','lb','lbclub'].forEach(id=>$(id).addEventListener('input',run));
 $('clear').addEventListener('click',()=>{['driver','three','lb'].forEach(id=>$(id).value='');run()});
 list();show(cur);
