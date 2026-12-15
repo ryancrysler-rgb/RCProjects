@@ -16,3 +16,4 @@ ESTIMATE (Driver 254 … 9i 137, PW 128). Non-negotiable 2 now GRADED: not kept,
 shot reads as a driver: all-drives distance = driver distance). The owner's "about 140" PW grades the same: the bands break at 100/125.
 
 15 Dec, v3 (owner: "Set PW to 140"): PW 140, the rest of the bag stays 10% below tour average (9i 137). Grades unchanged.
+15 Dec, v4 (owner: "9 around 150"): 9i 150, PW 140; the rest 10% below tour average. Grades unchanged.

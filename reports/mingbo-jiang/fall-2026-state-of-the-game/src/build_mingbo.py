@@ -79,8 +79,9 @@ assert IN6 == (228, 240) and MISS6 == 12 and P46 == (49, 59)
 TOURBAG = [('Driver', 282), ('3W', 249), ('5W', 236), ('Hybrid', 231), ('3i', 218), ('4i', 209), ('5i', 199), ('6i', 188), ('7i', 176), ('8i', 164), ('9i', 152), ('PW', 142)]
 BAG = [(c, round(y * 0.9)) for c, y in TOURBAG]
 BAG[-1] = ('PW', 140)   # owner 2026-12-15: "Set PW to 140" (10% below would be 128); the rest stay 10% below
+BAG[-2] = ('9i', 150)   # owner 2026-12-15: "9 around 150" (10% below would be 137)
 PWY = BAG[-1][1]
-assert PWY == 140 and BAG[0][1] == 254
+assert PWY == 140 and BAG[-2] == ('9i', 150) and BAG[0][1] == 254
 WEDGE = [('fairway', 8, 10), ('rough', 3, 8), ('sand', 2, 2)]   # C: greens hit from inside 100 yards (80% of 10, 37.5% of 8, 100% of 2)
 WON, WN = sum(a for _, a, b in WEDGE), sum(b for _, a, b in WEDGE); WMISS = WN - WON
 assert (WON, WN) == (13, 20)
@@ -231,7 +232,7 @@ nb += nn(4, 'Carry by 15, or lay back by 15', chip('STAND-IN · REVIEW', 'b'), f
 nb += nn(5, 'Choose to play stress free', chip('READING', 'b'), f'The level needs each hole shot by shot. Readings: <b>{DBLN}</b> doubles or worse and <b>{round(GOAT[0][1] * NR)}</b> three-putts in {NR} rounds, {PEN} penalty strokes.', True)
 nb += '</div>'
 S.append(paper(10, 'The Non-Negotiables', f'— The five non-negotiables · the {EDITION}', 'Graded only where<br>the numbers measure the rule.', f'{NR} rounds · no shot file', nb,
- f'Graded literally: one miss breaks a rule. No club is recorded for each shot, so clubs are read from a bag at the TrackMan tour-average carry less 10%, the pitching wedge set at 140, an ESTIMATE: {BAGTXT} yards. The reports print greens from inside 100 yards only, not 100–{PWY}. Rules 1, 3 and 5 need each shot’s distance and lie in order. Rule 4 uses penalty strokes as its named stand-in.'))
+ f'Graded literally: one miss breaks a rule. No club is recorded for each shot, so clubs are read from a bag at the TrackMan tour-average carry less 10%, the 9-iron set at 150 and the pitching wedge at 140, an ESTIMATE: {BAGTXT} yards. The reports print greens from inside 100 yards only, not 100–{PWY}. Rules 1, 3 and 5 need each shot’s distance and lie in order. Rule 4 uses penalty strokes as its named stand-in.'))
 
 # 11 HOUSE RULES RANKED
 HRT = [('1', 'Inside 6 feet is sacred', f'{IN6[0]} of {IN6[1]}', 'not kept · 100%'),
