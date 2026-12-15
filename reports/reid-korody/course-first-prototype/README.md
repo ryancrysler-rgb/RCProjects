@@ -22,3 +22,6 @@ carry + 15); a club with no carry (3W, 4i) uses its total, marked. Total = his s
 Owner: "put the prototype in to an 18 3.5X7 pocket card look". `cards.py` → a cover + one 3.5 × 7 card per hole (map, the plan in
 lime with yards to the green, the play + its greens %, the option, the reasons, the hazards in play) for Eagle Trace and Forest Oaks.
 `python3 -I cards.py <osm> <plan-out.json> <course.json> <lat0> <lon0> <box|-> "<name>" "<tees>" out.html`, then shot.js.
+
+## Pocket card vs sent (2026-12-15)
+Owner: "send me a pocket card that has improved changes from what we sent". `pocket.py` → one 3.5 × 7 card: the course-first play per hole, each with the sent call beside it, what changed, and the greens the plan expects (sum of his band rates: about 12 of 18 vs about 11 sent).
