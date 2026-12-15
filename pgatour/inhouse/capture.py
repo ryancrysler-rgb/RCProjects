@@ -17,10 +17,29 @@ def intn(x):
     except (TypeError, ValueError): return None
 
 STROKE = 'strokeNumber strokeType distance distanceRemaining fromLocation fromLocationCode toLocation toLocationCode playByPlay finalStroke'
+SHOTS = 'id tournamentId playerId round holes { holeNumber par yardage score status strokes { ' + STROKE + ' } }'
 def get_player_shots_compact(tournament_id, player_id, round):
-    d = q('query($t:ID!,$p:ID!,$r:Int!){ shotDetailsV3(tournamentId:$t, playerId:$p, round:$r, includeRadar:false){ id tournamentId playerId round '
-          'holes { holeNumber par yardage score status strokes { ' + STROKE + ' } } } }', {'t': tournament_id, 'p': str(player_id), 'r': int(round)})
+    d = q('query($t:ID!,$p:ID!,$r:Int!){ shotDetailsV3(tournamentId:$t, playerId:$p, round:$r, includeRadar:false){ ' + SHOTS + ' } }',
+          {'t': tournament_id, 'p': str(player_id), 'r': int(round)})
     return ok(d['shotDetailsV3'])
+
+def shots_many(tournament_id, pairs, per_post=8):
+    """Many (player, round) shot files in few requests: up to `per_post` rounds ride ONE POST as aliased queries (a0, a1, …).
+    Same fields, same output as get_player_shots_compact, one dict per pair in the order given. A batch the service refuses
+    falls back to one request per pair, so a bad pair never costs the others."""
+    pairs = [(str(p), int(r)) for p, r in pairs]; out = []
+    for i in range(0, len(pairs), per_post):
+        chunk = pairs[i:i + per_post]
+        decl = ','.join(f'$p{j}:ID!,$r{j}:Int!' for j in range(len(chunk)))
+        body = ' '.join(f'a{j}: shotDetailsV3(tournamentId:$t, playerId:$p{j}, round:$r{j}, includeRadar:false){{ {SHOTS} }}' for j in range(len(chunk)))
+        v = {'t': tournament_id}
+        for j, (p, r) in enumerate(chunk): v[f'p{j}'] = p; v[f'r{j}'] = r
+        try:
+            d = q(f'query($t:ID!,{decl}){{ {body} }}', v)
+            out += [ok(d[f'a{j}']) for j in range(len(chunk))]
+        except RuntimeError:
+            out += [get_player_shots_compact(tournament_id, p, r) for p, r in chunk]
+    return out
 
 def get_player_shots(tournament_id, player_id, round):
     """Full version: adds coordinates (overview/green x,y) to each stroke."""
@@ -36,9 +55,14 @@ def get_player_shots(tournament_id, player_id, round):
 
 HOLE = ('... on CourseHoleStats { courseHoleNum parValue yards scoringAverage scoringAverageDiff scoringDiffTendency eagles birdies pars bogeys doubleBogey rank paceOfPlay { averageHoleTime } } '
         '... on SummaryRow { rowType par yardage scoringAverage scoringAverageDiff scoringDiffTendency eagles birdies pars bogeys doubleBogey averagePaceOfPlay }')
-def get_course_stats(tournament_id, round=None):
-    d = q('query($t:ID!){ courseStats(tournamentId:$t){ tournamentId courses { courseId courseName courseCode hostCourse par yardage '
-          'roundHoleStats { roundHeader roundNum live holeStats { __typename ' + HOLE + ' } } } } }', {'t': tournament_id})['courseStats']
+def course_stats_raw(tournament_id):
+    """ONE request returns every round's hole stats (roundNum None = all rounds, then 4, 3, 2, 1)."""
+    return q('query($t:ID!){ courseStats(tournamentId:$t){ tournamentId courses { courseId courseName courseCode hostCourse par yardage '
+             'roundHoleStats { roundHeader roundNum live holeStats { __typename ' + HOLE + ' } } } } }', {'t': tournament_id})['courseStats']
+
+def get_course_stats(tournament_id, round=None, raw=None):
+    """Pass raw= (from course_stats_raw) to shape several rounds from one request."""
+    d = raw if raw is not None else course_stats_raw(tournament_id)
     want = int(round) if round not in (None, '') else None
     # The site's per-round hole stats count doubles only (no triple-or-worse row). A course's field that round = the most
     # scores counted on any of its holes (a hole where nobody made worse than double); triple or worse = field - counted.

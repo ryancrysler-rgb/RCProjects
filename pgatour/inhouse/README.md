@@ -32,3 +32,14 @@ https://www.pgatour.com/leaderboard (`"apiKey":"…"`).
 The site's per-round hole stats count doubles only, with no triple-or-worse count. capture.py does what Parse did:
 the course's field that round = the most scores counted on any of its holes; triple or worse = field − counted.
 Matches Parse on all 144 holes tested. Hole AVERAGES (what grading reads) come straight from the site.
+
+## Speed (2026-12-15)
+- `course_stats_raw(T)` = ONE request for every round; `get_course_stats(T, r, raw=raw)` shapes each round from it.
+- `shots_many(T, [(player, round), …])` = up to 8 rounds in ONE request (aliased queries a0…a7), same output as
+  `get_player_shots_compact`; a refused batch falls back to one request per round.
+- `pull.py` uses both, with at most 3 requests in flight.
+- Measured on Q-School R2026088: top 10 × 4 rounds 12.9 s / 45 requests → 2.7 s / 7 requests, all 44 files byte-identical
+  to the old way; whole field 161 × 4 = 644 rounds in 11.7 s / 83 requests (≈ 3 min one at a time). check_qschool.py
+  (now on the batched path) DIFFERENCES: 0, PLANT=1 → 4; conv.js 51696 R4 byte-identical to the sent report's CSV.
+- A round a player did not play (missed cut) comes back as 18 holes with no strokes, not an error; conv.js refuses it.
+- Who we are to their logs: no login, no cookies, the site's public key, Python's default User-Agent.

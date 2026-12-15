@@ -44,3 +44,8 @@ Next: read each query's arguments + return type, write capture.py, compare with 
 capture.py (all 12 Parse endpoints + tee times) + pull.py (Parse's folder layout). Q-School check: shots 20/20, course stats
 R1–R4 both courses, leaderboard 161/161 all IDENTICAL to Parse; end to end the R4 shot file is byte-identical. From now on
 recipes use `python3 -I pgatour/inhouse/pull.py` instead of Parse (qschool-2026 README step 1 updated).
+
+## 2026-12-15 FASTER + THE OTHER CONTRACTS SAVED
+pull.py batches 8 rounds a request, one course-stats request for all rounds, 3 in flight: whole field 644 rounds in 11.7 s
+(83 requests, was ~650). Every other Parse scraper we used (europeantour cards/stats, livgolf, theopen, datagolf) is written
+down in `inhouse/parse-contracts/README.md` with how to rebuild it.
