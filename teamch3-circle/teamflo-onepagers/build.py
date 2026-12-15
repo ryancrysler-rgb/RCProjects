@@ -27,7 +27,7 @@ body{{margin:0;font-family:B;font-weight:600;color:#253746;-webkit-print-color-a
 .hd .m{{height:46px}}.hd .f{{height:34px}}
 .in{{flex:1;padding:0.26in 0.55in 0.16in;display:flex;flex-direction:column;min-height:0}}
 .top{{display:grid;grid-template-columns:2.55in 1fr;gap:0.32in}}
-.ph{{height:2.6in;border-radius:4px;background:url("{B}/TeamFLO fairway.jpg") center 60%/cover;position:relative}}
+.ph{{height:2.35in;border-radius:4px;background:url("{B}/TeamFLO fairway.jpg") center 60%/cover;position:relative}}
 .ph span{{position:absolute;left:0;bottom:0;right:0;padding:8px 10px;background:linear-gradient(transparent,rgba(37,55,70,.9));color:#fff;font:700 10.5px/1.2 B;letter-spacing:.2em;text-transform:uppercase;border-radius:0 0 4px 4px}}
 .eb{{font:700 13px/1.2 B;letter-spacing:.2em;color:#C9432F;text-transform:uppercase}}
 h1{{font:400 58px/.92 Anton;text-transform:uppercase;margin:8px 0 0}}h1 span{{color:#E04E39}}
@@ -38,18 +38,18 @@ h1{{font:400 58px/.92 Anton;text-transform:uppercase;margin:8px 0 0}}h1 span{{co
 .stats{{margin-top:0.2in;display:grid;grid-template-columns:repeat(var(--n),1fr);gap:10px}}
 .stats>div{{background:#F2F4F6;border-top:5px solid #E04E39;border-radius:0 0 4px 4px;padding:9px 12px 10px}}
 .stats .v{{font:400 34px/1 Anton;color:#253746}}.stats .l{{margin-top:6px;font:700 11px/1.3 B;letter-spacing:.16em;text-transform:uppercase;color:#5A6B7A}}
-h2{{font:400 28px/1 Anton;text-transform:uppercase;margin:0.2in 0 8px;color:#253746}}h2 span{{color:#E04E39}}
+h2{{font:400 28px/1 Anton;text-transform:uppercase;margin:0.16in 0 8px;color:#253746}}h2 span{{color:#E04E39}}
 .wk{{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}}
-.wk>div{{border:1.5px solid #D5DCE2;border-radius:4px;padding:11px 12px;min-height:0.5in;font-size:15px;line-height:1.35;color:#33475A}}
+.wk>div{{border:1.5px solid #D5DCE2;border-radius:4px;padding:10px 11px;min-height:0.5in;font-size:13.5px;line-height:1.35;color:#33475A}}
 .wk div b{{display:block;font:400 22px/1 Anton;text-transform:uppercase;color:#253746;margin-bottom:6px}}
 .wk .hi{{background:#253746;border-color:#253746;color:#C9D2DA}}.wk .hi b{{color:#E04E39}}.wk .hi i{{font-style:normal;color:#fff}}
-.notes{{margin-top:12px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}}
+.notes{{margin-top:10px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}}
 .notes>div{{background:#F2F4F6;border-left:4px solid #253746;padding:9px 13px;font-size:14px;line-height:1.35;color:#33475A;border-radius:0 4px 4px 0}}
 .lab{{font:700 11px/1 B;letter-spacing:.2em;text-transform:uppercase;color:#C9432F;display:block;margin-bottom:5px}}
 .dc{{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}}
-.dc>div{{background:#F2F4F6;border-top:4px solid #E04E39;border-radius:0 0 4px 4px;padding:10px 12px;font-size:13px;line-height:1.32;color:#33475A}}
+.dc>div{{background:#F2F4F6;border-top:4px solid #E04E39;border-radius:0 0 4px 4px;padding:8px 12px;font-size:13px;line-height:1.32;color:#33475A}}
 .dc b{{display:block;font:400 16px/1 Anton;text-transform:uppercase;color:#253746;margin-bottom:5px}}
-.ct{{margin-top:auto;border-top:2px solid #E6EAEE;padding-top:10px;display:flex;justify-content:space-between;align-items:flex-end;font-size:14px;line-height:1.35;color:#33475A}}
+.ct{{margin-top:auto;border-top:2px solid #E6EAEE;padding-top:8px;display:flex;justify-content:space-between;align-items:center;font-size:14px;line-height:1.35;color:#33475A}}
 .ct b{{color:#253746}}.ct .r{{text-align:right}}
 .ft{{background:#253746;color:#A6B1BA;font:700 11.5px/1 B;letter-spacing:.2em;padding:13px 0.55in;display:flex;justify-content:space-between;text-transform:uppercase;flex:none}}.ft b{{color:#F47C67}}
 """
@@ -69,7 +69,7 @@ h2{{font:400 28px/1 Anton;text-transform:uppercase;margin:0.2in 0 8px;color:#253
 <h2>The <span>week</span></h2><div class="wk">{wk}</div>
 <div class="notes">{notes}</div>
 <h2>TeamFLO digital community · <span>included</span></h2><div class="dc">{dc}</div>
-<div class="ct"><div><b>Ryan Crysler</b>, TeamFLO Head Coach<br>rcrysler@floridian.cc</div><div class="r">{e(p['cta'])}</div></div>
+<div class="ct"><div><b>Ryan Crysler</b>, TeamFLO Head Coach · rcrysler@floridian.cc</div><div class="r">{e(p['cta'])}</div></div>
 </div><div class="ft"><span>TeamFLO · The Floridian</span><span><b>TEAMCH3</b> · {e(p['footer'])}</span></div></div></body></html>'''
 
 ALUMNI = dict(
@@ -80,7 +80,7 @@ ALUMNI = dict(
     opening='The Alumni group starts with the full TeamFLO season on Tuesday, January 5.',
     stats=[('4', 'Players maximum'), ('Tue–Fri', 'Practice days'), ('Wed', 'TeamFLO Challenge Day'), ('$2,000', 'Per month')],
     week=[('Tuesday', 'Practice', ''),
-          ('Wednesday', '<i>TeamFLO Challenge Day</i><br>10am–12pm', 'hi'),
+          ('Wednesday', '<i>TeamFLO Challenge Day</i><br>Course challenge on the Harmon Course and the Championship Course. Tee times 10am–12pm.', 'hi'),
           ('Thursday', 'Practice', ''),
           ('Friday', 'Practice', '')],
     notes=[('Rounds with members', 'Ideally, rounds are played with Floridian members when possible.'),
@@ -97,7 +97,7 @@ ELITE = dict(
     opening='The Elite Team starts with the full TeamFLO season on Tuesday, January 5.',
     stats=[('4', 'Players maximum'), ('Tue–Fri', 'Scripted practice'), ('Wed', 'TeamFLO Challenge Day'), ('Fri', 'Round Defense'), ('$2,500', 'Per month')],
     week=[('Tuesday', 'Scripted practice', ''),
-          ('Wednesday', '<i>TeamFLO Challenge Day</i><br>10am–12pm', 'hi'),
+          ('Wednesday', '<i>TeamFLO Challenge Day</i><br>Course challenge on the Harmon Course and the Championship Course. Tee times 10am–12pm.', 'hi'),
           ('Thursday', 'Scripted practice', ''),
           ('Friday', '<i>Round Defense</i><br>Scripted practice', 'hi')],
     notes=[('CH3 Elite Team · Dubai', 'Interaction with the CH3 Elite Team in Dubai: 30+ players.'),
