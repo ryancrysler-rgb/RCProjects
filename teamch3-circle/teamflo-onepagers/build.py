@@ -10,7 +10,7 @@ FEATURES = [
     ('Son Of A Butch Podcast', 'Every episode first, plus live recordings with Claude and special guests. Bring your questions.'),
     ('Live events', 'Webinars with the CH3 coaches and Basecamp Spotlights from inside each academy.'),
     ('Premier Sessions', 'On-demand sessions from Claude Harmon III and the CH3 coaches.'),
-    ('Ask the coaches', 'Post your questions, round reports and playing stats for the CH3 coaches.'),
+    ('Ask CH3 and the coaches', "Ask CH3, the AI coach trained on Claude's podcast and coaching playbooks, or post round reports and stats for the coaches."),
 ]
 
 def page(p):
@@ -33,7 +33,7 @@ h1{{font:400 58px/.92 Anton;text-transform:uppercase;margin:8px 0 0}}h1 span{{co
 .intro{{font-size:16px;line-height:1.42;color:#33475A}}.intro b{{color:#253746}}
 .od{{margin-top:12px;background:#253746;color:#fff;border-radius:4px;padding:12px 14px;display:flex;align-items:center;gap:14px}}
 .od .d{{font:400 34px/1 Anton;color:#E04E39;white-space:nowrap}}.od .t{{font-size:13px;line-height:1.3;color:#C9D2DA}}.od .t b{{display:block;color:#fff;font:700 12px/1.2 B;letter-spacing:.2em;text-transform:uppercase;margin-bottom:3px}}
-.stats{{margin-top:0.2in;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}}
+.stats{{margin-top:0.2in;display:grid;grid-template-columns:repeat(var(--n),1fr);gap:10px}}
 .stats>div{{background:#F2F4F6;border-top:5px solid #E04E39;border-radius:0 0 4px 4px;padding:9px 12px 10px}}
 .stats .v{{font:400 34px/1 Anton;color:#253746}}.stats .l{{margin-top:6px;font:700 11px/1.3 B;letter-spacing:.16em;text-transform:uppercase;color:#5A6B7A}}
 h2{{font:400 28px/1 Anton;text-transform:uppercase;margin:0.2in 0 8px;color:#253746}}h2 span{{color:#E04E39}}
@@ -63,7 +63,7 @@ h2{{font:400 28px/1 Anton;text-transform:uppercase;margin:0.2in 0 8px;color:#253
 <div class="intro">{p['intro']}</div>
 <div class="od"><div class="d">JAN 5</div><div class="t"><b>Opening Day · 2027</b>{e(p['opening'])}</div></div>
 </div></div>
-<div class="stats">{stats}</div>
+<div class="stats" style="--n:{len(p['stats'])}">{stats}</div>
 <h2>The <span>week</span></h2><div class="wk">{wk}</div>
 <div class="notes">{notes}</div>
 <h2>TeamFLO digital community · <span>included</span></h2><div class="dc">{dc}</div>
@@ -93,9 +93,9 @@ ELITE = dict(
     title='TeamFLO <span>Elite</span>',
     intro='The TeamFLO Elite Team. <b>Four players, scripted practice Tuesday to Friday</b>, and a direct line to the CH3 Elite Teams in Dubai and Thailand.',
     opening='The Elite Team starts with the full TeamFLO season on Tuesday, January 5.',
-    stats=[('4', 'Players maximum'), ('Tue–Fri', 'Scripted practice'), ('Fri', 'Round Defense'), ('$2,500', 'Per month')],
+    stats=[('4', 'Players maximum'), ('Tue–Fri', 'Scripted practice'), ('Wed', 'TeamFLO Challenge Day'), ('Fri', 'Round Defense'), ('$2,500', 'Per month')],
     week=[('Tuesday', 'Scripted practice', ''),
-          ('Wednesday', 'Scripted practice', ''),
+          ('Wednesday', '<i>TeamFLO Challenge Day</i><br>10am–12pm', 'hi'),
           ('Thursday', 'Scripted practice', ''),
           ('Friday', '<i>Round Defense</i><br>Scripted practice', 'hi')],
     notes=[('CH3 Elite Team · Dubai', 'Interaction with the CH3 Elite Team in Dubai, 30+ players.'),
