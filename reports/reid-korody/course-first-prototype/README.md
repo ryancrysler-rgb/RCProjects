@@ -28,3 +28,9 @@ Owner: "send me a pocket card that has improved changes from what we sent". `poc
 
 ## Pocket card with his own plan (2026-12-15)
 Owner: "add his plan to that pdf" · "then highlight our error and potential game plan change". `pocket2.py` → two 3.5 × 7 pages: his plan (GLP-4FNDJ-4P5, coach_plans cd0b362f) · what we sent · course-first per hole, H12 marked as our error (red), holes where course-first changes his tee club marked green; page 2 = our error (H12 + Driver 265 vs his 290) and the changes to talk through. Greens expected from his bands: his plan ~12, sent ~11, course-first ~12.
+
+## v3 — the Elite Gameplan Generator (2026-12-15)
+Owner: "Ok let's call it the Elite Gameplan Generator. Let's add fields for the player, Driver Total Distance. 3W Total Distance. 5W or Hybrid total distance we can use for potential layback yardages. The player can override these distances with what they put into the fields, or we can use their club data we have on file." · "Once built as prototype send me a way to test it".
+- `distances.js` — the three fields (TOTAL yards, each optional; 100–400 or the file stands, said in the log). A typed total beats the file; a file carry longer than a typed total is dropped (NN4 then reads the total, marked). The 5W-or-Hybrid field picks which club it sets; a club not on file is added with no fairway record, so NN1 never offers it as a lay-back.
+- `plan-core.js` — the planner as one function `plan(course, player, fields, P5, resolve)` for node and the browser; `plan.js` is the CLI: `node plan.js <course.json> <player.json> [fields.json]`. No fields = byte-for-byte the v2 plan (checked, 18/18 holes).
+- Test page: `python3 -I egg-build.py $PWD "Elite Gameplan Generator - test page.html"` (inlines reid.json, et/fo, par5-go.js, distances.js, plan-core.js into egg-page.html). Yellow rows = changed against the file plan.

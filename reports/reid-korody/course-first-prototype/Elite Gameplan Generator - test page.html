@@ -1,0 +1,291 @@
+<title>Elite Gameplan Generator</title>
+<meta name="claude:search" content="A test page for a golf game plan generator. Pick a course, type a player's driver, 3-wood and 5-wood or hybrid total distances (or leave them blank to use the club data on file), and see the hole-by-hole tee club, leave and greens percentage the house rules choose. Holes that change against the file plan are marked.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,600;1,700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1712);--ink:light-dark(#0f1d17,#e8f0ec);--mute:light-dark(#4a5a53,#a3b5ad);--pine:#0f3d2e;--pine2:light-dark(#e6efe9,#14271f);--lime:#c6f432;--line:light-dark(#d6e0db,#26392f);--chg:light-dark(#fff6c2,#3a3510);--red:light-dark(#b3261e,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(22px,3.5vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header{background:var(--pine);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 28px)!important;border-bottom:6px solid var(--lime)}
+.in{max-width:1180px;margin:0 auto}
+h1{font:italic 700 clamp(34px,6vw,52px)/1.02 'Barlow Condensed',Inter,sans-serif;margin:0 0 8px}
+header p{margin:0;color:#cfe3d8;max-width:62ch}
+.lights{display:flex;gap:6px;margin-bottom:12px}.lights i{width:12px;height:12px;border-radius:50%;background:var(--lime)}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;align-items:end}
+label{display:block;font-size:13px;font-weight:600;color:var(--mute);margin-bottom:5px}
+input,select{width:100%;font:16px Inter,sans-serif;padding:11px 12px;min-height:44px;border:1.5px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink)}
+input:focus,select:focus,button:focus{outline:3px solid var(--lime);outline-offset:1px}
+.pair{display:grid;grid-template-columns:96px 1fr;gap:6px}
+.hint{font-size:13px;color:var(--mute);margin-top:4px;min-height:1.2em}
+button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 18px;border:0;border-radius:4px;cursor:pointer;background:var(--pine2);color:var(--ink);transform:skewX(-8deg)}
+button span{display:inline-block;transform:skewX(8deg)}
+.fig{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:18px 0}
+.fig div{border-top:3px solid var(--pine);padding-top:8px}.fig b{display:block;font:italic 700 34px/1 'Barlow Condensed',Inter,sans-serif}.fig small{color:var(--mute);font-size:13px}
+ul.dist{margin:0 0 14px;padding-left:18px;color:var(--mute);font-size:14px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;font-size:13px;color:var(--mute);font-weight:600;border-bottom:2px solid var(--pine);padding:8px 6px}
+td{border-bottom:1px solid var(--line);padding:9px 6px;vertical-align:top}
+td.play{font-weight:600}tr.chg td{background:var(--chg)}
+.was{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.why{font-size:13px;color:var(--mute)}.flag{color:var(--red);font-size:13px}
+.note{font-size:13px;color:var(--mute);margin-top:16px;max-width:80ch}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<header class="band"><div class="in"><div class="lights"><i></i><i></i><i></i><i></i><i></i></div>
+<h1>Elite Gameplan Generator</h1>
+<p>Prototype test. Pick the course and type the player's total distances. A blank field uses the club data on file. The house rules choose every tee club and leave; yellow rows changed against the plan built from the file.</p></div></header>
+<main class="band"><div class="in">
+<form id="f" autocomplete="off">
+ <div><label for="course">Course</label><select id="course"><option value="et">Eagle Trace</option><option value="fo">Forest Oaks</option></select><div class="hint" id="cnote"></div></div>
+ <div><label for="driver">Driver total (yd)</label><input id="driver" inputmode="numeric"><div class="hint" id="hd"></div></div>
+ <div><label for="three">3W total (yd)</label><input id="three" inputmode="numeric"><div class="hint" id="h3"></div></div>
+ <div><label for="lb">5W or Hybrid total (yd)</label><div class="pair"><select id="lbclub" aria-label="Lay-back club"><option>5W</option><option>Hybrid</option></select><input id="lb" inputmode="numeric"></div><div class="hint" id="hl"></div></div>
+ <div><button type="button" id="clear"><span>Use the file</span></button></div>
+</form>
+<div class="fig" id="fig"></div>
+<ul class="dist" id="dist"></ul>
+<div class="scroll"><table class="stack" id="t"><thead><tr><th>Hole</th><th>Par</th><th>Yds</th><th>The play</th><th>Greens</th><th>Option</th><th>Why</th></tr></thead><tbody></tbody></table></div>
+<p class="note" id="foot"></p>
+</div></main>
+<script>
+var DATA={"player": {"name": "Reid Korody", "source": "14 shot files on file (report_inputs), medians of total yards; 3W not in his shots: his Eagle Trace plan (260, 265 on H5); CARRY (owner 2026-12-15, for testing): Driver 290, 2W 275, 5W 260 \u2014 total = his shot median, or the carry where the carry is longer", "clubs": [{"name": "Driver", "total": 290, "fw": 69, "tee": true, "deck": false, "src": "shots (140)", "carry": 290, "totalNote": "shots median 288; carry 290 is longer, so total = carry"}, {"name": "2W", "total": 275, "fw": 73, "tee": true, "src": "shots (15)", "carry": 275, "totalNote": "shots median 270; carry 275 is longer, so total = carry"}, {"name": "3W", "total": 260, "fw": null, "tee": true, "src": "his plan (not in his shots)"}, {"name": "5W", "total": 260, "fw": 85, "tee": true, "src": "shots (13)", "carry": 260, "totalNote": "shots median 230; carry 260 is longer, so total = carry"}, {"name": "4i", "total": 223, "fw": 84, "tee": true, "src": "shots (19 off the tee)"}, {"name": "4 Iron", "total": 201, "src": "shots (3 approaches)"}, {"name": "5 Iron", "total": 193, "src": "shots (13)"}, {"name": "6 Iron", "total": 187, "src": "shots (9)"}, {"name": "7 Iron", "total": 174, "src": "shots (13)"}, {"name": "8 Iron", "total": 164, "src": "shots (12)"}, {"name": "9 Iron", "total": 146, "src": "shots (4)"}, {"name": "PW", "total": 136, "src": "shots (6)"}], "perHole": {"5": {"3W": 265}}, "bands": [{"lo": 0, "hi": 39, "band": "under 40", "gir": 78}, {"lo": 40, "hi": 74, "band": "40\u201374", "gir": 89}, {"lo": 75, "hi": 100, "band": "75\u2013100", "gir": 100}, {"lo": 101, "hi": 120, "band": "101\u2013120", "gir": 86}, {"lo": 121, "hi": 140, "band": "121\u2013140", "gir": 69}, {"lo": 141, "hi": 160, "band": "141\u2013160", "gir": 60}, {"lo": 161, "hi": 180, "band": "161\u2013180", "gir": 53}, {"lo": 181, "hi": 200, "band": "181\u2013200", "gir": 58}, {"lo": 201, "hi": 220, "band": "201\u2013220", "gir": 31}, {"lo": 221, "hi": 999, "band": "220+", "gir": 50}]}, "courses": {"et": {"name": "Eagle Trace", "course": {"holes": {"1": {"par": 4, "yards": 398, "mappedYards": 374, "hazards": [{"kind": "water", "side": "L", "reach": 324, "carry": 380}], "mapped": ["wa"]}, "2": {"par": 4, "yards": 434, "mappedYards": 402, "hazards": [{"kind": "water", "side": "L", "reach": 41, "carry": 89}, {"kind": "water", "side": "C", "reach": 91, "carry": 99}, {"kind": "water", "side": "L", "reach": 101, "carry": 157}, {"kind": "water", "side": "L", "reach": 355, "carry": 433}], "mapped": ["wa"]}, "3": {"par": 3, "yards": 190, "mappedYards": 170, "hazards": [{"kind": "water", "side": "L", "reach": 47, "carry": 103}, {"kind": "water", "side": "C", "reach": 105, "carry": 141}, {"kind": "water", "side": "L", "reach": 143, "carry": 187}], "mapped": ["wa"]}, "4": {"par": 4, "yards": 371, "mappedYards": 368, "hazards": [{"kind": "water", "side": "R", "reach": 88, "carry": 88}, {"kind": "water", "side": "C", "reach": 90, "carry": 138}, {"kind": "water", "side": "L", "reach": 140, "carry": 204}, {"kind": "water", "side": "L", "reach": 360, "carry": 370}], "mapped": ["wa"]}, "5": {"par": 5, "yards": 518, "mappedYards": 511, "hazards": [{"kind": "water", "side": "L", "reach": 89, "carry": 101}, {"kind": "water", "side": "C", "reach": 103, "carry": 177}, {"kind": "water", "side": "L", "reach": 179, "carry": 193}, {"kind": "water", "side": "L", "reach": 421, "carry": 477}, {"kind": "water", "side": "C", "reach": 479, "carry": 505}, {"kind": "water", "side": "R", "reach": 507, "carry": 515}], "mapped": ["wa"]}, "6": {"par": 4, "yards": 369, "mappedYards": 356, "hazards": [{"kind": "water", "side": "L", "reach": 5, "carry": 73}, {"kind": "water", "side": "C", "reach": 75, "carry": 149}, {"kind": "water", "side": "L", "reach": 151, "carry": 179}], "mapped": ["wa"]}, "7": {"par": 3, "yards": 200, "mappedYards": 196, "hazards": [{"kind": "water", "side": "L", "reach": 49, "carry": 69}, {"kind": "water", "side": "C", "reach": 71, "carry": 177}, {"kind": "water", "side": "L", "reach": 179, "carry": 199}], "mapped": ["wa"]}, "8": {"par": 5, "yards": 542, "mappedYards": 536, "hazards": [{"kind": "water", "side": "L", "reach": 1, "carry": 157}, {"kind": "water", "side": "L", "reach": 303, "carry": 347}], "mapped": ["wa"]}, "9": {"par": 4, "yards": 460, "mappedYards": 447, "hazards": [], "mapped": ["wa"]}, "10": {"par": 5, "yards": 525, "mappedYards": 499, "hazards": [{"kind": "water", "side": "R", "reach": 18, "carry": 32}, {"kind": "water", "side": "R", "reach": 58, "carry": 140}], "mapped": ["wa"]}, "11": {"par": 3, "yards": 213, "mappedYards": 173, "hazards": [{"kind": "water", "side": "R", "reach": 87, "carry": 169}], "mapped": ["wa"]}, "12": {"par": 4, "yards": 388, "mappedYards": 395, "hazards": [{"kind": "water", "side": "L", "reach": 0, "carry": 79}], "mapped": ["wa"]}, "13": {"par": 4, "yards": 450, "mappedYards": 435, "hazards": [{"kind": "water", "side": "R", "reach": 18, "carry": 72}, {"kind": "water", "side": "C", "reach": 74, "carry": 214}, {"kind": "water", "side": "R", "reach": 216, "carry": 242}, {"kind": "water", "side": "R", "reach": 324, "carry": 380}], "mapped": ["wa"]}, "14": {"par": 4, "yards": 377, "mappedYards": 372, "hazards": [{"kind": "water", "side": "R", "reach": 0, "carry": 44}, {"kind": "water", "side": "C", "reach": 46, "carry": 74}, {"kind": "water", "side": "R", "reach": 76, "carry": 120}], "mapped": ["wa"]}, "15": {"par": 5, "yards": 543, "mappedYards": 523, "hazards": [{"kind": "water", "side": "R", "reach": 1, "carry": 47}, {"kind": "water", "side": "C", "reach": 49, "carry": 153}, {"kind": "water", "side": "R", "reach": 155, "carry": 179}, {"kind": "water", "side": "R", "reach": 371, "carry": 401}], "mapped": ["wa"]}, "16": {"par": 4, "yards": 404, "mappedYards": 382, "hazards": [{"kind": "water", "side": "R", "reach": 1, "carry": 103}, {"kind": "water", "side": "R", "reach": 379, "carry": 403}], "mapped": ["wa"]}, "17": {"par": 3, "yards": 181, "mappedYards": 176, "hazards": [{"kind": "water", "side": "L", "reach": 84, "carry": 102}, {"kind": "water", "side": "C", "reach": 104, "carry": 166}], "mapped": ["wa"]}, "18": {"par": 4, "yards": 472, "mappedYards": 463, "hazards": [], "mapped": ["wa"]}}}, "card": {"1": [4, 398], "2": [4, 434], "3": [3, 190], "4": [4, 371], "5": [5, 518], "6": [4, 369], "7": [3, 200], "8": [5, 542], "9": [4, 460], "10": [5, 525], "11": [3, 213], "12": [4, 388], "13": [4, 450], "14": [4, 377], "15": [5, 543], "16": [4, 404], "17": [3, 181], "18": [4, 472]}, "note": "Mapped with water only (no bunkers)."}, "fo": {"name": "Forest Oaks", "course": {"holes": {"1": {"par": 4, "yards": 431, "mappedYards": 428, "hazards": [{"kind": "bunker", "side": "R", "reach": 279, "carry": 283}, {"kind": "bunker", "side": "R", "reach": 309, "carry": 309}, {"kind": "bunker", "side": "R", "reach": 317, "carry": 323}, {"kind": "bunker", "side": "L", "reach": 393, "carry": 403}, {"kind": "bunker", "side": "R", "reach": 417, "carry": 425}, {"kind": "bunker", "side": "L", "reach": 423, "carry": 423}], "mapped": ["bk", "fw", "gr", "ro", "te", "wa"]}, "2": {"par": 4, "yards": 437, "mappedYards": 388, "hazards": [{"kind": "bunker", "side": "R", "reach": 273, "carry": 277}, {"kind": "bunker", "side": "R", "reach": 415, "carry": 431}, {"kind": "bunker", "side": "L", "reach": 417, "carry": 425}], "mapped": ["bk", "fw", "gr", "ro", "te", "wa"]}, "3": {"par": 3, "yards": 178, "mappedYards": 175, "hazards": [{"kind": "bunker", "side": "R", "reach": 159, "carry": 173}], "mapped": ["bk", "fw", "gr", "ro", "te", "wa"]}, "4": {"par": 5, "yards": 525, "mappedYards": 515, "hazards": [{"kind": "water", "side": "L", "reach": 148, "carry": 160}, {"kind": "water", "side": "L", "reach": 304, "carry": 310}, {"kind": "water", "side": "C", "reach": 312, "carry": 348}, {"kind": "water", "side": "R", "reach": 350, "carry": 352}, {"kind": "bunker", "side": "L", "reach": 436, "carry": 440}, {"kind": "bunker", "side": "R", "reach": 456, "carry": 464}, {"kind": "bunker", "side": "R", "reach": 498, "carry": 508}, {"kind": "bunker", "side": "L", "reach": 506, "carry": 522}, {"kind": "bunker", "side": "R", "reach": 514, "carry": 524}], "mapped": ["bk", "fw", "gr", "ro", "te", "wa"]}, "5": {"par": 4, "yards": 458, "mappedYards": 455, "hazards": [{"kind": "bunker", "side": "R", "reach": 244, "carry": 250}, {"kind": "bunker", "side": "R", "reach": 268, "carry": 274}, {"kind": "bunker", "side": "L", "reach": 322, "carry": 334}, {"kind": "bunker", "side": "L", "reach": 442, "carry": 456}], "mapped": ["bk", "fw", "gr", "ro", "te", "wa"]}, "6": {"par": 5, "yards": 562, "mappedYards": 545, "hazards": [{"kind": "water", "side": "L", "reach": 161, "carry": 161}, {"kind": "water", "side": "C", "reach": 163, "carry": 217}, {"kind": "bunker", "side": "R", "reach": 267, "carry": 277}, {"kind": "bunker", "side": "L", "reach": 325, "carry": 329}, {"kind": "bunker", "side": "R", "reach": 489, "carry": 499}, {"kind": "bunker", "side": "L", "reach": 547, "carry": 555}], "mapped": ["bk", "fw", "gr", "ro", "te", "wa"]}, "7": {"par": 4, "yards": 409, "mappedYards": 406, "hazards": [{"kind": "water", "side": "R", "reach": 83, "carry": 85}, {"kind": "water", "side": "C", "reach": 87, "carry": 113}, {"kind": "water", "side": "R", "reach": 115, "carry": 119}, {"kind": "bunker", "side": "L", "reach": 389, "carry": 407}, {"kind": "bunker", "side": "R", "reach": 407, "carry": 409}], "mapped": ["bk", "fw", "gr", "ro", "te", "wa"]}, "8": {"par": 3, "yards": 200, "mappedYards": 216, "hazards": [{"kind": "bunker", "side": "L", "reach": 178, "carry": 200}, {"kind": "bunker", "side": "R", "reach": 186, "carry": 194}], "mapped": ["bk", "fw", "gr", "ro", "te", "wa"]}, "9": {"par": 4, "yards": 448, "mappedYards": 433, "hazards": [{"kind": "bunker", "side": "L", "reach": 267, "carry": 271}, {"kind": "bunker", "side": "R", "reach": 425, "carry": 439}, {"kind": "bunker", "side": "L", "reach": 427, "carry": 441}], "mapped": ["bk", "fw", "gr", "ro", "te", "wa"]}, "10": {"par": 4, "yards": 370, "mappedYards": 360, "hazards": [{"kind": "bunker", "side": "R", "reach": 238, "carry": 244}, {"kind": "bunker", "side": "C", "reach": 340, "carry": 348}, {"kind": "bunker", "side": "R", "reach": 350, "carry": 350}], "mapped": ["bk", "fw", "gr", "ro", "te", "wa"]}, "11": {"par": 5, "yards": 553, "mappedYards": 555, "hazards": [], "mapped": ["bk", "fw", "gr", "ro", "te", "wa"]}, "12": {"par": 4, "yards": 441, "mappedYards": 438, "hazards": [{"kind": "water", "side": "R", "reach": 291, "carry": 347}, {"kind": "water", "side": "C", "reach": 349, "carry": 359}, {"kind": "water", "side": "L", "reach": 361, "carry": 363}, {"kind": "bunker", "side": "L", "reach": 415, "carry": 425}], "mapped": ["bk", "fw", "gr", "ro", "te", "wa"]}, "13": {"par": 3, "yards": 202, "mappedYards": 200, "hazards": [{"kind": "bunker", "side": "L", "reach": 165, "carry": 167}, {"kind": "bunker", "side": "C", "reach": 169, "carry": 173}, {"kind": "bunker", "side": "R", "reach": 183, "carry": 193}], "mapped": ["bk", "fw", "gr", "ro", "te", "wa"]}, "14": {"par": 4, "yards": 357, "mappedYards": 346, "hazards": [{"kind": "bunker", "side": "R", "reach": 261, "carry": 279}, {"kind": "bunker", "side": "R", "reach": 281, "carry": 295}, {"kind": "bunker", "side": "R", "reach": 341, "carry": 357}], "mapped": ["bk", "fw", "gr", "ro", "te", "wa"]}, "15": {"par": 4, "yards": 454, "mappedYards": 458, "hazards": [{"kind": "bunker", "side": "R", "reach": 436, "carry": 454}], "mapped": ["bk", "fw", "gr", "ro", "te", "wa"]}, "16": {"par": 4, "yards": 372, "mappedYards": 347, "hazards": [{"kind": "bunker", "side": "R", "reach": 249, "carry": 257}, {"kind": "water", "side": "L", "reach": 333, "carry": 361}, {"kind": "bunker", "side": "L", "reach": 353, "carry": 371}], "mapped": ["bk", "fw", "gr", "ro", "te", "wa"]}, "17": {"par": 3, "yards": 223, "mappedYards": 216, "hazards": [], "mapped": ["bk", "fw", "gr", "ro", "te", "wa"]}, "18": {"par": 5, "yards": 578, "mappedYards": 576, "hazards": [{"kind": "bunker", "side": "L", "reach": 306, "carry": 330}, {"kind": "bunker", "side": "C", "reach": 514, "carry": 524}, {"kind": "bunker", "side": "L", "reach": 526, "carry": 538}, {"kind": "bunker", "side": "L", "reach": 560, "carry": 576}], "mapped": ["bk", "fw", "gr", "ro", "te", "wa"]}}}, "card": {"1": [4, 431], "2": [4, 437], "3": [3, 178], "4": [5, 525], "5": [4, 458], "6": [5, 562], "7": [4, 409], "8": [3, 200], "9": [4, 448], "10": [4, 370], "11": [5, 553], "12": [4, 441], "13": [3, 202], "14": [4, 357], "15": [4, 454], "16": [4, 372], "17": [3, 223], "18": [5, 578]}, "note": "Mapped with bunkers and water."}}};
+var P5M=(function(){var module={exports:{}};/* RC Greenlight — THE PAR-5 GO LINE (house rules v16, Rev 347; owner 2026-10-28: "The player can take an attempt at the
+ * green if they have a 40% GIR from that band and or, their projected miss is outside of the dead zone, within 40 yards of
+ * the green." · "Both, bag first" · "Ship now").
+ *
+ * THE ONE ANSWER to "is the go a legitimate option on this par 5?". Either test alone is enough:
+ *   1  BY GREENS   the player hits ≥ 40% of greens from the go leave (their own band), and the leave is reachable;
+ *   2  BY THE MISS the projected finish of the go is inside the dead zone's short edge — within 40 yards of the green
+ *                  (37 m for a metric player) — so even the miss leaves a pitch, never a 40–74 yard shot.
+ * THE PROJECTED FINISH IS READ FROM THE BAG (the owner's pick, "bag first"): the go leave minus the player's longest club
+ * off the deck (the bag's TOTAL, rcgl-bag.js yards(); never the driver, a mini driver or the putter). A leave the club
+ * covers finishes at the green (0). No bag, and no club off the deck in the plan's own driving ladder: test 2 is not
+ * run, never guessed. The player's own record of go attempts (zone-count.js, round-patterns' "went") is printed beside
+ * it as a reading and never decides anything.
+ * v17 (owner's Rulebook v17 form 2026-10-31, approved): a go that clears BOTH tests (40% greens AND a miss inside 40) IS THE
+ * PLAN — the recommended play, with the lay-up shown beside it. One test cleared: a legitimate go, the player's call, the
+ * lay-up stays recommended. Neither: the lay-up is the plan and the go is shown at its real odds. Pure: no I/O. */
+(function (root, factory) {
+  if (typeof module === 'object' && module.exports) module.exports = factory();
+  else root.RCGLPar5Go = factory();
+}(typeof self !== 'undefined' ? self : this, function () {
+  'use strict';
+  var VERSION = 'par5-go-v2 (2026-10-31)';
+  var GO_LINE = 40;                         // ≥ 40% greens in regulation from the go leave
+  var MISS_INSIDE = { yd: 40, m: 37 };      // the dead zone's short edge: 40–74 yd · 37–68 m
+  var NOT_DECK = /^(driver|mini ?driver|putter)$/i;
+  var num = function (v) { var n = Number(v); return isFinite(n) && n > 0 ? n : null; };
+
+  /* The longest club off the deck, from the player's saved bag → { club, yards } or null. */
+  function deckClub(bag) {
+    var clubs = (bag && Array.isArray(bag.clubs)) ? bag.clubs : [];
+    var best = null;
+    clubs.forEach(function (c) {
+      if (!c || NOT_DECK.test(String(c.name || '').trim())) return;
+      var y = num(c.total) || num(c.carry);
+      if (y && (!best || y > best.yards)) best = { club: String(c.name), yards: y, source: 'bag' };
+    });
+    return best;
+  }
+  /* No bag on file: the plan's own driving ladder (club + yards rows), never its driver row. */
+  function deckFromLadder(rows) {
+    var best = null;
+    (rows || []).forEach(function (r) {
+      var name = String((r && r.club) || '').trim();
+      if (!name || /^d(r|river)?\b|^driver|mini/i.test(name) || /putt/i.test(name)) return;
+      var y = num(r.yards != null ? r.yards : (r.dist != null ? r.dist : r.total));
+      if (y && (!best || y > best.yards)) best = { club: name, yards: y, source: 'ladder' };
+    });
+    return best;
+  }
+
+  /* assess({ goLeave, goGir, reachable, deck, units }) →
+   *   { byGir, byMiss, viable, plan, missLeave, missInside, deck } — missLeave null when test 2 could not run;
+   *   plan = BOTH tests cleared (v17): the go is the recommended play. */
+  function assess(o) {
+    o = o || {};
+    var units = o.units === 'm' ? 'm' : 'yd', inside = MISS_INSIDE[units];
+    var goLeave = num(o.goLeave), gir = o.goGir == null ? null : Number(o.goGir);
+    var byGir = !!(o.reachable && gir != null && gir >= GO_LINE);
+    var missLeave = (goLeave != null && o.deck && num(o.deck.yards)) ? Math.max(0, Math.round(goLeave - o.deck.yards)) : null;
+    var byMiss = missLeave != null && missLeave < inside;
+    return { byGir: byGir, byMiss: byMiss, viable: byGir || byMiss, plan: byGir && byMiss, missLeave: missLeave, missInside: inside, deck: o.deck || null, units: units };
+  }
+
+  /* The plain reason, for copy: "40% greens", "the miss finishes inside 40", or both. */
+  function why(a, goGir) {
+    if (!a || !a.viable) return '';
+    var parts = [];
+    if (a.byGir) parts.push((goGir != null ? goGir + '% greens from there' : 'it clears the 40% line'));
+    if (a.byMiss) parts.push(a.missLeave === 0 ? 'your ' + a.deck.club + ' reaches, so a miss finishes around the green' : 'even short, your ' + a.deck.club + ' leaves ' + a.missLeave + (a.units === 'm' ? ' m' : 'y') + ' — inside ' + a.missInside + ', outside the dead zone');
+    return parts.join(', and ');
+  }
+
+  return { VERSION: VERSION, GO_LINE: GO_LINE, MISS_INSIDE: MISS_INSIDE, deckClub: deckClub, deckFromLadder: deckFromLadder, assess: assess, why: why };
+}));
+
+return module.exports;})();
+var DISTM=(function(){var module={exports:{}};/* ELITE GAMEPLAN GENERATOR — the player's distance fields (owner 2026-12-15: "Let's add fields for the player, Driver Total
+ * Distance. 3W Total Distance. 5W or Hybrid total distance we can use for potential layback yardages. The player can override
+ * these distances with what they put into the fields, or we can use their club data we have on file.")
+ * fields = { driver: <yd>, threeWood: <yd>, layback: { club: '5W' | 'Hybrid', total: <yd> } } — every field optional, TOTAL yards.
+ * A typed field beats the file; a blank field keeps the club on file. A file carry longer than a typed total is dropped
+ * (the total stands in for NN4, marked "on totals"), never kept against the player's own number. */
+const NUM = (v) => { const n = Math.round(+v); return Number.isFinite(n) && n >= 100 && n <= 400 ? n : null; };
+function resolve(fileClubs, fields) {
+  const f = fields || {}, clubs = fileClubs.map(c => Object.assign({}, c)), log = [];
+  const set = (name, total, label) => {
+    const t = NUM(total); if (t == null) { if (total != null && total !== '') log.push(`${label}: "${total}" is not a distance (100–400 yd), the file stands`); return; }
+    let c = clubs.find(x => x.name === name);
+    if (!c) { c = { name, tee: true, fw: null }; clubs.splice(1, 0, c); }
+    const was = c.total;
+    c.total = t; c.src = "player's field"; c.tee = true;
+    if (c.carry && c.carry > t) { delete c.carry; delete c.totalNote; }
+    log.push(`${label} ${t}` + (was != null ? ` (on file ${was})` : ' (not on file)'));
+  };
+  set('Driver', f.driver, 'Driver total');
+  set('3W', f.threeWood, '3W total');
+  if (f.layback && f.layback.total != null) {
+    const club = /hyb/i.test(f.layback.club || '') ? 'Hybrid' : '5W';
+    set(club, f.layback.total, club + ' total');
+  }
+  for (const c of clubs) if (c.tee && c.src !== "player's field" && /^(Driver|3W|5W|Hybrid)$/.test(c.name)) log.push(`${c.name} ${c.total} from the file (${c.src})`);
+  return { clubs, log };
+}
+module.exports = { resolve, NUM };
+
+return module.exports;})();
+var COREM=(function(){var module={exports:{}};/* PROTOTYPE — the course-first game plan: the course (our own measures from OpenStreetMap) + the player's data
+ * (his shots) + the house rules decide every hole. Not the website builder. Usage: node plan.js <course.json> <player.json>
+ * Rules applied, in the order of work:
+ *   NN1 Lay back and you hit the fairway — a lay-back club is only offered when it finds more fairways than the driver.
+ *   NN3 Never leave 40–74 yards — a tee club that leaves 40–74 is out.
+ *   NN4 Carry by 15, or lay back by 15 — a landing between (reach − 15) and (carry + 15) of a hazard in play is out.
+ *       Measured with the club's TOTAL (his file has no carry): a "carried" hazard is marked "on totals".
+ *   Band-match — the leave's greens % from his own ladder decides between clean options; ties go to the shorter leave.
+ *   Par 5 go — automation/par5-go.js (both tests = the go is the plan); the lay-up targets his 101–120 band. */
+/* plan(course, player, fields, P5) — one function for node and the browser test page (Elite Gameplan Generator). */
+(function (root) {
+function plan(course, player, fields, P5, resolve) {
+  const me = JSON.parse(JSON.stringify(player));
+  const DIST = resolve(me.clubs, fields); me.clubs = DIST.clubs;
+const band = (y) => me.bands.find(b => y >= b.lo && y <= b.hi);
+const gir = (y) => { const b = band(y); return b && b.gir != null ? b.gir : null; };
+/* the decision reads the monotone view (a longer leave never outranks a shorter one: owner option b, 2026-07-22);
+   the printed % stays his raw band, as the builder does */
+const mono = (() => { let run = Infinity; return me.bands.slice().sort((a, b) => a.lo - b.lo).map(b => { run = Math.min(run, b.gir); return Object.assign({}, b, { gir: run }); }); })();
+const mgir = (y) => { const b = mono.find(x => y >= x.lo && y <= x.hi); return b ? b.gir : null; };
+const dead = (y) => y >= 40 && y <= 74;
+const deck = P5.deckClub({ clubs: me.clubs.filter(c => c.deck !== false).map(c => ({ name: c.name, total: c.total })) });
+
+/* NN4 with CARRY where the player gave one (owner 2026-12-15, for testing: Driver 290, 2W 275, 5W 260 carry):
+   clean = the ball finishes 15+ short of the hazard (total ≤ reach − 15) OR it carries 15+ past it (carry ≥ hazard carry + 15).
+   No carry on file: the total stands in, marked "on totals". */
+function nn4(h, T, C) {
+  const flirt = [], carried = [], c = C || T;
+  for (const z of h.hazards) {
+    if (T <= z.reach - 15) continue;
+    if (c >= z.carry + 15) { if (z.side === 'C') carried.push(z); continue; }
+    flirt.push(z);
+  }
+  return { flirt, carried, onTotals: !C };
+}
+const zs = (z) => `${z.side === 'C' ? 'across' : z.side} ${z.kind} ${z.reach}–${z.carry}`;
+function teeOptions(h, n, par) {
+  return me.clubs.filter(c => c.tee).map(c => {
+    const T = (me.perHole[n] && me.perHole[n][c.name]) || c.total;
+    const leave = Math.max(0, h.yards - T);
+    const m = nn4(h, T, c.carry);
+    return { club: c.name, T, src: (me.perHole[n] && me.perHole[n][c.name]) ? 'his plan, this hole' : c.src, fw: c.fw, leave,
+      gir: par === 4 ? gir(leave) : null, dead: par === 4 && dead(leave), flirt: m.flirt, carried: m.carried, onTotals: m.onTotals, carry: c.carry };
+  });
+}
+const out = [];
+for (const [n, h] of Object.entries(course.holes)) {
+  const r = { n: +n, par: h.par, yards: h.yards, why: [] };
+  if (h.par === 3) {
+    const irons = me.clubs.filter(c => !c.tee || /i$|Iron/.test(c.name)).sort((a, b) => a.total - b.total);
+    const c = irons.find(x => x.total >= h.yards - 3) || irons[irons.length - 1];
+    r.play = `${c.name} (${c.total})`; r.gir = gir(h.yards);
+    const g = h.hazards.filter(z => z.carry >= h.yards - 30);
+    r.why.push(`${r.gir}% greens from ${band(h.yards).band}`);
+    if (g.length) r.why.push('around the green: ' + g.map(zs).join(', ') + ' — miss to the open side');
+    out.push(r); continue;
+  }
+  const opts = teeOptions(h, n, h.par);
+  const drv = opts.find(o => /^Driver/.test(o.club));
+  // NN1: a lay-back club must find more fairways than the driver to be offered as a lay-back
+  const ok = opts.filter(o => !o.dead && !o.flirt.length && o.leave > 0 && (o === drv || o.fw > drv.fw));
+  if (h.par === 4) {
+    const pick = ok.sort((a, b) => (mgir(b.leave) - mgir(a.leave)) || (a.leave - b.leave))[0];
+    if (pick) {
+      r.play = `${pick.club} → ${pick.leave}`; r.gir = pick.gir; r.tee = pick;
+      r.why.push(`${pick.gir}% greens from ${band(pick.leave).band}`);
+      if (pick !== drv) r.why.push(`Driver ${drv.dead ? 'leaves ' + drv.leave + ' (dead zone)' : drv.flirt.length ? 'flirts with the ' + drv.flirt.map(zs).join(', ') : 'is not better'}; ${pick.club} finds ${pick.fw}% fairways vs ${drv.fw}%`);
+      if (pick.carried.length) r.why.push(`carries ${pick.carried.map(zs).join(', ')} by 15` + (pick.onTotals ? ' on total yards — no carry on file' : ` (carry ${pick.carry})`));
+      const alt = ok.filter(o => o !== pick).sort((a, b) => (mgir(b.leave) - mgir(a.leave)) || (a.leave - b.leave))[0];
+      if (alt) r.alt = `${alt.club} → ${alt.leave} (${alt.gir}%)`;
+    } else {
+      const best = opts.filter(o => !o.dead && o.leave > 0).sort((a, b) => (a.flirt.length - b.flirt.length) || (b.gir - a.gir))[0];
+      r.play = `${best.club} → ${best.leave}`; r.gir = best.gir; r.flag = 'no tee club is clean: ' + best.flirt.map(zs).join(', ');
+      r.why.push(`${best.gir}% greens from ${band(best.leave).band}`);
+    }
+  } else {     // par 5
+    const tee = ok.sort((a, b) => b.T - a.T)[0] || opts.sort((a, b) => a.flirt.length - b.flirt.length)[0];
+    const goLeave = h.yards - tee.T, goGir = gir(goLeave);
+    const a = P5.assess({ goLeave, goGir, reachable: deck && goLeave <= deck.yards, deck, units: 'yd' });
+    // the lay-up: his 101–120 band, the first clean spot from 110 outward, else 75–100
+    let lay = null;
+    for (const L of [110, 105, 115, 101, 120, 100, 95, 90, 85, 80, 75]) {
+      if (!nn4(h, h.yards - L, null).flirt.length) { lay = L; break; }
+    }
+    r.tee = tee; r.goLeave = goLeave; r.goGir = goGir; r.lay = lay;
+    const layTxt = lay ? `lay up to ${lay} (${gir(lay)}%)` : 'no clean lay-up spot — coach call';
+    r.play = a.plan ? `${tee.club} → go from ${goLeave}` : `${tee.club} → ${layTxt}`;
+    r.gir = a.plan ? goGir : (lay ? gir(lay) : null);
+    r.alt = a.plan ? layTxt : (a.viable ? `go from ${goLeave} (${goGir}%) — his call` : `go from ${goLeave}: ${goGir == null ? 'no band' : goGir + '%'}, not a legitimate go`);
+    if (band(goLeave) && /220/.test(band(goLeave).band)) r.why.push('the go % is his 220+ band: 2 of 4, a reading');
+    r.why.push(a.plan ? 'the go clears both tests: ' + P5.why(a, goGir) : a.viable ? 'the go clears one test (' + P5.why(a, goGir) + '), so the lay-up leads' : 'the go clears neither test');
+    if (tee.flirt.length) r.flag = 'tee shot flirts with ' + tee.flirt.map(zs).join(', ');
+    if (tee.carried.length) r.why.push(`tee shot carries ${tee.carried.map(zs).join(', ')} by 15` + (tee.onTotals ? ' on total yards — no carry on file' : ` (carry ${tee.carry})`));
+  }
+  if (r.tee && r.tee.src && !/shots/.test(r.tee.src)) r.why.push(`${r.tee.club} ${r.tee.T} from ${r.tee.src}`);
+  out.push(r);
+}
+  return { deck, holes: out, distances: DIST.log };
+}
+if (typeof module !== 'undefined') module.exports = { plan }; else root.EGG_plan = plan;
+})(this);
+
+return module.exports;})();
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const P5=P5M, resolve=DISTM.resolve, plan=COREM.plan;
+const file=n=>{const c=DATA.player.clubs.find(x=>x.name===n);return c?c.total:null};
+function fields(){const f={};const d=$('driver').value.trim(),t=$('three').value.trim(),l=$('lb').value.trim();
+ if(d)f.driver=d;if(t)f.threeWood=t;if(l)f.layback={club:$('lbclub').value,total:l};return f}
+function hints(){$('hd').textContent='On file: '+file('Driver');$('h3').textContent='On file: '+file('3W');
+ const c=$('lbclub').value,v=file(c);$('hl').textContent=v!=null?'On file: '+c+' '+v:c+': not on file'}
+function run(){
+ hints();
+ const C=DATA.courses[$('course').value];$('cnote').textContent=C.note;
+ const base=plan(C.course,DATA.player,null,P5,resolve), r=plan(C.course,DATA.player,fields(),P5,resolve);
+ let gN=0,gB=0,chg=0;
+ const rows=r.holes.map((h,i)=>{const b=base.holes[i],ch=h.play!==b.play;if(ch)chg++;
+  if(h.gir!=null)gN+=h.gir/100;if(b.gir!=null)gB+=b.gir/100;
+  return '<tr class="'+(ch?'chg':'')+'"><td>'+h.n+'</td><td>'+h.par+'</td><td>'+h.yards+'</td><td class="play">'+esc(h.play)+(ch?'<span class="was">file: '+esc(b.play)+'</span>':'')+'</td><td>'+(h.gir!=null?h.gir+'%':'—')+'</td><td>'+esc(h.alt||'')+'</td><td><span class="why">'+esc(h.why.join(' · '))+'</span>'+(h.flag?'<div class="flag">'+esc(h.flag)+'</div>':'')+'</td></tr>'});
+ $('t').tBodies[0].innerHTML=rows.join('');
+ const tot=r.holes.reduce((s,h)=>s+h.yards,0),par=r.holes.reduce((s,h)=>s+h.par,0);
+ $('fig').innerHTML=[[C.name,'par '+par+' · '+tot+' yd'],[Math.round(gN)+' greens','expected (file plan '+Math.round(gB)+')'],[chg+' holes','changed against the file']].map(x=>'<div><b>'+esc(x[0])+'</b><small>'+esc(x[1])+'</small></div>').join('');
+ $('dist').innerHTML=r.distances.map(x=>'<li>'+esc(x)+'</li>').join('');
+ $('foot').textContent='Course measured from OpenStreetMap (© OpenStreetMap contributors, ODbL). Greens % = his greens hit from each leave over 13 rounds; expected greens = the sum of those rates. A typed club with no fairway record is never offered as a lay-back (non-negotiable 1 needs its fairways). Par-5 go % on the 220+ band rests on 2 of 4 shots, a reading. Prototype: nothing is saved or sent.';
+}
+['course','driver','three','lb','lbclub'].forEach(id=>$(id).addEventListener('input',run));
+$('clear').addEventListener('click',()=>{['driver','three','lb'].forEach(id=>$(id).value='');run()});
+run();
+}
+</script>
