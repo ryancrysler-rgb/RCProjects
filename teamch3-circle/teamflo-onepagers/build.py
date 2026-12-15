@@ -74,5 +74,24 @@ ALUMNI = dict(
     footer='Alumni programme',
 )
 
+ELITE = dict(
+    caption='TeamFLO on the fairway',
+    eyebrow='TeamFLO Elite Team · Limited to 4 players',
+    title='TeamFLO <span>Elite</span>',
+    intro='The TeamFLO Elite Team. <b>Four players, scripted practice Tuesday to Friday</b>, and a direct line to the CH3 Elite Teams in Dubai and Thailand.',
+    opening='The Elite Team starts with the full TeamFLO season on Tuesday, January 5.',
+    stats=[('4', 'Players maximum'), ('Tue–Fri', 'Scripted practice'), ('Fri', 'Round Defense'), ('$2,500', 'Per month')],
+    week=[('Tuesday', 'Scripted practice', ''),
+          ('Wednesday', 'Scripted practice', ''),
+          ('Thursday', 'Scripted practice', ''),
+          ('Friday', '<i>Round Defense</i><br>Scripted practice', 'hi')],
+    notes=[('CH3 Elite Team · Dubai', 'Interaction with the CH3 Elite Team in Dubai, 30+ players.'),
+           ('CH3 Elite Team · Thailand', 'Interaction with the CH3 Elite Team in Thailand, 13+ players.'),
+           ('Digital community included', 'Membership includes the TeamFLO digital community on TeamCH3.')],
+    cta='Reserve your place before Opening Day.',
+    footer='Elite Team',
+)
+
 if __name__ == '__main__':
     open('alumni.html', 'w').write(page(ALUMNI))
+    open('elite.html', 'w').write(page(ELITE))

@@ -324,3 +324,4 @@ Reusable 8.5 x 11 gift card in `gift-cards/` (template, fonts, logos, render scr
 - Dec 15: CH3 Dubai Nov/Dec 2026 newsletter posted in CH3 Dubai basecamp (39388475), pinned, PDF + 7 page images. ch3-dubai/newsletter/
 
 - Dec 15: TeamFLO Alumni one-pager PDF made (teamflo-onepagers/). Not posted anywhere.
+- Dec 15: TeamFLO Elite Team one-pager PDF made (teamflo-onepagers/). Not posted anywhere.
