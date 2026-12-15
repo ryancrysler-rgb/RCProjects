@@ -1,0 +1,223 @@
+[
+ {
+  "key": "greystone",
+  "label": "GreyStone Golf Club (Dickson, TN)",
+  "group": "reid",
+  "status": "ready",
+  "osm": "w497245874",
+  "osmName": "Greystone Golf Club",
+  "par": 72,
+  "yards": 6799,
+  "bunkers": 43,
+  "water": 37
+ },
+ {
+  "key": "forest-oaks",
+  "label": "Forest Oaks CC (Greensboro, NC)",
+  "group": "reid",
+  "status": "ready",
+  "osm": "o-35.9890_-79.7091",
+  "osmName": null,
+  "par": 72,
+  "yards": 7057,
+  "bunkers": 62,
+  "water": 49
+ },
+ {
+  "key": "kingsmill-river",
+  "label": "Kingsmill Resort, River Course (Williamsburg, VA)",
+  "group": "reid",
+  "status": "ready",
+  "osm": "r4082779#1",
+  "osmName": "Kingsmill Resort: The River Course (routing 1)",
+  "par": 71,
+  "yards": 6773,
+  "bunkers": 136,
+  "water": 24
+ },
+ {
+  "key": "kingsmill-plantation",
+  "label": "Kingsmill Resort, Plantation Course (Williamsburg, VA)",
+  "group": "reid",
+  "status": "not mapped",
+  "why": "Holes 1–7 and 10–18 are on the map; holes 8 and 9 are not."
+ },
+ {
+  "key": "west-pines",
+  "label": "West Pines Golf Club (Douglasville, GA)",
+  "group": "reid",
+  "status": "ready",
+  "osm": "w34772863",
+  "osmName": "West Pines Golf Club",
+  "par": 71,
+  "yards": 6751,
+  "bunkers": 37,
+  "water": 26
+ },
+ {
+  "key": "laurel-valley",
+  "label": "Laurel Valley Golf Club (Ligonier, PA)",
+  "group": "reid",
+  "status": "ready",
+  "osm": "w544313200",
+  "osmName": null,
+  "par": 72,
+  "yards": 6518,
+  "bunkers": 123,
+  "water": 22
+ },
+ {
+  "key": "raven",
+  "label": "Raven Golf Club, Sandestin (Miramar Beach, FL)",
+  "group": "reid",
+  "status": "ready",
+  "osm": "r7342952",
+  "osmName": "Raven Golf Club",
+  "par": 71,
+  "yards": 6705,
+  "bunkers": 242,
+  "water": 123
+ },
+ {
+  "key": "stonebridge",
+  "label": "Stonebridge Golf Club (Rome, GA)",
+  "group": "reid",
+  "status": "ready",
+  "osm": "w1562203103",
+  "osmName": "Stonebridge Golf Club",
+  "par": 71,
+  "yards": 6862,
+  "bunkers": 38,
+  "water": 15
+ },
+ {
+  "key": "savannah-harbor",
+  "label": "The Club at Savannah Harbor (Savannah, GA)",
+  "group": "reid",
+  "status": "not mapped",
+  "why": "Holes 14, 15 and 16 are not on the map."
+ },
+ {
+  "key": "savannah-cc",
+  "label": "Savannah Country Club (Savannah, GA)",
+  "group": "reid",
+  "status": "not mapped",
+  "why": "The course’s holes are not on the map."
+ },
+ {
+  "key": "woodlake",
+  "label": "Woodlake Country Club (Vass, NC)",
+  "group": "reid",
+  "status": "not mapped",
+  "why": "The course’s holes are not on the map."
+ },
+ {
+  "key": "pine-lakes",
+  "label": "Jekyll Island GC, Pine Lakes (Jekyll Island, GA)",
+  "group": "reid",
+  "status": "not mapped",
+  "why": "Jekyll Island’s courses are mapped as three routings in one outline; the map does not say which one is Pine Lakes."
+ },
+ {
+  "key": "paradise-point",
+  "label": "Paradise Point GC, Gold Course (Camp Lejeune, NC)",
+  "group": "reid",
+  "status": "not mapped",
+  "why": "The course’s holes are not on the map."
+ },
+ {
+  "key": "starmount",
+  "label": "Starmount Forest CC (Greensboro, NC)",
+  "group": "reid",
+  "status": "not mapped",
+  "why": "All 18 holes are on the map, but hole 18 has no par."
+ },
+ {
+  "key": "cherokee-run",
+  "label": "Cherokee Run Golf Club (Conyers, GA)",
+  "group": "reid",
+  "status": "ready",
+  "osm": "r142996",
+  "osmName": "Cherokee Run Golf Club",
+  "par": 72,
+  "yards": 6726,
+  "bunkers": 71,
+  "water": 31
+ },
+ {
+  "key": "floridian",
+  "label": "Floridian National Golf Club (Palm City, FL)",
+  "group": "added",
+  "status": "ready",
+  "osm": "r2763036",
+  "osmName": "Floridian Golf Club",
+  "par": 71,
+  "yards": 6927,
+  "bunkers": 216,
+  "water": 58
+ },
+ {
+  "key": "yacht-cc-stuart",
+  "label": "The Yacht & Country Club (Stuart, FL)",
+  "group": "added",
+  "status": "not mapped",
+  "why": "The course’s holes are not on the map."
+ },
+ {
+  "key": "abu-dhabi-gc",
+  "label": "Abu Dhabi Golf Club (Team Cup)",
+  "group": "dp",
+  "status": "ready",
+  "osm": "w871972187",
+  "osmName": "Abu Dhabi Golf Course",
+  "par": 72,
+  "yards": 7433,
+  "bunkers": 93,
+  "water": 13
+ },
+ {
+  "key": "emirates",
+  "label": "Emirates GC, Majlis (Hero Dubai Desert Classic)",
+  "group": "dp",
+  "status": "ready",
+  "osm": "w359502813",
+  "osmName": "Majlis Course",
+  "par": 72,
+  "yards": 7278,
+  "bunkers": 76,
+  "water": 66
+ },
+ {
+  "key": "royal-bahrain",
+  "label": "Royal GC, Bahrain (Bahrain Championship)",
+  "group": "dp",
+  "status": "not mapped",
+  "why": "The course’s holes are not on the map."
+ },
+ {
+  "key": "doha",
+  "label": "Doha GC (Qatar Masters)",
+  "group": "dp",
+  "status": "not mapped",
+  "why": "Only a 9-hole course is mapped near the venue."
+ },
+ {
+  "key": "muthaiga",
+  "label": "Muthaiga GC (Magical Kenya Open)",
+  "group": "dp",
+  "status": "not mapped",
+  "why": "The hole lines are on the map without hole numbers or pars."
+ },
+ {
+  "key": "royal-durban",
+  "label": "Royal Durban GC (Alfred Dunhill Championship)",
+  "group": "dp",
+  "status": "ready",
+  "osm": "w1102335374",
+  "osmName": "Royal Durban Golf Club",
+  "par": 72,
+  "yards": 6641,
+  "bunkers": 78,
+  "water": 17
+ }
+]

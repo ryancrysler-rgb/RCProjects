@@ -31,24 +31,31 @@ td{border-bottom:1px solid var(--line);padding:9px 6px;vertical-align:top}
 td.play{font-weight:600}tr.chg td{background:var(--chg)}
 .was{display:block;font-weight:400;font-size:13px;color:var(--mute)}
 .why{font-size:13px;color:var(--mute)}.flag{color:var(--red);font-size:13px}
+.srch{position:relative;grid-column:1/-1}
+.res{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.res button{transform:none;min-height:36px;padding:0 12px;font-weight:500;font-size:14px;border:1.5px solid var(--line);background:var(--bg)}
+.res button.on{background:var(--pine);color:#fff;border-color:var(--pine)}
+.res button i{font-style:normal;font-size:12px;color:var(--mute);margin-left:6px}.res button.on i{color:var(--lime)}
+.miss{border-left:5px solid var(--lime);background:var(--pine2);padding:16px 18px;margin:18px 0;max-width:70ch}.miss b{display:block;font-size:18px;margin-bottom:4px}
 .note{font-size:13px;color:var(--mute);margin-top:16px;max-width:80ch}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <header class="band"><div class="in"><div class="lights"><i></i><i></i><i></i><i></i><i></i></div>
 <h1>Elite Gameplan Generator</h1>
-<p>Prototype test. Pick the course and type the player's total distances. A blank field uses the club data on file. The house rules choose every tee club and leave; yellow rows changed against the plan built from the file.</p></div></header>
+<p>Prototype test. Search a course and type the player's total distances. A blank field uses the club data on file (Reid Korody's numbers). The house rules choose every tee club and leave; yellow rows changed against the plan built from the file.</p></div></header>
 <main class="band"><div class="in">
 <form id="f" autocomplete="off">
- <div><label for="course">Course</label><select id="course"><option value="et">Eagle Trace</option><option value="fo">Forest Oaks</option></select><div class="hint" id="cnote"></div></div>
+ <div class="srch"><label for="q">Course</label><input id="q" type="search" placeholder="Search a course" autocomplete="off"><div class="res" id="res" role="listbox"></div><div class="hint" id="cnote"></div></div>
  <div><label for="driver">Driver total (yd)</label><input id="driver" inputmode="numeric"><div class="hint" id="hd"></div></div>
  <div><label for="three">3W total (yd)</label><input id="three" inputmode="numeric"><div class="hint" id="h3"></div></div>
  <div><label for="lb">5W or Hybrid total (yd)</label><div class="pair"><select id="lbclub" aria-label="Lay-back club"><option>5W</option><option>Hybrid</option></select><input id="lb" inputmode="numeric"></div><div class="hint" id="hl"></div></div>
  <div><button type="button" id="clear"><span>Use the file</span></button></div>
 </form>
-<div class="fig" id="fig"></div>
+<div class="miss" id="miss" hidden></div>
+<div id="out"><div class="fig" id="fig"></div>
 <ul class="dist" id="dist"></ul>
 <div class="scroll"><table class="stack" id="t"><thead><tr><th>Hole</th><th>Par</th><th>Yds</th><th>The play</th><th>Greens</th><th>Option</th><th>Why</th></tr></thead><tbody></tbody></table></div>
-<p class="note" id="foot"></p>
+</div><p class="note" id="foot"></p>
 </div></main>
 <script>
 var DATA=@@DATA@@;
@@ -64,10 +71,29 @@ function fields(){const f={};const d=$('driver').value.trim(),t=$('three').value
  if(d)f.driver=d;if(t)f.threeWood=t;if(l)f.layback={club:$('lbclub').value,total:l};return f}
 function hints(){$('hd').textContent='On file: '+file('Driver');$('h3').textContent='On file: '+file('3W');
  const c=$('lbclub').value,v=file(c);$('hl').textContent=v!=null?'On file: '+c+' '+v:c+': not on file'}
+const CAT=DATA.catalog;let cur=CAT.find(c=>c.key==='eagle-trace')||CAT[0];
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9 ]/g,' ');
+function list(){const q=norm($('q').value).trim(),w=q.split(/\s+/).filter(Boolean);
+ const hits=CAT.filter(c=>w.every(x=>norm(c.label).includes(x)));
+ if(q&&!hits.length){$('res').innerHTML='';return show(null,$('q').value.trim())}
+ $('res').innerHTML=hits.map(c=>'<button type="button" data-k="'+esc(c.key)+'" class="'+(c===cur?'on':'')+'">'+esc(c.label)+'<i>'+(c.status==='ready'?'ready':'not mapped yet')+'</i></button>').join('');
+ if(!q||hits.includes(cur))return show(cur);
+ if(hits.length===1)return pick(hits[0]);}
+function pick(c){cur=c;list();show(c)}
+$('res').addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(CAT.find(c=>c.key===b.dataset.k))});
+$('q').addEventListener('input',list);
+function show(c,typed){
+ const miss=$('miss');
+ if(!c){miss.hidden=false;$('out').hidden=true;miss.innerHTML='<b>We couldn’t find “'+esc(typed)+'” in our course list yet.</b>Check the spelling, or ask your coach to add the course. We’ll let you know when it’s ready.';return}
+ if(c.status!=='ready'){miss.hidden=false;$('out').hidden=true;miss.innerHTML='<b>We don’t have '+esc(c.label)+' mapped yet.</b>'+esc(c.why||'')+' We’ll let you know when it’s ready.';$('cnote').textContent='';return}
+ miss.hidden=true;$('out').hidden=false;run();}
 function run(){
  hints();
- const C=DATA.courses[$('course').value];$('cnote').textContent=C.note;
- const base=plan(C.course,DATA.player,null,P5,resolve), r=plan(C.course,DATA.player,fields(),P5,resolve);
+ if(!cur||cur.status!=='ready')return;
+ const C={name:cur.label.replace(/ \(.*$/,''),course:DATA.courses[cur.key],note:cur.note};$('cnote').textContent=C.note;
+ /* his plan's per-hole distances belong to the course that plan was for (Eagle Trace) */
+ const PL=cur.key==='eagle-trace'?DATA.player:Object.assign({},DATA.player,{perHole:{}});
+ const base=plan(C.course,PL,null,P5,resolve), r=plan(C.course,PL,fields(),P5,resolve);
  let gN=0,gB=0,chg=0;
  const rows=r.holes.map((h,i)=>{const b=base.holes[i],ch=h.play!==b.play;if(ch)chg++;
   if(h.gir!=null)gN+=h.gir/100;if(b.gir!=null)gB+=b.gir/100;
@@ -76,10 +102,10 @@ function run(){
  const tot=r.holes.reduce((s,h)=>s+h.yards,0),par=r.holes.reduce((s,h)=>s+h.par,0);
  $('fig').innerHTML=[[C.name,'par '+par+' · '+tot+' yd'],[Math.round(gN)+' greens','expected (file plan '+Math.round(gB)+')'],[chg+' holes','changed against the file']].map(x=>'<div><b>'+esc(x[0])+'</b><small>'+esc(x[1])+'</small></div>').join('');
  $('dist').innerHTML=r.distances.map(x=>'<li>'+esc(x)+'</li>').join('');
- $('foot').textContent='Course measured from OpenStreetMap (© OpenStreetMap contributors, ODbL). Greens % = his greens hit from each leave over 13 rounds; expected greens = the sum of those rates. A typed 3W or Hybrid with no fairway record is suggested as the lay-back only when the Driver is out (it leaves 40–74 or a hazard is in play), marked "fairways not on file"; while the Driver is clean it never replaces it. A club with no carry on file is checked against hazards on its total. Par-5 go % on the 220+ band rests on 2 of 4 shots, a reading. Prototype: nothing is saved or sent.';
+ $('foot').textContent='Courses measured from OpenStreetMap (© OpenStreetMap contributors, ODbL). Pars and hole yards come from the mapped hole lines (roughly the back tees), except Eagle Trace and Forest Oaks, which use their scorecards. Greens % = his greens hit from each leave over 13 rounds; expected greens = the sum of those rates. A typed 3W or Hybrid with no fairway record is suggested as the lay-back only when the Driver is out (it leaves 40–74 or a hazard is in play), marked "fairways not on file"; while the Driver is clean it never replaces it. A club with no carry on file is checked against hazards on its total. Par-5 go % on the 220+ band rests on 2 of 4 shots, a reading. Prototype: nothing is saved or sent.';
 }
-['course','driver','three','lb','lbclub'].forEach(id=>$(id).addEventListener('input',run));
+['driver','three','lb','lbclub'].forEach(id=>$(id).addEventListener('input',run));
 $('clear').addEventListener('click',()=>{['driver','three','lb'].forEach(id=>$(id).value='');run()});
-run();
+list();show(cur);
 }
 </script>
