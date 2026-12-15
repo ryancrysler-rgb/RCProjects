@@ -17,3 +17,8 @@ bunkers mapped; the par-5 go rests on his 220+ band (2 of 4, a reading).
 Owner: "for testing purposes...Reid carries driver 290. 2w 275, 5W 260" · "rebuild plan based on that concept".
 NN4 now reads CARRY: clean = finishes 15+ short of the hazard (total ≤ reach − 15) or carries 15+ past it (carry ≥ hazard
 carry + 15); a club with no carry (3W, 4i) uses its total, marked. Total = his shot median, or the carry where longer.
+
+## Pocket cards (2026-12-15)
+Owner: "put the prototype in to an 18 3.5X7 pocket card look". `cards.py` → a cover + one 3.5 × 7 card per hole (map, the plan in
+lime with yards to the green, the play + its greens %, the option, the reasons, the hazards in play) for Eagle Trace and Forest Oaks.
+`python3 -I cards.py <osm> <plan-out.json> <course.json> <lat0> <lon0> <box|-> "<name>" "<tees>" out.html`, then shot.js.
