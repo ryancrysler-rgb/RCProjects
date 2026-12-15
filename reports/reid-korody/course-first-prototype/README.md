@@ -46,4 +46,4 @@ greens %, the option, why, hazards in play). "Download the book" saves an HTML f
 - A scorecard course (Eagle Trace, Forest Oaks) puts the tee at card yards back from the green, past the mapped line's start if needed.
 - A par 5 with no clean lay-up spot draws the second leg dashed: that shot is the coach's call. No lay-up is invented.
 - Eagle Trace has no bunkers or fairways mapped: its cards show the hole corridor and the water only.
-- Build: `python3 -I egg-build.py <this folder> <out.html>` (egg-build reads `egg-page.html`'s path from the scratchpad; edit PAGE if moved).
+- Build: `python3 -I egg-build.py <this folder> <out.html>` (reads egg-page.html and maps/ from this folder).
