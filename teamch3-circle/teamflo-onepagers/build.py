@@ -1,0 +1,77 @@
+# TeamFLO one-pager PDFs (US Letter). python3 build.py && node ../gift-cards/render.js ... (see README)
+import html, sys
+e = html.escape
+A = '../teamflo-games/assets'
+B = '../brand'
+
+def page(p):
+    css = f"""
+@font-face{{font-family:Anton;src:url({A}/Anton.ttf)}}
+@font-face{{font-family:B;font-weight:600;src:url({A}/Barlow600.ttf)}}
+@font-face{{font-family:B;font-weight:700;src:url({A}/Barlow700.ttf)}}
+@page{{size:8.5in 11in;margin:0}}*{{box-sizing:border-box}}
+body{{margin:0;font-family:B;font-weight:600;color:#253746;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+.pg{{width:8.5in;height:11in;overflow:hidden;background:#fff;display:flex;flex-direction:column}}
+.hd{{background:#253746;height:0.95in;display:flex;align-items:center;justify-content:space-between;padding:0 0.55in;border-bottom:6px solid #E04E39;flex:none}}
+.hd .m{{height:46px}}.hd .f{{height:34px}}
+.in{{flex:1;padding:0.32in 0.55in 0.2in;display:flex;flex-direction:column;min-height:0}}
+.top{{display:grid;grid-template-columns:2.55in 1fr;gap:0.32in}}
+.ph{{height:3.9in;border-radius:4px;background:url("{B}/TeamFLO fairway.jpg") center 60%/cover;position:relative}}
+.ph span{{position:absolute;left:0;bottom:0;right:0;padding:8px 10px;background:linear-gradient(transparent,rgba(37,55,70,.9));color:#fff;font:700 10.5px/1.2 B;letter-spacing:.2em;text-transform:uppercase;border-radius:0 0 4px 4px}}
+.eb{{font:700 13px/1.2 B;letter-spacing:.2em;color:#C9432F;text-transform:uppercase}}
+h1{{font:400 64px/.92 Anton;text-transform:uppercase;margin:8px 0 0}}h1 span{{color:#E04E39}}
+.rule{{width:90px;height:5px;background:#E04E39;margin:14px 0 12px}}
+.intro{{font-size:16px;line-height:1.42;color:#33475A}}.intro b{{color:#253746}}
+.od{{margin-top:14px;background:#253746;color:#fff;border-radius:4px;padding:12px 14px;display:flex;align-items:center;gap:14px}}
+.od .d{{font:400 34px/1 Anton;color:#E04E39;white-space:nowrap}}.od .t{{font-size:13px;line-height:1.3;color:#C9D2DA}}.od .t b{{display:block;color:#fff;font:700 12px/1.2 B;letter-spacing:.2em;text-transform:uppercase;margin-bottom:3px}}
+.stats{{margin-top:0.38in;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}}
+.stats>div{{background:#F2F4F6;border-top:5px solid #E04E39;border-radius:0 0 4px 4px;padding:12px 12px 13px}}
+.stats .v{{font:400 40px/1 Anton;color:#253746}}.stats .l{{margin-top:6px;font:700 11px/1.3 B;letter-spacing:.16em;text-transform:uppercase;color:#5A6B7A}}
+h2{{font:400 28px/1 Anton;text-transform:uppercase;margin:0.42in 0 12px;color:#253746}}h2 span{{color:#E04E39}}
+.wk{{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}}
+.wk>div{{border:1.5px solid #D5DCE2;border-radius:4px;padding:14px 12px;min-height:1.35in;font-size:15px;line-height:1.35;color:#33475A}}
+.wk div b{{display:block;font:400 22px/1 Anton;text-transform:uppercase;color:#253746;margin-bottom:6px}}
+.wk .hi{{background:#253746;border-color:#253746;color:#C9D2DA}}.wk .hi b{{color:#E04E39}}.wk .hi i{{font-style:normal;color:#fff}}
+.notes{{margin-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:10px}}
+.notes>div{{background:#F2F4F6;border-left:4px solid #253746;padding:13px 14px;font-size:15px;line-height:1.35;color:#33475A;border-radius:0 4px 4px 0}}
+.lab{{font:700 11px/1 B;letter-spacing:.2em;text-transform:uppercase;color:#C9432F;display:block;margin-bottom:5px}}
+.ct{{margin-top:auto;border-top:2px solid #E6EAEE;padding-top:12px;display:flex;justify-content:space-between;align-items:flex-end;font-size:14px;line-height:1.35;color:#33475A}}
+.ct b{{color:#253746}}.ct .r{{text-align:right}}
+.ft{{background:#253746;color:#A6B1BA;font:700 11.5px/1 B;letter-spacing:.2em;padding:13px 0.55in;display:flex;justify-content:space-between;text-transform:uppercase;flex:none}}.ft b{{color:#F47C67}}
+"""
+    stats = ''.join(f'<div><div class="v">{e(v)}</div><div class="l">{e(l)}</div></div>' for v, l in p['stats'])
+    wk = ''.join(f'<div class="{c}"><b>{e(d)}</b>{t}</div>' for d, t, c in p['week'])
+    notes = ''.join(f'<div><span class="lab">{e(h)}</span>{e(t)}</div>' for h, t in p['notes'])
+    return f'''<!doctype html><html><head><meta charset="utf-8"><style>{css}</style></head><body><div class="pg">
+<div class="hd"><img class="m" src="{A}/mark.png"><img class="f" src="{A}/flor-white.png"></div>
+<div class="in">
+<div class="top"><div class="ph"><span>{e(p['caption'])}</span></div><div>
+<div class="eb">{e(p['eyebrow'])}</div><h1>{p['title']}</h1><div class="rule"></div>
+<div class="intro">{p['intro']}</div>
+<div class="od"><div class="d">JAN 5</div><div class="t"><b>Opening Day · 2027</b>{e(p['opening'])}</div></div>
+</div></div>
+<div class="stats">{stats}</div>
+<h2>The <span>week</span></h2><div class="wk">{wk}</div>
+<div class="notes">{notes}</div>
+<div class="ct"><div><b>Ryan Crysler</b>, TeamFLO Head Coach<br>rcrysler@floridian.cc</div><div class="r">{e(p['cta'])}</div></div>
+</div><div class="ft"><span>TeamFLO · The Floridian</span><span><b>TEAMCH3</b> · {e(p['footer'])}</span></div></div></body></html>'''
+
+ALUMNI = dict(
+    caption='TeamFLO on the fairway',
+    eyebrow='TeamFLO Alumni · Limited to 4 players',
+    title='TeamFLO <span>Alumni</span>',
+    intro='A small, competitive group for TeamFLO alumni. <b>Four players, four days a week</b>, training together at The Floridian and playing with members whenever we can.',
+    opening='The Alumni group starts with the full TeamFLO season on Tuesday, January 5.',
+    stats=[('4', 'Players maximum'), ('Tue–Fri', 'Practice days'), ('Wed', 'TeamFLO Challenge Day'), ('$2,000', 'Per month')],
+    week=[('Tuesday', 'Practice', ''),
+          ('Wednesday', '<i>TeamFLO Challenge Day</i><br>10am–12pm', 'hi'),
+          ('Thursday', 'Practice', ''),
+          ('Friday', 'Practice', '')],
+    notes=[('Rounds with members', 'Ideally, rounds are played with Floridian members whenever possible.'),
+           ('Limited places', 'The Alumni group is limited to 4 players, so every session stays small and competitive.')],
+    cta='Reserve your place before Opening Day.',
+    footer='Alumni programme',
+)
+
+if __name__ == '__main__':
+    open('alumni.html', 'w').write(page(ALUMNI))

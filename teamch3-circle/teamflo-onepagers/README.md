@@ -1,0 +1,6 @@
+# TeamFLO one-pagers (US Letter)
+
+Build: `python3 build.py && node render.js "TeamFLO Alumni one-pager.pdf" alumni.html`
+Each programme is a dict in build.py (ALUMNI so far); add more the same way.
+
+- **Alumni** (Dec 15, 2026): limited to 4 players, $2,000/month, practice Tue–Fri, rounds with members when possible, Wednesday TeamFLO Challenge Day 10am–12pm. Opening Day Jan 5, 2027. Contains a price, so it is a handout, not public Circle copy.
