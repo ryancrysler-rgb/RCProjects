@@ -21,8 +21,8 @@ internal only; the owner is arranging the licence. Every pull is saved to `data/
 - One player: `python3 europeantour/auto_capture.py --url <leaderboard URL ?round=N> --player <Surname> --rounds 1,2`
   (~2.5 min a round). It ends with the CARD CHECK: exit 2 "CHECK FAILED" = a hole missing or differing from the site's
   card → re-capture (`--holes 7,8`) or stop and ask the owner. Never report on a failed check.
-- Whole field: `python3 europeantour/field_capture.py --event <slug> --event-id <tracker id> --teams 1-156 --rounds 1-4 --workers 4 --out <dir>`
-  then `build_shots.py` in that folder.
+- Whole field: `python3 europeantour/field_capture.py --event <slug> --event-id <tracker id> --teams 1-<field size> --rounds 1-4 --workers 4 --out <dir>`
+  then copy `europeantour/*.py` into <dir> and run `python3 build_shots.py` there (it reads the `captured/` beside itself).
 - Leaderboard + a player's scorecard (no browser): `europeantour/fetch_event.py` (the tour site's own JSON API).
 - Health check: `python3 europeantour/check_capture.py` (offline) · `--live` (re-captures Abu Dhabi R4) · `PLANT=1` → red.
 - Needs Python Playwright (`pip install -r europeantour/requirements.txt`); a cloud session uses its preinstalled Chromium.
