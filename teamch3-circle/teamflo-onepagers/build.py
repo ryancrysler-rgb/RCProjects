@@ -45,7 +45,7 @@ h2{{font:400 28px/1 Anton;text-transform:uppercase;margin:0.42in 0 12px;color:#2
     return f'''<!doctype html><html><head><meta charset="utf-8"><style>{css}</style></head><body><div class="pg">
 <div class="hd"><img class="m" src="{A}/mark.png"><img class="f" src="{A}/flor-white.png"></div>
 <div class="in">
-<div class="top"><div class="ph"><span>{e(p['caption'])}</span></div><div>
+<div class="top"><div class="ph">{f'<span>{e(p["caption"])}</span>' if p.get('caption') else ''}</div><div>
 <div class="eb">{e(p['eyebrow'])}</div><h1>{p['title']}</h1><div class="rule"></div>
 <div class="intro">{p['intro']}</div>
 <div class="od"><div class="d">JAN 5</div><div class="t"><b>Opening Day · 2027</b>{e(p['opening'])}</div></div>
@@ -57,7 +57,7 @@ h2{{font:400 28px/1 Anton;text-transform:uppercase;margin:0.42in 0 12px;color:#2
 </div><div class="ft"><span>TeamFLO · The Floridian</span><span><b>TEAMCH3</b> · {e(p['footer'])}</span></div></div></body></html>'''
 
 ALUMNI = dict(
-    caption='TeamFLO on the fairway',
+    caption='',
     eyebrow='TeamFLO Alumni · Limited to 4 players',
     title='TeamFLO <span>Alumni</span>',
     intro='A small, competitive group for TeamFLO alumni. <b>Four players, four days a week</b>, training together at The Floridian and playing with members whenever we can.',
@@ -75,7 +75,7 @@ ALUMNI = dict(
 )
 
 ELITE = dict(
-    caption='TeamFLO on the fairway',
+    caption='',
     eyebrow='TeamFLO Elite Team · Limited to 4 players',
     title='TeamFLO <span>Elite</span>',
     intro='The TeamFLO Elite Team. <b>Four players, scripted practice Tuesday to Friday</b>, and a direct line to the CH3 Elite Teams in Dubai and Thailand.',

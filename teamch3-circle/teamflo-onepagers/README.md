@@ -1,7 +1,7 @@
 # TeamFLO one-pagers (US Letter)
 
 Build: `python3 build.py && node render.js "TeamFLO Alumni one-pager.pdf" alumni.html`
-- **Elite Team** (Dec 15, 2026): limited to 4 players, $2,500/month, scripted practice Tue–Fri with Round Defense on Fridays, interaction with CH3 Elite Teams in Dubai (30+) and Thailand (13+), TeamFLO digital community included.
+- **Elite Team** (Dec 15, 2026): limited to 4 players, $2,500/month, scripted practice Tue–Fri with Round Defense on Fridays, interaction with CH3 Elite Teams in Dubai (30+ players) and Thailand (13+ players), counts confirmed by Ryan, TeamFLO digital community included.
 
 Each programme is a dict in build.py (ALUMNI so far); add more the same way.
 
