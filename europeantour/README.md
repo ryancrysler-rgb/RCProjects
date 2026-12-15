@@ -78,7 +78,16 @@ same run folders, then builds the spreadsheet:
 python auto_capture.py --url https://www.europeantour.com/dpworld-tour/abu-dhabi-aldar-championship-2026/leaderboard?round=1 --player Rahm --rounds 1,2,3
 ```
 
-It takes about 13 seconds a hole and runs headless. Add `--show` to watch it.
+It runs headless (add `--show` to watch it). Since 2026-12-15 each hole waits for its own holing shot instead of a
+fixed 7 s (one browser context for the round, a fresh page per hole), a hole that fails to load is tried once more,
+and the run ends with the CARD CHECK: if any round just captured is MISSING a hole or DIFFERS from the site's
+scorecard it exits 2 with "CHECK FAILED" — re-capture those holes (`--holes 7,8`) or stop and ask; never build a
+report on it. Abu Dhabi R4 (Rahm): 228 s → 145 s, the CSV byte-identical, and identical to the 8 Nov capture.
+
+Regression check (`check_capture.py`, nothing in this folder is written):
+`python3 check_capture.py` (offline rebuild of the saved R4) · `--live` (re-capture, ~2.5 min) ·
+`PLANT=1` (control, must print DIFFERENCES: 1). Each must say DIFFERENCES: 0.
+Needs Python Playwright (`pip install -r requirements.txt`); a cloud session uses the preinstalled Chromium.
 
 ---
 

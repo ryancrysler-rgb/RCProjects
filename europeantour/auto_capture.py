@@ -37,6 +37,8 @@ from capture_shots import ADS, event_slug, slugify, wanted
 HERE = Path(__file__).parent
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36")
+HOLE_WAIT = 12      # seconds a hole may take to show its holing shot (was a fixed 7 s + 2 s)
+SETTLE_MS = 1_000   # after the holing shot, for the event feed
 TRACKER = ("https://europeantour.apps.srarena.io/golf/5.x/media-shot-tracker/?eventId={event_id}"
            "&operator=europeantour&theme=default&language=en&env=prod"
            "&targetModule=media-shot-tracker&initialContext={context}")
@@ -117,6 +119,24 @@ def capture_round(browser, event: str, url: str, player: str, event_id: str, tea
     seen: set[str] = set()
     subscriptions: dict[str, str] = {}
     ws_log = run_dir / "_ws_frames.jsonl"
+    holed: set[int] = set()       # holes whose holing shot (this player's) has arrived
+    commentary = [0]              # commentary payloads seen
+    failed: list[int] = []
+
+    def watch(parsed: dict) -> None:
+        data = (parsed.get("payload") or {}).get("data") or parsed.get("data") or {}
+        if not isinstance(data, dict):
+            return
+        for op, rows in data.items():
+            if "Commentary" in op:
+                commentary[0] += 1
+            if "Media3DShots" in op and isinstance(rows, list):
+                for row in rows:
+                    if isinstance(row, dict) and str(row.get("teamId")) == str(team) and row.get("ballHoled"):
+                        try:
+                            holed.add(int(row.get("holeNo")))
+                        except (TypeError, ValueError):
+                            pass
 
     def record(source: str, payload: Any, kind: str) -> None:
         body = json.dumps(payload, indent=2)
@@ -130,7 +150,10 @@ def capture_round(browser, event: str, url: str, player: str, event_id: str, tea
     def on_response(response) -> None:
         if wanted(response):
             try:
-                record(response.url, response.json(), "http")
+                body = response.json()
+                record(response.url, body, "http")
+                if isinstance(body, dict):
+                    watch(body)
             except Exception:
                 pass
 
@@ -159,33 +182,82 @@ def capture_round(browser, event: str, url: str, player: str, event_id: str, tea
                             entry["operation"] = operation
                             parsed["_operation"] = operation
                     record(ws.url, parsed, f"ws-{direction}")
+                    if direction == "received":
+                        watch(parsed)
             with open(ws_log, "a", encoding="utf-8") as log:
                 log.write(json.dumps(entry) + "\n")
 
         ws.on("framereceived", lambda payload: handle(payload, "received"))
         ws.on("framesent", lambda payload: handle(payload, "sent"))
 
+    # One browser context for the round (consent + cache kept), a fresh PAGE per hole: the tracker subscribes to
+    # exactly the round and hole in its address, so nothing from another view leaks in. Instead of a fixed 7 s wait,
+    # each hole waits for its own holing shot in the ball-position feed (as field_capture.py does), then a short
+    # settle for the event feed; a hole whose page fails to load is tried once more (2026-12-15).
+    context = new_context(browser)
     for hole in holes:
-        # A fresh page per hole: the tracker subscribes to exactly the round
-        # and hole in its address, so nothing from another view leaks in.
-        context = new_context(browser)
-        page = context.new_page()
-        page.on("response", on_response)
-        page.on("websocket", on_websocket)
         before = len(captured)
-        page.goto(tracker_url(event_id, team, round_no, hole), wait_until="domcontentloaded",
-                  timeout=60_000)
-        page.wait_for_timeout(7_000)
-        try:
-            page.get_by_text("AI SHOT COMMENTARY").first.click(timeout=3_000)
-            page.wait_for_timeout(2_000)
-        except Exception:
-            pass
-        context.close()
-        print(f"   round {round_no} hole {hole:2d}: {len(captured) - before} new payloads", flush=True)
+        for attempt in (1, 2):
+            page = context.new_page()
+            page.on("response", on_response)
+            page.on("websocket", on_websocket)
+            try:
+                page.goto(tracker_url(event_id, team, round_no, hole), wait_until="domcontentloaded",
+                          timeout=60_000)
+                end = time.time() + HOLE_WAIT
+                while hole not in holed and time.time() < end:
+                    page.wait_for_timeout(200)
+                page.wait_for_timeout(SETTLE_MS)   # the hole's event feed lands just after its positions
+                try:
+                    said = commentary[0]
+                    page.get_by_text("AI SHOT COMMENTARY").first.click(timeout=3_000)
+                    end = time.time() + 3
+                    while commentary[0] == said and time.time() < end:
+                        page.wait_for_timeout(200)
+                    page.wait_for_timeout(300)
+                except Exception:
+                    pass
+                page.close()
+                break
+            except Exception as exc:
+                page.close()
+                if attempt == 2:
+                    print(f"   round {round_no} hole {hole:2d}: FAILED twice ({type(exc).__name__})", flush=True)
+                    failed.append(hole)
+        flag = "" if hole in holed else "  (no holing shot seen)"
+        print(f"   round {round_no} hole {hole:2d}: {len(captured) - before} new payloads{flag}", flush=True)
+    context.close()
 
     (run_dir / "_manifest.json").write_text(json.dumps(captured, indent=2), encoding="utf-8")
+    if failed:
+        print(f"   round {round_no}: holes {failed} did not load -- run again with --holes {','.join(map(str, failed))}")
     return run_dir
+
+
+def card_check(build_output: str, event: str, rounds: list[str]) -> bool:
+    """True when every round just captured has 18 holes and no hole differs from the site's card.
+
+    Reads only this event's block of build_shots.py's report (older captures share the folder)."""
+    block, inside = [], False
+    for line in build_output.splitlines():
+        if line.strip().startswith(f"{event}  ->"):
+            inside = True
+            continue
+        if inside and line.startswith("  ") and "  ->  SHOT_BY_SHOT_" in line:
+            break
+        if inside:
+            block.append(line)
+    current, bad, seen = None, False, set()
+    for line in block:
+        m = re.match(r"\s+round (\S+):", line)
+        if m:
+            current = m.group(1)
+            if current in rounds:
+                seen.add(current)
+                bad |= "MISSING" in line
+        elif current in rounds and "DIFFERS" in line:
+            bad = True
+    return not bad and seen == set(rounds)
 
 
 def main() -> int:
@@ -221,7 +293,14 @@ def main() -> int:
 
     result = subprocess.run([sys.executable, str(HERE / "build_shots.py")], stdin=subprocess.DEVNULL,
                             capture_output=True, text=True, cwd=str(HERE))
-    print((result.stdout or "").replace("Press Enter to close...", "").rstrip() or result.stderr)
+    out = (result.stdout or "").replace("Press Enter to close...", "").rstrip()
+    print(out or result.stderr)
+    # The build compares every captured hole with the site's own scorecard. A capture that differs from the card, or
+    # misses a hole, is NOT finished: stop and look (never build a report on it).
+    if result.returncode == 0 and not card_check(out, event, rounds):
+        print("\nCHECK FAILED: the capture does not match the site's scorecard (see DIFFERS / MISSING above). "
+              "Re-capture those holes or stop and ask before any report.")
+        return 2
     return result.returncode
 
 
