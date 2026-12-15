@@ -25,3 +25,6 @@ lime with yards to the green, the play + its greens %, the option, the reasons, 
 
 ## Pocket card vs sent (2026-12-15)
 Owner: "send me a pocket card that has improved changes from what we sent". `pocket.py` → one 3.5 × 7 card: the course-first play per hole, each with the sent call beside it, what changed, and the greens the plan expects (sum of his band rates: about 12 of 18 vs about 11 sent).
+
+## Pocket card with his own plan (2026-12-15)
+Owner: "add his plan to that pdf" · "then highlight our error and potential game plan change". `pocket2.py` → two 3.5 × 7 pages: his plan (GLP-4FNDJ-4P5, coach_plans cd0b362f) · what we sent · course-first per hole, H12 marked as our error (red), holes where course-first changes his tee club marked green; page 2 = our error (H12 + Driver 265 vs his 290) and the changes to talk through. Greens expected from his bands: his plan ~12, sent ~11, course-first ~12.
