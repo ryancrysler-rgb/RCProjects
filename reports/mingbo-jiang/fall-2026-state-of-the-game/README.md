@@ -17,3 +17,4 @@ shot reads as a driver: all-drives distance = driver distance). The owner's "abo
 
 15 Dec, v3 (owner: "Set PW to 140"): PW 140, the rest of the bag stays 10% below tour average (9i 137). Grades unchanged.
 15 Dec, v4 (owner: "9 around 150"): 9i 150, PW 140; the rest 10% below tour average. Grades unchanged.
+15 Dec, v5 (owner: "let's adjust to 5% below tour average then"): every club 5% below (Driver 268 … 9i 144, PW 135), no hand-set clubs. Grades unchanged.

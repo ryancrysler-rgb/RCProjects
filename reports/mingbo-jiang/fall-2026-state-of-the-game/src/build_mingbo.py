@@ -77,11 +77,11 @@ assert IN6 == (228, 240) and MISS6 == 12 and P46 == (49, 59)
 # "this system doesn't have shot by shot with each club"): the TrackMan PGA TOUR average carries (rev-history 2026-11-13) less 10%,
 # an ESTIMATE; the PW set to 140 by the owner.
 TOURBAG = [('Driver', 282), ('3W', 249), ('5W', 236), ('Hybrid', 231), ('3i', 218), ('4i', 209), ('5i', 199), ('6i', 188), ('7i', 176), ('8i', 164), ('9i', 152), ('PW', 142)]
-BAG = [(c, round(y * 0.9)) for c, y in TOURBAG]
-BAG[-1] = ('PW', 140)   # owner 2026-12-15: "Set PW to 140" (10% below would be 128); the rest stay 10% below
-BAG[-2] = ('9i', 150)   # owner 2026-12-15: "9 around 150" (10% below would be 137)
+# owner 2026-12-15 later: "Set PW to 140", "9 around 150", then "let's adjust to 5% below tour average then": every club 5% below,
+# no hand-set clubs (9i 144, PW 135).
+BAG = [(c, round(y * 0.95)) for c, y in TOURBAG]
 PWY = BAG[-1][1]
-assert PWY == 140 and BAG[-2] == ('9i', 150) and BAG[0][1] == 254
+assert PWY == 135 and BAG[-2] == ('9i', 144) and BAG[0][1] == 268
 WEDGE = [('fairway', 8, 10), ('rough', 3, 8), ('sand', 2, 2)]   # C: greens hit from inside 100 yards (80% of 10, 37.5% of 8, 100% of 2)
 WON, WN = sum(a for _, a, b in WEDGE), sum(b for _, a, b in WEDGE); WMISS = WN - WON
 assert (WON, WN) == (13, 20)
@@ -130,7 +130,7 @@ S.append(f'''<section data-label="The Season" data-screen-label="02" style="back
 rc = '<div style="display:flex;gap:14px;flex:1;min-height:0;">'
 rc += card('The season report', bd(f'<b>{NR} rounds</b>: the {NT} tournament rounds of four events and {NQ} qualifying rounds.') + bd(f'Scoring average <b>73</b>, about {fr(TOPAR)} over par a round. Qualifying average about <b>{round(QUAL / NQ)}</b>.') + bd('Shots a round against the tour line, part by part; greens, chips and putts by distance; the five “bogey makers”.'), 1)
 rc += card('The custom report', bd(f'<b>{NC} rounds</b>: the same {NT} tournament rounds and {NC - NT} of the {NQ} qualifying rounds (1,105 strokes = 897 + 208).') + bd('Putts holed foot by foot, how close the long putts finish, chips saved by distance, approaches by 25-yard band.') + bd('Same player, same fall: the two agree wherever they overlap.'), 1)
-rc += card('How this deck reads them', bd('<b>Their categories are readings.</b> We grade the 2027 House Rules only where a number measures the rule as written.') + bd('<b>The tour line is theirs</b>, so every comparison is like with like.') + bd(f'<b>No club for each shot</b>: clubs are read from a bag 10% below the tour average (pitching wedge {PWY} yards), an estimate. The rules it can’t reach are marked and listed on the last page.'), 1)
+rc += card('How this deck reads them', bd('<b>Their categories are readings.</b> We grade the 2027 House Rules only where a number measures the rule as written.') + bd('<b>The tour line is theirs</b>, so every comparison is like with like.') + bd(f'<b>No club for each shot</b>: clubs are read from a bag 5% below the tour average (pitching wedge {PWY} yards), an estimate. The rules it can’t reach are marked and listed on the last page.'), 1)
 rc += '</div>'
 S.append(paper(3, 'Two Reports', '— What the two reports say · and how they fit', 'One fall season.<br>Two windows on it.', f'{NR} rounds · {NC} rounds', rc,
  f'Check: the four events add to 897 strokes; with the five qualifying rounds (344) that is 1,241 in {NR} rounds, the season report’s 73 average. The custom report’s 1,105 strokes = 897 + 208, three qualifying rounds.'))
@@ -232,7 +232,7 @@ nb += nn(4, 'Carry by 15, or lay back by 15', chip('STAND-IN · REVIEW', 'b'), f
 nb += nn(5, 'Choose to play stress free', chip('READING', 'b'), f'The level needs each hole shot by shot. Readings: <b>{DBLN}</b> doubles or worse and <b>{round(GOAT[0][1] * NR)}</b> three-putts in {NR} rounds, {PEN} penalty strokes.', True)
 nb += '</div>'
 S.append(paper(10, 'The Non-Negotiables', f'— The five non-negotiables · the {EDITION}', 'Graded only where<br>the numbers measure the rule.', f'{NR} rounds · no shot file', nb,
- f'Graded literally: one miss breaks a rule. No club is recorded for each shot, so clubs are read from a bag at the TrackMan tour-average carry less 10%, the 9-iron set at 150 and the pitching wedge at 140, an ESTIMATE: {BAGTXT} yards. The reports print greens from inside 100 yards only, not 100–{PWY}. Rules 1, 3 and 5 need each shot’s distance and lie in order. Rule 4 uses penalty strokes as its named stand-in.'))
+ f'Graded literally: one miss breaks a rule. No club is recorded for each shot, so clubs are read from a bag at the TrackMan tour-average carry less 5%, an ESTIMATE: {BAGTXT} yards. The reports print greens from inside 100 yards only, not 100–{PWY}. Rules 1, 3 and 5 need each shot’s distance and lie in order. Rule 4 uses penalty strokes as its named stand-in.'))
 
 # 11 HOUSE RULES RANKED
 HRT = [('1', 'Inside 6 feet is sacred', f'{IN6[0]} of {IN6[1]}', 'not kept · 100%'),
@@ -292,7 +292,7 @@ S.append(f'''<section data-label="Close" data-screen-label="14" style="backgroun
   <div style="position:relative;padding:52px 64px 0;"><div class="lock"><div><div class="wm"><span style="color:#fff;">RCGreen</span><span style="color:var(--g400);">light</span></div><div class="desc" style="color:var(--g300);">State of the Game · Mingbo Jiang</div></div></div></div>
   <div style="position:relative;padding:0 64px;">
     <h2 class="dsp" style="font-size:60px;line-height:1.0;color:#fff;margin-bottom:24px;">The driver is ready.<br><span style="color:var(--lime);">The green first,<br>then the bogey, not the double.</span></h2>
-    <p style="font-size:17px;line-height:1.5;color:var(--g200);max-width:820px;margin-bottom:14px;">{NR} rounds of the fall, from two reports. Clubs are read from a bag 10% below the tour average. What would grade every rule: each shot’s distance and lie in order, his own yardage for each club, and the hole lengths and pin positions.</p>
+    <p style="font-size:17px;line-height:1.5;color:var(--g200);max-width:820px;margin-bottom:14px;">{NR} rounds of the fall, from two reports. Clubs are read from a bag 5% below the tour average. What would grade every rule: each shot’s distance and lie in order, his own yardage for each club, and the hole lengths and pin positions.</p>
   </div>
   <div style="position:relative;padding:0 64px 44px;"><div class="kick" style="color:var(--g300);">Every number ends with a choice</div></div>
 </section>''')
