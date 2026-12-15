@@ -73,6 +73,16 @@ IN6 = (sum(a for a, b in FOOT.values()), sum(b for a, b in FOOT.values()))   # 2
 MISS6 = IN6[1] - IN6[0]
 P46 = (sum(FOOT[k][0] for k in (4, 5, 6)), sum(FOOT[k][1] for k in (4, 5, 6)))
 assert IN6 == (228, 240) and MISS6 == 12 and P46 == (49, 59)
+# THE BAG (owner 2026-12-15: "Let's go with club yardages that are 10% below tour average so pitching wedge should be about 140";
+# "this system doesn't have shot by shot with each club"): the TrackMan PGA TOUR average carries (rev-history 2026-11-13) less 10%,
+# an ESTIMATE. PW = 128 (142 less 10%); the owner's "about 140" grades the same: the report's bands break at 100 and 125.
+TOURBAG = [('Driver', 282), ('3W', 249), ('5W', 236), ('Hybrid', 231), ('3i', 218), ('4i', 209), ('5i', 199), ('6i', 188), ('7i', 176), ('8i', 164), ('9i', 152), ('PW', 142)]
+BAG = [(c, round(y * 0.9)) for c, y in TOURBAG]; PWY = BAG[-1][1]
+assert PWY == 128 and BAG[0][1] == 254
+WEDGE = [('fairway', 8, 10), ('rough', 3, 8), ('sand', 2, 2)]   # C: greens hit from inside 100 yards (80% of 10, 37.5% of 8, 100% of 2)
+WON, WN = sum(a for _, a, b in WEDGE), sum(b for _, a, b in WEDGE); WMISS = WN - WON
+assert (WON, WN) == (13, 20)
+BAGTXT = ' · '.join(f'{c} {y}' for c, y in BAG)
 PEN = round(0.47 * NR)                              # 8
 SSN = sum(n for _, n, s in SHORTSIDED); SSS = sum(s for _, n, s in SHORTSIDED)
 BCONV = round(21.2)                                 # C: birdie conversion 21.2% of 165 greens hit
@@ -117,7 +127,7 @@ S.append(f'''<section data-label="The Season" data-screen-label="02" style="back
 rc = '<div style="display:flex;gap:14px;flex:1;min-height:0;">'
 rc += card('The season report', bd(f'<b>{NR} rounds</b>: the {NT} tournament rounds of four events and {NQ} qualifying rounds.') + bd(f'Scoring average <b>73</b>, about {fr(TOPAR)} over par a round. Qualifying average about <b>{round(QUAL / NQ)}</b>.') + bd('Shots a round against the tour line, part by part; greens, chips and putts by distance; the five “bogey makers”.'), 1)
 rc += card('The custom report', bd(f'<b>{NC} rounds</b>: the same {NT} tournament rounds and {NC - NT} of the {NQ} qualifying rounds (1,105 strokes = 897 + 208).') + bd('Putts holed foot by foot, how close the long putts finish, chips saved by distance, approaches by 25-yard band.') + bd('Same player, same fall: the two agree wherever they overlap.'), 1)
-rc += card('How this deck reads them', bd('<b>Their categories are readings.</b> We grade the 2027 House Rules only where a number measures the rule as written.') + bd('<b>The tour line is theirs</b>, so every comparison is like with like.') + bd('<b>No clubs and no shot-by-shot file</b>: the rules that need them are marked, and listed on the last page.'), 1)
+rc += card('How this deck reads them', bd('<b>Their categories are readings.</b> We grade the 2027 House Rules only where a number measures the rule as written.') + bd('<b>The tour line is theirs</b>, so every comparison is like with like.') + bd(f'<b>No club for each shot</b>: clubs are read from a bag 10% below the tour average (pitching wedge {PWY} yards), an estimate. The rules it can’t reach are marked and listed on the last page.'), 1)
 rc += '</div>'
 S.append(paper(3, 'Two Reports', '— What the two reports say · and how they fit', 'One fall season.<br>Two windows on it.', f'{NR} rounds · {NC} rounds', rc,
  f'Check: the four events add to 897 strokes; with the five qualifying rounds (344) that is 1,241 in {NR} rounds, the season report’s 73 average. The custom report’s 1,105 strokes = 897 + 208, three qualifying rounds.'))
@@ -212,14 +222,14 @@ def nn(n, name, ch, txt, hl=False):
     sty = 'border-color:var(--bog);background:color-mix(in oklch,var(--bog) 8%,#fff);' if hl else ''
     return f'<div class="bl" style="display:flex;gap:14px;align-items:flex-start;{sty}"><span class="mono" style="font-size:19px;font-weight:700;color:var(--ink4);width:20px;">{n}</span><div style="flex:1;"><div style="display:flex;align-items:baseline;gap:9px;margin-bottom:4px;"><span class="dsp" style="font-size:15px;color:var(--ink9);">{name}</span>{ch}</div><p class="bd" style="font-size:12px;">{txt}</p></div></div>'
 nb = '<div style="display:flex;flex-direction:column;gap:8px;flex:1;min-height:0;">'
-nb += nn(1, 'Lay back and you hit the fairway', chip('NOT MEASURED · NEEDS THE CLUB', 'b'), f'The reports name no club, so a lay-back can’t be picked out. A reading: <b>{pc(DRIVE["fw"])}</b> of all tee shots in the fairway (tour {pc(DRIVE["fw_t"])}).')
-nb += nn(2, 'Wedges always find the green', chip('NOT MEASURED · NEEDS THE CLUB', 'b'), f'No club, so no wedge list. Readings: from the fairway under 100 yards, <b>{round(APP[0][1] * APP[0][2] / 100)} of {APP[0][1]}</b> on the green; chips up and down {pc(ARG["save"])} (tour {pc(ARG["save_t"])}).', True)
+nb += nn(1, 'Lay back and you hit the fairway', chip('NOT MEASURED · NO LAY-BACK SHOWS', 'b'), f'Every tee shot reads as a driver: {round(DRIVE["dist"])} yards a drive on all drives and on driver holes alike, so no lay-back can be picked out from the bag. A reading: <b>{pc(DRIVE["fw"])}</b> of all tee shots in the fairway (tour {pc(DRIVE["fw_t"])}).')
+nb += nn(2, 'Wedges always find the green', chip(f'NOT KEPT · {WMISS} OFF THE GREEN', 'b'), f'Every shot inside {PWY} yards reads as a wedge. Inside 100 yards <b>{WON} of {WN}</b> found the green in {NC} rounds: from the {WEDGE[0][0]} {WEDGE[0][1]} of {WEDGE[0][2]}, the {WEDGE[1][0]} {WEDGE[1][1]} of {WEDGE[1][2]}, the {WEDGE[2][0]} {WEDGE[2][1]} of {WEDGE[2][2]}. Around the green a second chip {rnd(GOAT[5][1])} (tour {ev(GOAT[5][2])}).', True)
 nb += nn(3, 'Never leave 40–74 yards', chip('READING', 'b'), f'No leave is recorded shot by shot. A reading: <b>3</b> approaches from the fairway at 50–75 yards in {NC} rounds; the 40–49 yard shots are not in the report.')
 nb += nn(4, 'Carry by 15, or lay back by 15', chip('STAND-IN · REVIEW', 'b'), f'No hazard lines, so penalty strokes stand in: <b>{PEN}</b> in {NR} rounds, {ev(GOAT[6][1])} (tour {ev(GOAT[6][2])}).', True)
 nb += nn(5, 'Choose to play stress free', chip('READING', 'b'), f'The level needs each hole shot by shot. Readings: <b>{DBLN}</b> doubles or worse and <b>{round(GOAT[0][1] * NR)}</b> three-putts in {NR} rounds, {PEN} penalty strokes.', True)
 nb += '</div>'
 S.append(paper(10, 'The Non-Negotiables', f'— The five non-negotiables · the {EDITION}', 'Graded only where<br>the numbers measure the rule.', f'{NR} rounds · no shot file', nb,
- 'Graded literally: one miss breaks a rule for the round. Rules 1, 2, 3 and 5 need a shot-by-shot file with the club; the last page lists what would grade them. Rule 4 uses penalty strokes as its named stand-in.'))
+ f'Graded literally: one miss breaks a rule. No club is recorded for each shot, so clubs are read from a bag at the TrackMan tour-average carry less 10%, an ESTIMATE: {BAGTXT} yards. The reports print greens from inside 100 yards only, not 100–{PWY}. Rules 1, 3 and 5 need each shot’s distance and lie in order. Rule 4 uses penalty strokes as its named stand-in.'))
 
 # 11 HOUSE RULES RANKED
 HRT = [('1', 'Inside 6 feet is sacred', f'{IN6[0]} of {IN6[1]}', 'not kept · 100%'),
@@ -245,8 +255,9 @@ def ow(tag, name, state, plan, lead=False):
     sty = 'background:color-mix(in oklch,var(--lime) 13%,transparent);border-color:var(--lime6);' if lead else ''
     return f'<div class="blw" style="padding:9px 13px;{sty}"><div style="display:flex;align-items:baseline;gap:9px;margin-bottom:3px;"><span class="mono" style="font-size:10px;color:var(--lime4);letter-spacing:.06em;">{tag}</span><span class="dsp" style="font-size:14px;color:#fff;">{name}</span><span class="mono" style="font-size:10px;color:var(--g300);margin-left:auto;">{state}</span></div><p class="bdw" style="font-size:11.4px;line-height:1.38;color:var(--g100);">{plan}</p></div>'
 Lw = '<div style="display:flex;flex-direction:column;gap:7px;flex:1;min-height:0;"><div class="kick" style="color:var(--lime4);font-size:9px;">First · the non-negotiables, in order</div>'
-Lw += ow('NN 4', 'Carry by 15, or lay back by 15', f'{PEN} penalty strokes', f'One every 2 rounds, the tour {ev(GOAT[6][2])}. Two clubs at a hazard: the one that clears it by 15, the one that stops 15 short. Nothing in between.', True)
-Lw += '<div class="blw" style="padding:9px 13px;"><div class="kick" style="color:var(--lime4);font-size:9px;margin-bottom:4px;">Not graded yet · non-negotiables 1, 2, 3 and 5</div><p class="bdw" style="font-size:11.4px;line-height:1.38;color:var(--g100);">They need the club and every shot in order. With a shot-by-shot file and his yardages, they go to the top of this list where they are not kept.</p></div>'
+Lw += ow('NN 2', 'Wedges always find the green', f'{WMISS} off the green', f'Inside 100 yards {WON} of {WN} on the green; from the rough {WEDGE[1][1]} of {WEDGE[1][2]}. Every wedge finishes on the green: the middle of it, not the flag. A chip that leaves a second chip is a wedge off the green.', True)
+Lw += ow('NN 4', 'Carry by 15, or lay back by 15', f'{PEN} penalty strokes', f'One every 2 rounds, the tour {ev(GOAT[6][2])}. Two clubs at a hazard: the one that clears it by 15, the one that stops 15 short. Nothing in between.')
+Lw += '<div class="blw" style="padding:9px 13px;"><div class="kick" style="color:var(--lime4);font-size:9px;margin-bottom:4px;">Not graded yet · non-negotiables 1, 3 and 5</div><p class="bdw" style="font-size:11.4px;line-height:1.38;color:var(--g100);">They need each shot’s distance and lie, in order. With a shot-by-shot file they go into this list where they are not kept.</p></div>'
 Lw += '<div class="blw" style="padding:9px 13px;"><div class="kick" style="color:var(--lime4);font-size:9px;margin-bottom:4px;">Leave alone</div><p class="bdw" style="font-size:11.4px;line-height:1.38;color:var(--g100);">The driver (71% fairways), the 100–150 yard iron off the fairway, putts inside 5 feet, the par 5s.</p></div></div>'
 Rw = '<div style="display:flex;flex-direction:column;gap:7px;flex:1;min-height:0;"><div class="kick" style="color:var(--lime4);font-size:9px;">Then · the house rules, by rank, short of the standard</div>'
 Rw += ow('HR 1', 'Inside 6 feet is sacred', f'{MISS6} missed', f'{IN6[0]} of {IN6[1]} holed in {NC} rounds. From 6–8 feet {pc(MAKE[2][1])}, the tour {pc(MAKE[2][2])}. The rule is 100%: every round.')
@@ -261,12 +272,13 @@ def blk(n, rule, game, gate, why, lead=False):
     sty = 'border-color:var(--g600);' if lead else ''
     return f'<div class="bl" style="display:flex;gap:14px;align-items:flex-start;{sty}"><span class="mono" style="font-size:19px;font-weight:700;color:var(--g600);width:20px;">{n}</span><div style="flex:1;"><div style="display:flex;align-items:baseline;gap:9px;margin-bottom:3px;"><span class="dsp" style="font-size:15px;color:var(--ink9);">{game}</span><span class="kick" style="color:var(--ink5);font-size:8.6px;">{rule}</span></div><p class="bd" style="font-size:12px;"><b>Gate: {gate}.</b> {why}</p></div></div>'
 pp = '<div style="display:flex;flex-direction:column;gap:8px;flex:1;min-height:0;">'
-pp += blk(1, 'Non-negotiable 4', 'Hazard Both Sides', '18/18 at least 15 yards clear of the hazard line', 'Hazard left for three balls, right for three. The club that clears by 15, or the one that stops 15 short.', True)
-pp += blk(2, 'House rule 1', 'The Clock', '5 in a row from 6 ft', 'Four balls at 6 feet round the hole, then one must-make. Ends a session; a miss starts it again.')
-pp += blk(3, 'House rule 5', 'Survivor', 'Survive all 9 holes', 'Nine holes on the course: a bogey knocks you out unless a birdie came first. A double is never an option.')
-pp += blk(4, 'House rules 6 and 11', 'Short Sided', '7/12 inside 6 ft', 'A short-sided chip, good lie then bad lie. The green first, the 6-foot circle the target.')
-pp += blk(5, 'House rule 7', 'Convert', 'Birdies on 41% of greens hit or better', 'Nine approaches from 160 yards and in, each from a different number; every green hit is putted out for birdie.')
-pp += blk(6, 'House rule 4 · a reading', 'The Putting 100', 'Zero three-putts; every putt from 24 ft and out within a tenth', 'One foot at a time out to the marked hole. The long first putt finishes within a tenth of its length: the 31–35, 36–40 and 41+ ft rows are the ones to fix.')
+pp += blk(1, 'Non-negotiable 2', 'Sudden-Death Wedges', '15/15 greens', '30 push-ups or 50 high-knee jumps first, then 5 balls with each wedge, 15 in all: every one on the green.', True)
+pp += blk(2, 'Non-negotiable 4', 'Hazard Both Sides', '18/18 at least 15 yards clear of the hazard line', 'Hazard left for three balls, right for three. The club that clears by 15, or the one that stops 15 short.')
+pp += blk(3, 'House rule 1', 'The Clock', '5 in a row from 6 ft', 'Four balls at 6 feet round the hole, then one must-make. Ends a session; a miss starts it again.')
+pp += blk(4, 'House rule 5', 'Survivor', 'Survive all 9 holes', 'Nine holes on the course: a bogey knocks you out unless a birdie came first. A double is never an option.')
+pp += blk(5, 'House rules 6 and 11', 'Short Sided', '7/12 inside 6 ft', 'A short-sided chip, good lie then bad lie. The green first, the 6-foot circle the target.')
+pp += blk(6, 'House rule 7', 'Convert', 'Birdies on 41% of greens hit or better', 'Nine approaches from 160 yards and in, each from a different number; every green hit is putted out for birdie.')
+pp += blk(7, 'House rule 4 · a reading', 'The Putting 100', 'Zero three-putts; every putt from 24 ft and out within a tenth', 'One foot at a time out to the marked hole. The long first putt finishes within a tenth of its length: the 31–35, 36–40 and 41+ ft rows are the ones to fix.')
 pp += '</div>'
 S.append(paper(13, 'The Practice Plan', '— Practice in the order of the rules · the house games', 'One game for each item,<br>in order.', 'Gates set above the tour line', pp,
  'Every game and gate is the house game bank’s, word for word. Block 1 first in every session; then the house rules in rank order. Equipment and the swing are the coach’s call.'))
@@ -277,7 +289,7 @@ S.append(f'''<section data-label="Close" data-screen-label="14" style="backgroun
   <div style="position:relative;padding:52px 64px 0;"><div class="lock"><div><div class="wm"><span style="color:#fff;">RCGreen</span><span style="color:var(--g400);">light</span></div><div class="desc" style="color:var(--g300);">State of the Game · Mingbo Jiang</div></div></div></div>
   <div style="position:relative;padding:0 64px;">
     <h2 class="dsp" style="font-size:60px;line-height:1.0;color:#fff;margin-bottom:24px;">The driver is ready.<br><span style="color:var(--lime);">The green first,<br>then the bogey, not the double.</span></h2>
-    <p style="font-size:17px;line-height:1.5;color:var(--g200);max-width:820px;margin-bottom:14px;">{NR} rounds of the fall, from two reports. What would grade every rule: a shot-by-shot file of each round with the club for every shot, his stock yardage for each club, and the hole lengths and pin positions.</p>
+    <p style="font-size:17px;line-height:1.5;color:var(--g200);max-width:820px;margin-bottom:14px;">{NR} rounds of the fall, from two reports. Clubs are read from a bag 10% below the tour average. What would grade every rule: each shot’s distance and lie in order, his own yardage for each club, and the hole lengths and pin positions.</p>
   </div>
   <div style="position:relative;padding:0 64px 44px;"><div class="kick" style="color:var(--g300);">Every number ends with a choice</div></div>
 </section>''')
@@ -287,13 +299,14 @@ def f_(nm, col, t, p): return f'<div class="f"><span class="nm" style="color:{co
 def a_(n, t, p, r): return f'<div class="a"><span class="n">{n}</span><div><div class="t">{t}</div><p>{p}</p><div class="r">{r}</div></div></div>'
 found = (f_(pc(DRIVE['fw']), 'var(--g600)', 'Fairways hit.', f"The tour {pc(DRIVE['fw_t'])}; {round(DRIVE['dist'])} yards a drive.")
          + f_(f'{DBLN}', 'var(--bogT)', f'Doubles or worse in {NR} rounds.', f"{ev(GOAT[4][1]).capitalize()}; the tour {ev(GOAT[4][2])}.")
-         + f_(pc(ARG['save']), 'var(--bogT)', 'Up and down.', f"The tour {pc(ARG['save_t'])}; {shots(-SG['Around the green'][1])} a round in tournaments.")
+         + f_(f'{WMISS}', 'var(--bogT)', 'Wedges off the green inside 100 yards.', f"{WON} of {WN} on in {NC} rounds; from the rough {WEDGE[1][1]} of {WEDGE[1][2]}. The rule is every one.")
          + f_(f'{MISS6}', 'var(--bogT)', f'Putts missed from 6 ft and in.', f"{IN6[0]} of {IN6[1]} in {NC} rounds; from 6–8 ft {pc(MAKE[2][1])}, the tour {pc(MAKE[2][2])}.")
          + f_(f'+{EVP[3][4]}', 'var(--g600)', 'His last event.', f"From +{EVP[0][4]} at the first: better at every event."))
-work = (a_(1, 'Two clubs at a hazard.', 'The one that clears it by 15, the one that stops 15 short.', 'Non-negotiable 4 · Carry by 15, or lay back by 15')
-        + a_(2, 'Every putt from 6 feet.', 'Holed. The Clock ends every session.', 'House rule 1 · Inside 6 feet is sacred')
-        + a_(3, 'Take the bogey before the double.', 'From a bad spot, back to the short grass; the chip on the green first.', 'House rule 5')
-        + a_(4, 'The birdie putt.', 'The 6–8, 9–10 and 11–15 ft putts; the iron from 150–200 and 200+ yards.', 'House rule 7 · Birdie conversion'))
+work = (a_(1, 'Every wedge on the green.', 'The middle of the green, not the flag; the chip on the green first.', 'Non-negotiable 2 · Wedges always find the green')
+        + a_(2, 'Two clubs at a hazard.', 'The one that clears it by 15, the one that stops 15 short.', 'Non-negotiable 4 · Carry by 15, or lay back by 15')
+        + a_(3, 'Every putt from 6 feet.', 'Holed. The Clock ends every session.', 'House rule 1 · Inside 6 feet is sacred')
+        + a_(4, 'Take the bogey before the double.', 'From a bad spot, back to the short grass; the chip on the green first.', 'House rule 5')
+        + a_(5, 'The birdie putt.', 'The 6–8, 9–10 and 11–15 ft putts; the iron from 150–200 and 200+ yards.', 'House rule 7 · Birdie conversion'))
 gp = f'''<section data-label="The Game Plan" data-screen-label="15" class="gp" style="background:var(--paper);color:var(--ink9);">
   <div style="position:absolute;inset:0;padding:30px 40px 22px;display:flex;flex-direction:column;">
     <div style="display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1px solid var(--bs);padding-bottom:12px;margin-bottom:12px;">
@@ -312,7 +325,7 @@ gp = f'''<section data-label="The Game Plan" data-screen-label="15" class="gp" s
         </div>
         <div style="display:flex;gap:12px;">
           <div class="card" style="flex:1;padding:10px 13px;"><div class="kick" style="color:var(--g700);font-size:8.6px;margin-bottom:5px;">What he already has</div><p style="font-size:11px;line-height:1.42;color:var(--ink7);">The driver, the 100–150 yard iron, putts inside 5 feet and the par 5s: leave alone.</p></div>
-          <div class="card" style="flex:1;padding:10px 13px;"><div class="kick" style="color:var(--g700);font-size:8.6px;margin-bottom:5px;">What would sharpen it</div><p style="font-size:11px;line-height:1.42;color:var(--ink7);">A shot-by-shot file with clubs and his yardages: non-negotiables 1, 2, 3 and 5 and house rules 2, 8, 9 and 10.</p></div>
+          <div class="card" style="flex:1;padding:10px 13px;"><div class="kick" style="color:var(--g700);font-size:8.6px;margin-bottom:5px;">What would sharpen it</div><p style="font-size:11px;line-height:1.42;color:var(--ink7);">Each shot’s distance and lie, and his own yardages for the bag: non-negotiables 1, 3 and 5 and house rules 2, 8, 9 and 10.</p></div>
         </div>
       </div>
     </div>

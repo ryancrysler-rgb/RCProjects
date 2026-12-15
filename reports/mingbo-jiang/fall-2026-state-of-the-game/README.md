@@ -8,3 +8,9 @@ are readings; non-negotiables 1, 2, 3, 5 and house rules 2, 8, 9, 10 need a shot
 Rebuild: `python3 src/build_mingbo.py` (OUT= to set the path) → race.js runs at the end → `node src/fit.js <html> <pdf> <pngdir>` →
 Handcraft Gate (`reports/rickie-fowler/2026-state-of-the-game/src/gate.js <html>`). Result 15 Dec: fit 15/15 clean; Gate blocks left
 = the game bank's verbatim gate words and the rule's own 6-ft measure.
+
+15 Dec, v2 (owner: "Let's go with club yardages that are 10% below tour average so pitching wedge should be about 140" ·
+"this system doesn't have shot by shot with each club"): clubs read from a bag at the TrackMan tour-average carry less 10%, an
+ESTIMATE (Driver 254 … 9i 137, PW 128). Non-negotiable 2 now GRADED: not kept, 13 of 20 on the green from inside 100 yards
+(the only greens the reports print inside the PW); it leads the order of work. Non-negotiable 1 still not measured (every tee
+shot reads as a driver: all-drives distance = driver distance). The owner's "about 140" PW grades the same: the bands break at 100/125.
