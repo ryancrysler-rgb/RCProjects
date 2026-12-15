@@ -29,10 +29,10 @@ h1{{font:400 64px/.92 Anton;text-transform:uppercase;margin:8px 0 0}}h1 span{{co
 .stats .v{{font:400 40px/1 Anton;color:#253746}}.stats .l{{margin-top:6px;font:700 11px/1.3 B;letter-spacing:.16em;text-transform:uppercase;color:#5A6B7A}}
 h2{{font:400 28px/1 Anton;text-transform:uppercase;margin:0.42in 0 12px;color:#253746}}h2 span{{color:#E04E39}}
 .wk{{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}}
-.wk>div{{border:1.5px solid #D5DCE2;border-radius:4px;padding:14px 12px;min-height:1.35in;font-size:15px;line-height:1.35;color:#33475A}}
+.wk>div{{border:1.5px solid #D5DCE2;border-radius:4px;padding:14px 12px;min-height:1.15in;font-size:15px;line-height:1.35;color:#33475A}}
 .wk div b{{display:block;font:400 22px/1 Anton;text-transform:uppercase;color:#253746;margin-bottom:6px}}
 .wk .hi{{background:#253746;border-color:#253746;color:#C9D2DA}}.wk .hi b{{color:#E04E39}}.wk .hi i{{font-style:normal;color:#fff}}
-.notes{{margin-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:10px}}
+.notes{{margin-top:14px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}}
 .notes>div{{background:#F2F4F6;border-left:4px solid #253746;padding:13px 14px;font-size:15px;line-height:1.35;color:#33475A;border-radius:0 4px 4px 0}}
 .lab{{font:700 11px/1 B;letter-spacing:.2em;text-transform:uppercase;color:#C9432F;display:block;margin-bottom:5px}}
 .ct{{margin-top:auto;border-top:2px solid #E6EAEE;padding-top:12px;display:flex;justify-content:space-between;align-items:flex-end;font-size:14px;line-height:1.35;color:#33475A}}
@@ -68,7 +68,8 @@ ALUMNI = dict(
           ('Thursday', 'Practice', ''),
           ('Friday', 'Practice', '')],
     notes=[('Rounds with members', 'Ideally, rounds are played with Floridian members whenever possible.'),
-           ('Limited places', 'The Alumni group is limited to 4 players, so every session stays small and competitive.')],
+           ('Limited places', 'The Alumni group is limited to 4 players, so every session stays small and competitive.'),
+           ('Digital community included', 'Membership includes the TeamFLO digital community on TeamCH3.')],
     cta='Reserve your place before Opening Day.',
     footer='Alumni programme',
 )
