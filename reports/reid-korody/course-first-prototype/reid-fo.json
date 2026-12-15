@@ -1,1 +1,146 @@
-{"name": "Reid Korody", "source": "14 shot files on file (report_inputs), medians of total yards; 3W not in his shots: his Eagle Trace plan (260, 265 on H5)", "clubs": [{"name": "Driver", "total": 288, "fw": 69, "tee": true, "deck": false, "src": "shots (140)"}, {"name": "2W", "total": 270, "fw": 73, "tee": true, "src": "shots (15)"}, {"name": "3W", "total": 260, "fw": null, "tee": true, "src": "his plan (not in his shots)"}, {"name": "5W", "total": 230, "fw": 85, "tee": true, "src": "shots (13)"}, {"name": "4i", "total": 223, "fw": 84, "tee": true, "src": "shots (19 off the tee)"}, {"name": "4 Iron", "total": 201, "src": "shots (3 approaches)"}, {"name": "5 Iron", "total": 193, "src": "shots (13)"}, {"name": "6 Iron", "total": 187, "src": "shots (9)"}, {"name": "7 Iron", "total": 174, "src": "shots (13)"}, {"name": "8 Iron", "total": 164, "src": "shots (12)"}, {"name": "9 Iron", "total": 146, "src": "shots (4)"}, {"name": "PW", "total": 136, "src": "shots (6)"}], "perHole": {}, "bands": [{"lo": 0, "hi": 39, "band": "under 40", "gir": 78}, {"lo": 40, "hi": 74, "band": "40\u201374", "gir": 89}, {"lo": 75, "hi": 100, "band": "75\u2013100", "gir": 100}, {"lo": 101, "hi": 120, "band": "101\u2013120", "gir": 86}, {"lo": 121, "hi": 140, "band": "121\u2013140", "gir": 69}, {"lo": 141, "hi": 160, "band": "141\u2013160", "gir": 60}, {"lo": 161, "hi": 180, "band": "161\u2013180", "gir": 53}, {"lo": 181, "hi": 200, "band": "181\u2013200", "gir": 58}, {"lo": 201, "hi": 220, "band": "201\u2013220", "gir": 31}, {"lo": 221, "hi": 999, "band": "220+", "gir": 50}]}
+{
+ "name": "Reid Korody",
+ "source": "14 shot files on file (report_inputs), medians of total yards; 3W not in his shots: his Eagle Trace plan (260, 265 on H5); CARRY (owner 2026-12-15, for testing): Driver 290, 2W 275, 5W 260 \u2014 total = his shot median, or the carry where the carry is longer",
+ "clubs": [
+  {
+   "name": "Driver",
+   "total": 290,
+   "fw": 69,
+   "tee": true,
+   "deck": false,
+   "src": "shots (140)",
+   "carry": 290,
+   "totalNote": "shots median 288; carry 290 is longer, so total = carry"
+  },
+  {
+   "name": "2W",
+   "total": 275,
+   "fw": 73,
+   "tee": true,
+   "src": "shots (15)",
+   "carry": 275,
+   "totalNote": "shots median 270; carry 275 is longer, so total = carry"
+  },
+  {
+   "name": "3W",
+   "total": 260,
+   "fw": null,
+   "tee": true,
+   "src": "his plan (not in his shots)"
+  },
+  {
+   "name": "5W",
+   "total": 260,
+   "fw": 85,
+   "tee": true,
+   "src": "shots (13)",
+   "carry": 260,
+   "totalNote": "shots median 230; carry 260 is longer, so total = carry"
+  },
+  {
+   "name": "4i",
+   "total": 223,
+   "fw": 84,
+   "tee": true,
+   "src": "shots (19 off the tee)"
+  },
+  {
+   "name": "4 Iron",
+   "total": 201,
+   "src": "shots (3 approaches)"
+  },
+  {
+   "name": "5 Iron",
+   "total": 193,
+   "src": "shots (13)"
+  },
+  {
+   "name": "6 Iron",
+   "total": 187,
+   "src": "shots (9)"
+  },
+  {
+   "name": "7 Iron",
+   "total": 174,
+   "src": "shots (13)"
+  },
+  {
+   "name": "8 Iron",
+   "total": 164,
+   "src": "shots (12)"
+  },
+  {
+   "name": "9 Iron",
+   "total": 146,
+   "src": "shots (4)"
+  },
+  {
+   "name": "PW",
+   "total": 136,
+   "src": "shots (6)"
+  }
+ ],
+ "perHole": {},
+ "bands": [
+  {
+   "lo": 0,
+   "hi": 39,
+   "band": "under 40",
+   "gir": 78
+  },
+  {
+   "lo": 40,
+   "hi": 74,
+   "band": "40\u201374",
+   "gir": 89
+  },
+  {
+   "lo": 75,
+   "hi": 100,
+   "band": "75\u2013100",
+   "gir": 100
+  },
+  {
+   "lo": 101,
+   "hi": 120,
+   "band": "101\u2013120",
+   "gir": 86
+  },
+  {
+   "lo": 121,
+   "hi": 140,
+   "band": "121\u2013140",
+   "gir": 69
+  },
+  {
+   "lo": 141,
+   "hi": 160,
+   "band": "141\u2013160",
+   "gir": 60
+  },
+  {
+   "lo": 161,
+   "hi": 180,
+   "band": "161\u2013180",
+   "gir": 53
+  },
+  {
+   "lo": 181,
+   "hi": 200,
+   "band": "181\u2013200",
+   "gir": 58
+  },
+  {
+   "lo": 201,
+   "hi": 220,
+   "band": "201\u2013220",
+   "gir": 31
+  },
+  {
+   "lo": 221,
+   "hi": 999,
+   "band": "220+",
+   "gir": 50
+  }
+ ]
+}

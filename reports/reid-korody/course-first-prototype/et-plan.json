@@ -1,7 +1,7 @@
 {
  "deck": {
   "club": "2W",
-  "yards": 270,
+  "yards": 275,
   "source": "bag"
  },
  "holes": [
@@ -12,20 +12,22 @@
    "why": [
     "86% greens from 101–120"
    ],
-   "play": "Driver → 110",
+   "play": "Driver → 108",
    "gir": 86,
    "tee": {
     "club": "Driver",
-    "T": 288,
+    "T": 290,
     "src": "shots (140)",
     "fw": 69,
-    "leave": 110,
+    "leave": 108,
     "gir": 86,
     "dead": false,
     "flirt": [],
-    "carried": []
+    "carried": [],
+    "onTotals": false,
+    "carry": 290
    },
-   "alt": "2W → 128 (69%)"
+   "alt": "2W → 123 (69%)"
   },
   {
    "n": 2,
@@ -33,16 +35,16 @@
    "yards": 434,
    "why": [
     "60% greens from 141–160",
-    "carries across water 91–99 by 15 on total yards — check his carry"
+    "carries across water 91–99 by 15 (carry 290)"
    ],
-   "play": "Driver → 146",
+   "play": "Driver → 144",
    "gir": 60,
    "tee": {
     "club": "Driver",
-    "T": 288,
+    "T": 290,
     "src": "shots (140)",
     "fw": 69,
-    "leave": 146,
+    "leave": 144,
     "gir": 60,
     "dead": false,
     "flirt": [],
@@ -53,9 +55,11 @@
       "reach": 91,
       "carry": 99
      }
-    ]
+    ],
+    "onTotals": false,
+    "carry": 290
    },
-   "alt": "2W → 164 (53%)"
+   "alt": "2W → 159 (60%)"
   },
   {
    "n": 3,
@@ -74,77 +78,13 @@
    "yards": 371,
    "why": [
     "100% greens from 75–100",
-    "carries across water 90–138 by 15 on total yards — check his carry"
-   ],
-   "play": "Driver → 83",
-   "gir": 100,
-   "tee": {
-    "club": "Driver",
-    "T": 288,
-    "src": "shots (140)",
-    "fw": 69,
-    "leave": 83,
-    "gir": 100,
-    "dead": false,
-    "flirt": [],
-    "carried": [
-     {
-      "kind": "water",
-      "side": "C",
-      "reach": 90,
-      "carry": 138
-     }
-    ]
-   },
-   "alt": "2W → 101 (86%)"
-  },
-  {
-   "n": 5,
-   "par": 5,
-   "yards": 518,
-   "why": [
-    "the go % is his 220+ band: 2 of 4, a reading",
-    "the go clears both tests: 50% greens from there, and your 2W reaches, so a miss finishes around the green",
-    "tee shot carries across water 103–177 by 15 on total yards — check his carry"
-   ],
-   "tee": {
-    "club": "Driver",
-    "T": 288,
-    "src": "shots (140)",
-    "fw": 69,
-    "leave": 230,
-    "gir": null,
-    "dead": false,
-    "flirt": [],
-    "carried": [
-     {
-      "kind": "water",
-      "side": "C",
-      "reach": 103,
-      "carry": 177
-     }
-    ]
-   },
-   "goLeave": 230,
-   "goGir": 50,
-   "lay": 115,
-   "play": "Driver → go from 230",
-   "gir": 50,
-   "alt": "lay up to 115 (86%)"
-  },
-  {
-   "n": 6,
-   "par": 4,
-   "yards": 369,
-   "why": [
-    "100% greens from 75–100",
-    "carries across water 75–149 by 15 on total yards — check his carry"
+    "carries across water 90–138 by 15 (carry 290)"
    ],
    "play": "Driver → 81",
    "gir": 100,
    "tee": {
     "club": "Driver",
-    "T": 288,
+    "T": 290,
     "src": "shots (140)",
     "fw": 69,
     "leave": 81,
@@ -155,12 +95,82 @@
      {
       "kind": "water",
       "side": "C",
+      "reach": 90,
+      "carry": 138
+     }
+    ],
+    "onTotals": false,
+    "carry": 290
+   },
+   "alt": "2W → 96 (100%)"
+  },
+  {
+   "n": 5,
+   "par": 5,
+   "yards": 518,
+   "why": [
+    "the go % is his 220+ band: 2 of 4, a reading",
+    "the go clears both tests: 50% greens from there, and your 2W reaches, so a miss finishes around the green",
+    "tee shot carries across water 103–177 by 15 (carry 290)"
+   ],
+   "tee": {
+    "club": "Driver",
+    "T": 290,
+    "src": "shots (140)",
+    "fw": 69,
+    "leave": 228,
+    "gir": null,
+    "dead": false,
+    "flirt": [],
+    "carried": [
+     {
+      "kind": "water",
+      "side": "C",
+      "reach": 103,
+      "carry": 177
+     }
+    ],
+    "onTotals": false,
+    "carry": 290
+   },
+   "goLeave": 228,
+   "goGir": 50,
+   "lay": 115,
+   "play": "Driver → go from 228",
+   "gir": 50,
+   "alt": "lay up to 115 (86%)"
+  },
+  {
+   "n": 6,
+   "par": 4,
+   "yards": 369,
+   "why": [
+    "100% greens from 75–100",
+    "carries across water 75–149 by 15 (carry 290)"
+   ],
+   "play": "Driver → 79",
+   "gir": 100,
+   "tee": {
+    "club": "Driver",
+    "T": 290,
+    "src": "shots (140)",
+    "fw": 69,
+    "leave": 79,
+    "gir": 100,
+    "dead": false,
+    "flirt": [],
+    "carried": [
+     {
+      "kind": "water",
+      "side": "C",
       "reach": 75,
       "carry": 149
      }
-    ]
+    ],
+    "onTotals": false,
+    "carry": 290
    },
-   "alt": "2W → 99 (100%)"
+   "alt": "2W → 94 (100%)"
   },
   {
    "n": 7,
@@ -182,20 +192,22 @@
     "the go clears both tests: 50% greens from there, and your 2W reaches, so a miss finishes around the green"
    ],
    "tee": {
-    "club": "Driver",
-    "T": 288,
-    "src": "shots (140)",
-    "fw": 69,
-    "leave": 254,
+    "club": "2W",
+    "T": 275,
+    "src": "shots (15)",
+    "fw": 73,
+    "leave": 267,
     "gir": null,
     "dead": false,
     "flirt": [],
-    "carried": []
+    "carried": [],
+    "onTotals": false,
+    "carry": 275
    },
-   "goLeave": 254,
+   "goLeave": 267,
    "goGir": 50,
    "lay": 110,
-   "play": "Driver → go from 254",
+   "play": "2W → go from 267",
    "gir": 50,
    "alt": "lay up to 110 (86%)"
   },
@@ -206,20 +218,22 @@
    "why": [
     "53% greens from 161–180"
    ],
-   "play": "Driver → 172",
+   "play": "Driver → 170",
    "gir": 53,
    "tee": {
     "club": "Driver",
-    "T": 288,
+    "T": 290,
     "src": "shots (140)",
     "fw": 69,
-    "leave": 172,
+    "leave": 170,
     "gir": 53,
     "dead": false,
     "flirt": [],
-    "carried": []
+    "carried": [],
+    "onTotals": false,
+    "carry": 290
    },
-   "alt": "2W → 190 (58%)"
+   "alt": "2W → 185 (58%)"
   },
   {
    "n": 10,
@@ -231,19 +245,21 @@
    ],
    "tee": {
     "club": "Driver",
-    "T": 288,
+    "T": 290,
     "src": "shots (140)",
     "fw": 69,
-    "leave": 237,
+    "leave": 235,
     "gir": null,
     "dead": false,
     "flirt": [],
-    "carried": []
+    "carried": [],
+    "onTotals": false,
+    "carry": 290
    },
-   "goLeave": 237,
+   "goLeave": 235,
    "goGir": 50,
    "lay": 110,
-   "play": "Driver → go from 237",
+   "play": "Driver → go from 235",
    "gir": 50,
    "alt": "lay up to 110 (86%)"
   },
@@ -264,38 +280,40 @@
    "why": [
     "100% greens from 75–100"
    ],
-   "play": "Driver → 100",
+   "play": "Driver → 98",
    "gir": 100,
    "tee": {
     "club": "Driver",
-    "T": 288,
+    "T": 290,
     "src": "shots (140)",
     "fw": 69,
-    "leave": 100,
+    "leave": 98,
     "gir": 100,
     "dead": false,
     "flirt": [],
-    "carried": []
+    "carried": [],
+    "onTotals": false,
+    "carry": 290
    },
-   "alt": "2W → 118 (86%)"
+   "alt": "2W → 113 (86%)"
   },
   {
    "n": 13,
    "par": 4,
    "yards": 450,
    "why": [
-    "53% greens from 161–180",
-    "carries across water 74–214 by 15 on total yards — check his carry"
+    "60% greens from 141–160",
+    "carries across water 74–214 by 15 (carry 290)"
    ],
-   "play": "Driver → 162",
-   "gir": 53,
+   "play": "Driver → 160",
+   "gir": 60,
    "tee": {
     "club": "Driver",
-    "T": 288,
+    "T": 290,
     "src": "shots (140)",
     "fw": 69,
-    "leave": 162,
-    "gir": 53,
+    "leave": 160,
+    "gir": 60,
     "dead": false,
     "flirt": [],
     "carried": [
@@ -305,9 +323,11 @@
       "reach": 74,
       "carry": 214
      }
-    ]
+    ],
+    "onTotals": false,
+    "carry": 290
    },
-   "alt": "2W → 180 (53%)"
+   "alt": "2W → 175 (53%)"
   },
   {
    "n": 14,
@@ -315,16 +335,16 @@
    "yards": 377,
    "why": [
     "100% greens from 75–100",
-    "carries across water 46–74 by 15 on total yards — check his carry"
+    "carries across water 46–74 by 15 (carry 290)"
    ],
-   "play": "Driver → 89",
+   "play": "Driver → 87",
    "gir": 100,
    "tee": {
     "club": "Driver",
-    "T": 288,
+    "T": 290,
     "src": "shots (140)",
     "fw": 69,
-    "leave": 89,
+    "leave": 87,
     "gir": 100,
     "dead": false,
     "flirt": [],
@@ -335,9 +355,11 @@
       "reach": 46,
       "carry": 74
      }
-    ]
+    ],
+    "onTotals": false,
+    "carry": 290
    },
-   "alt": "2W → 107 (86%)"
+   "alt": "2W → 102 (86%)"
   },
   {
    "n": 15,
@@ -346,14 +368,14 @@
    "why": [
     "the go % is his 220+ band: 2 of 4, a reading",
     "the go clears both tests: 50% greens from there, and your 2W reaches, so a miss finishes around the green",
-    "tee shot carries across water 49–153 by 15 on total yards — check his carry"
+    "tee shot carries across water 49–153 by 15 (carry 290)"
    ],
    "tee": {
     "club": "Driver",
-    "T": 288,
+    "T": 290,
     "src": "shots (140)",
     "fw": 69,
-    "leave": 255,
+    "leave": 253,
     "gir": null,
     "dead": false,
     "flirt": [],
@@ -364,12 +386,14 @@
       "reach": 49,
       "carry": 153
      }
-    ]
+    ],
+    "onTotals": false,
+    "carry": 290
    },
-   "goLeave": 255,
+   "goLeave": 253,
    "goGir": 50,
    "lay": 110,
-   "play": "Driver → go from 255",
+   "play": "Driver → go from 253",
    "gir": 50,
    "alt": "lay up to 110 (86%)"
   },
@@ -380,20 +404,22 @@
    "why": [
     "86% greens from 101–120"
    ],
-   "play": "Driver → 116",
+   "play": "Driver → 114",
    "gir": 86,
    "tee": {
     "club": "Driver",
-    "T": 288,
+    "T": 290,
     "src": "shots (140)",
     "fw": 69,
-    "leave": 116,
+    "leave": 114,
     "gir": 86,
     "dead": false,
     "flirt": [],
-    "carried": []
+    "carried": [],
+    "onTotals": false,
+    "carry": 290
    },
-   "alt": "2W → 134 (69%)"
+   "alt": "2W → 129 (69%)"
   },
   {
    "n": 17,
@@ -413,20 +439,22 @@
    "why": [
     "58% greens from 181–200"
    ],
-   "play": "Driver → 184",
+   "play": "Driver → 182",
    "gir": 58,
    "tee": {
     "club": "Driver",
-    "T": 288,
+    "T": 290,
     "src": "shots (140)",
     "fw": 69,
-    "leave": 184,
+    "leave": 182,
     "gir": 58,
     "dead": false,
     "flirt": [],
-    "carried": []
+    "carried": [],
+    "onTotals": false,
+    "carry": 290
    },
-   "alt": "2W → 202 (31%)"
+   "alt": "2W → 197 (58%)"
   }
  ]
 }

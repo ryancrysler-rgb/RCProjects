@@ -18,22 +18,26 @@ const mgir = (y) => { const b = mono.find(x => y >= x.lo && y <= x.hi); return b
 const dead = (y) => y >= 40 && y <= 74;
 const deck = P5.deckClub({ clubs: me.clubs.filter(c => c.deck !== false).map(c => ({ name: c.name, total: c.total })) });
 
-function nn4(h, T) {      // hazards a landing at T flirts with; and those it carries (on totals)
-  const flirt = [], carried = [];
+/* NN4 with CARRY where the player gave one (owner 2026-12-15, for testing: Driver 290, 2W 275, 5W 260 carry):
+   clean = the ball finishes 15+ short of the hazard (total ≤ reach − 15) OR it carries 15+ past it (carry ≥ hazard carry + 15).
+   No carry on file: the total stands in, marked "on totals". */
+function nn4(h, T, C) {
+  const flirt = [], carried = [], c = C || T;
   for (const z of h.hazards) {
-    if (T > z.reach - 15 && T < z.carry + 15) flirt.push(z);
-    else if (T >= z.carry + 15 && z.side === 'C') carried.push(z);
+    if (T <= z.reach - 15) continue;
+    if (c >= z.carry + 15) { if (z.side === 'C') carried.push(z); continue; }
+    flirt.push(z);
   }
-  return { flirt, carried };
+  return { flirt, carried, onTotals: !C };
 }
 const zs = (z) => `${z.side === 'C' ? 'across' : z.side} ${z.kind} ${z.reach}–${z.carry}`;
 function teeOptions(h, n, par) {
   return me.clubs.filter(c => c.tee).map(c => {
     const T = (me.perHole[n] && me.perHole[n][c.name]) || c.total;
     const leave = Math.max(0, h.yards - T);
-    const m = nn4(h, T);
+    const m = nn4(h, T, c.carry);
     return { club: c.name, T, src: (me.perHole[n] && me.perHole[n][c.name]) ? 'his plan, this hole' : c.src, fw: c.fw, leave,
-      gir: par === 4 ? gir(leave) : null, dead: par === 4 && dead(leave), flirt: m.flirt, carried: m.carried };
+      gir: par === 4 ? gir(leave) : null, dead: par === 4 && dead(leave), flirt: m.flirt, carried: m.carried, onTotals: m.onTotals, carry: c.carry };
   });
 }
 const out = [];
@@ -58,7 +62,7 @@ for (const [n, h] of Object.entries(course.holes)) {
       r.play = `${pick.club} → ${pick.leave}`; r.gir = pick.gir; r.tee = pick;
       r.why.push(`${pick.gir}% greens from ${band(pick.leave).band}`);
       if (pick !== drv) r.why.push(`Driver ${drv.dead ? 'leaves ' + drv.leave + ' (dead zone)' : drv.flirt.length ? 'flirts with the ' + drv.flirt.map(zs).join(', ') : 'is not better'}; ${pick.club} finds ${pick.fw}% fairways vs ${drv.fw}%`);
-      if (pick.carried.length) r.why.push('carries ' + pick.carried.map(zs).join(', ') + ' by 15 on total yards — check his carry');
+      if (pick.carried.length) r.why.push(`carries ${pick.carried.map(zs).join(', ')} by 15` + (pick.onTotals ? ' on total yards — no carry on file' : ` (carry ${pick.carry})`));
       const alt = ok.filter(o => o !== pick).sort((a, b) => (mgir(b.leave) - mgir(a.leave)) || (a.leave - b.leave))[0];
       if (alt) r.alt = `${alt.club} → ${alt.leave} (${alt.gir}%)`;
     } else {
@@ -73,7 +77,7 @@ for (const [n, h] of Object.entries(course.holes)) {
     // the lay-up: his 101–120 band, the first clean spot from 110 outward, else 75–100
     let lay = null;
     for (const L of [110, 105, 115, 101, 120, 100, 95, 90, 85, 80, 75]) {
-      if (!nn4(h, h.yards - L).flirt.length) { lay = L; break; }
+      if (!nn4(h, h.yards - L, null).flirt.length) { lay = L; break; }
     }
     r.tee = tee; r.goLeave = goLeave; r.goGir = goGir; r.lay = lay;
     const layTxt = lay ? `lay up to ${lay} (${gir(lay)}%)` : 'no clean lay-up spot — coach call';
@@ -83,7 +87,7 @@ for (const [n, h] of Object.entries(course.holes)) {
     if (band(goLeave) && /220/.test(band(goLeave).band)) r.why.push('the go % is his 220+ band: 2 of 4, a reading');
     r.why.push(a.plan ? 'the go clears both tests: ' + P5.why(a, goGir) : a.viable ? 'the go clears one test (' + P5.why(a, goGir) + '), so the lay-up leads' : 'the go clears neither test');
     if (tee.flirt.length) r.flag = 'tee shot flirts with ' + tee.flirt.map(zs).join(', ');
-    if (tee.carried.length) r.why.push('tee shot carries ' + tee.carried.map(zs).join(', ') + ' by 15 on total yards — check his carry');
+    if (tee.carried.length) r.why.push(`tee shot carries ${tee.carried.map(zs).join(', ')} by 15` + (tee.onTotals ? ' on total yards — no carry on file' : ` (carry ${tee.carry})`));
   }
   if (r.tee && r.tee.src && !/shots/.test(r.tee.src)) r.why.push(`${r.tee.club} ${r.tee.T} from ${r.tee.src}`);
   out.push(r);

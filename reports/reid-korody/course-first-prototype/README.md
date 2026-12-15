@@ -12,3 +12,8 @@ the builder, house rules, and the players data" · "Prototype for Reid" · "rely
 Rebuild: `python3 -I geo.py …` (see its docstring) then `node plan.js $PWD/et.json $PWD/reid.json > et-plan.json`, compare.py, pdf.js.
 Findings: totals-not-carry makes NN4 blunt (Forest Oaks 1/2 lay back to 5W → 201 for a bunker 279–283); Eagle Trace has no
 bunkers mapped; the par-5 go rests on his 220+ band (2 of 4, a reading).
+
+## v2 (2026-12-15) — with his carries
+Owner: "for testing purposes...Reid carries driver 290. 2w 275, 5W 260" · "rebuild plan based on that concept".
+NN4 now reads CARRY: clean = finishes 15+ short of the hazard (total ≤ reach − 15) or carries 15+ past it (carry ≥ hazard
+carry + 15); a club with no carry (3W, 4i) uses its total, marked. Total = his shot median, or the carry where longer.
