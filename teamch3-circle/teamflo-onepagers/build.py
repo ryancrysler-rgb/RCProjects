@@ -4,6 +4,8 @@ e = html.escape
 A = '../teamflo-games/assets'
 B = '../brand'
 
+DATA = ('Clippd + RC Greenlight', 'Your rounds tracked in Clippd and turned into a plan with RC Greenlight.')
+
 FEATURES = [
     ('TeamFLO Basecamp', 'The TeamFLO feed with Ryan and the coaches, and the daily 2027 season sessions from Opening Day.'),
     ('Global Basecamp', "Claude's new sessions, range work and updates from tour, shared with CH3 Dubai and CH3 Thailand."),
@@ -25,7 +27,7 @@ body{{margin:0;font-family:B;font-weight:600;color:#253746;-webkit-print-color-a
 .hd .m{{height:46px}}.hd .f{{height:34px}}
 .in{{flex:1;padding:0.26in 0.55in 0.16in;display:flex;flex-direction:column;min-height:0}}
 .top{{display:grid;grid-template-columns:2.55in 1fr;gap:0.32in}}
-.ph{{height:2.85in;border-radius:4px;background:url("{B}/TeamFLO fairway.jpg") center 60%/cover;position:relative}}
+.ph{{height:2.6in;border-radius:4px;background:url("{B}/TeamFLO fairway.jpg") center 60%/cover;position:relative}}
 .ph span{{position:absolute;left:0;bottom:0;right:0;padding:8px 10px;background:linear-gradient(transparent,rgba(37,55,70,.9));color:#fff;font:700 10.5px/1.2 B;letter-spacing:.2em;text-transform:uppercase;border-radius:0 0 4px 4px}}
 .eb{{font:700 13px/1.2 B;letter-spacing:.2em;color:#C9432F;text-transform:uppercase}}
 h1{{font:400 58px/.92 Anton;text-transform:uppercase;margin:8px 0 0}}h1 span{{color:#E04E39}}
@@ -38,10 +40,10 @@ h1{{font:400 58px/.92 Anton;text-transform:uppercase;margin:8px 0 0}}h1 span{{co
 .stats .v{{font:400 34px/1 Anton;color:#253746}}.stats .l{{margin-top:6px;font:700 11px/1.3 B;letter-spacing:.16em;text-transform:uppercase;color:#5A6B7A}}
 h2{{font:400 28px/1 Anton;text-transform:uppercase;margin:0.2in 0 8px;color:#253746}}h2 span{{color:#E04E39}}
 .wk{{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}}
-.wk>div{{border:1.5px solid #D5DCE2;border-radius:4px;padding:11px 12px;min-height:0.6in;font-size:15px;line-height:1.35;color:#33475A}}
+.wk>div{{border:1.5px solid #D5DCE2;border-radius:4px;padding:11px 12px;min-height:0.5in;font-size:15px;line-height:1.35;color:#33475A}}
 .wk div b{{display:block;font:400 22px/1 Anton;text-transform:uppercase;color:#253746;margin-bottom:6px}}
 .wk .hi{{background:#253746;border-color:#253746;color:#C9D2DA}}.wk .hi b{{color:#E04E39}}.wk .hi i{{font-style:normal;color:#fff}}
-.notes{{margin-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:10px}}
+.notes{{margin-top:12px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}}
 .notes>div{{background:#F2F4F6;border-left:4px solid #253746;padding:9px 13px;font-size:14px;line-height:1.35;color:#33475A;border-radius:0 4px 4px 0}}
 .lab{{font:700 11px/1 B;letter-spacing:.2em;text-transform:uppercase;color:#C9432F;display:block;margin-bottom:5px}}
 .dc{{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}}
@@ -54,7 +56,7 @@ h2{{font:400 28px/1 Anton;text-transform:uppercase;margin:0.2in 0 8px;color:#253
     stats = ''.join(f'<div><div class="v">{e(v)}</div><div class="l">{e(l)}</div></div>' for v, l in p['stats'])
     wk = ''.join(f'<div class="{c}"><b>{e(d)}</b>{t}</div>' for d, t, c in p['week'])
     dc = ''.join(f'<div><b>{e(h)}</b>{e(t)}</div>' for h, t in FEATURES)
-    notes = ''.join(f'<div><span class="lab">{e(h)}</span>{e(t)}</div>' for h, t in p['notes'])
+    notes = ''.join(f'<div><span class="lab">{e(h)}</span>{e(t)}</div>' for h, t in p['notes'] + [DATA])
     return f'''<!doctype html><html><head><meta charset="utf-8"><style>{css}</style></head><body><div class="pg">
 <div class="hd"><img class="m" src="{A}/mark.png"><img class="f" src="{A}/flor-white.png"></div>
 <div class="in">
@@ -81,8 +83,8 @@ ALUMNI = dict(
           ('Wednesday', '<i>TeamFLO Challenge Day</i><br>10am–12pm', 'hi'),
           ('Thursday', 'Practice', ''),
           ('Friday', 'Practice', '')],
-    notes=[('Rounds with members', 'Ideally, rounds are played with Floridian members whenever possible.'),
-           ('Limited places', 'The Alumni group is limited to 4 players, so every session stays small and competitive.')],
+    notes=[('Rounds with members', 'Ideally, rounds are played with Floridian members when possible.'),
+           ('Limited places', 'The Alumni group is limited to 4 players, so every session stays small.')],
     cta='Reserve your place before Opening Day.',
     footer='Alumni programme',
 )
@@ -98,8 +100,8 @@ ELITE = dict(
           ('Wednesday', '<i>TeamFLO Challenge Day</i><br>10am–12pm', 'hi'),
           ('Thursday', 'Scripted practice', ''),
           ('Friday', '<i>Round Defense</i><br>Scripted practice', 'hi')],
-    notes=[('CH3 Elite Team · Dubai', 'Interaction with the CH3 Elite Team in Dubai, 30+ players.'),
-           ('CH3 Elite Team · Thailand', 'Interaction with the CH3 Elite Team in Thailand, 13+ players.')],
+    notes=[('CH3 Elite Team · Dubai', 'Interaction with the CH3 Elite Team in Dubai: 30+ players.'),
+           ('CH3 Elite Team · Thailand', 'Interaction with the CH3 Elite Team in Thailand: 13+ players.')],
     cta='Reserve your place before Opening Day.',
     footer='Elite Team',
 )

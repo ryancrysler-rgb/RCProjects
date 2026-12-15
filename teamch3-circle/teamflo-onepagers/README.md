@@ -3,7 +3,7 @@
 Build: `python3 build.py && node render.js "TeamFLO Alumni one-pager.pdf" alumni.html`
 - **Elite Team** (Dec 15, 2026): limited to 4 players, $2,500/month, scripted practice Tue–Fri, Wednesday TeamFLO Challenge Day 10am–12pm, Round Defense on Fridays, interaction with CH3 Elite Teams in Dubai (30+ players) and Thailand (13+ players), counts confirmed by Ryan, TeamFLO digital community included.
 
-Both sheets list the TeamFLO digital community features (FEATURES in build.py; taken from the Ask CH3 community guide, Premier-level access with TeamFLO as home basecamp).
+Both sheets include Clippd data + RC Greenlight (DATA in build.py). Both sheets list the TeamFLO digital community features (FEATURES in build.py; taken from the Ask CH3 community guide, Premier-level access with TeamFLO as home basecamp).
 
 Each programme is a dict in build.py (ALUMNI so far); add more the same way.
 
