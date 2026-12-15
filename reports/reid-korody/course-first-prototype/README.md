@@ -1,0 +1,14 @@
+# Course-first game plan — prototype (2026-12-15)
+Owner: "the player could select a course and the builder would produce the gameplan … The Check would actually be decided by
+the builder, house rules, and the players data" · "Prototype for Reid" · "rely on his plan for club distances if it's not listed in actual shots".
+- `geo.py` — our own course facts from OpenStreetMap (ODbL): per hole, every bunker/water on the line ('C') or within 20 yd ('L'/'R')
+  as reach–carry from the day's tee (card yards back from the green). → `fo.json`, `et.json`.
+- `reid.json` — his clubs: median TOTAL yards from 14 shot files in report_inputs (Driver 288 / 69% fairways, 2W 270 / 73%,
+  5W 230 / 85%, 4i 223 / 84% off the tee; irons from approaches); 3W from his Eagle Trace plan (260; 265 on H5) because it is not
+  in his shots. Greens % by leave = the 13-round ladder (report 07c74a11 _onFileBlock).
+- `plan.js` — the rules: NN3 (no 40–74 leave), NN4 (no landing within 15 of a hazard in play, on TOTAL yards), NN1 (a lay-back
+  club must find more fairways than the driver), band-match on the monotone view (owner option b), par 5 = automation/par5-go.js.
+- `compare.py` → the PDF: Eagle Trace (his plan · sent 13 Dec · course-first) and Forest Oaks (what he played · course-first).
+Rebuild: `python3 -I geo.py …` (see its docstring) then `node plan.js $PWD/et.json $PWD/reid.json > et-plan.json`, compare.py, pdf.js.
+Findings: totals-not-carry makes NN4 blunt (Forest Oaks 1/2 lay back to 5W → 201 for a bunker 279–283); Eagle Trace has no
+bunkers mapped; the par-5 go rests on his 220+ band (2 of 4, a reading).

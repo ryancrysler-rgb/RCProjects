@@ -1,0 +1,452 @@
+{
+ "holes": {
+  "1": {
+   "par": 4,
+   "yards": 398,
+   "mappedYards": 374,
+   "hazards": [
+    {
+     "kind": "water",
+     "side": "L",
+     "reach": 324,
+     "carry": 380
+    }
+   ],
+   "mapped": [
+    "wa"
+   ]
+  },
+  "2": {
+   "par": 4,
+   "yards": 434,
+   "mappedYards": 402,
+   "hazards": [
+    {
+     "kind": "water",
+     "side": "L",
+     "reach": 41,
+     "carry": 89
+    },
+    {
+     "kind": "water",
+     "side": "C",
+     "reach": 91,
+     "carry": 99
+    },
+    {
+     "kind": "water",
+     "side": "L",
+     "reach": 101,
+     "carry": 157
+    },
+    {
+     "kind": "water",
+     "side": "L",
+     "reach": 355,
+     "carry": 433
+    }
+   ],
+   "mapped": [
+    "wa"
+   ]
+  },
+  "3": {
+   "par": 3,
+   "yards": 190,
+   "mappedYards": 170,
+   "hazards": [
+    {
+     "kind": "water",
+     "side": "L",
+     "reach": 47,
+     "carry": 103
+    },
+    {
+     "kind": "water",
+     "side": "C",
+     "reach": 105,
+     "carry": 141
+    },
+    {
+     "kind": "water",
+     "side": "L",
+     "reach": 143,
+     "carry": 187
+    }
+   ],
+   "mapped": [
+    "wa"
+   ]
+  },
+  "4": {
+   "par": 4,
+   "yards": 371,
+   "mappedYards": 368,
+   "hazards": [
+    {
+     "kind": "water",
+     "side": "R",
+     "reach": 88,
+     "carry": 88
+    },
+    {
+     "kind": "water",
+     "side": "C",
+     "reach": 90,
+     "carry": 138
+    },
+    {
+     "kind": "water",
+     "side": "L",
+     "reach": 140,
+     "carry": 204
+    },
+    {
+     "kind": "water",
+     "side": "L",
+     "reach": 360,
+     "carry": 370
+    }
+   ],
+   "mapped": [
+    "wa"
+   ]
+  },
+  "5": {
+   "par": 5,
+   "yards": 518,
+   "mappedYards": 511,
+   "hazards": [
+    {
+     "kind": "water",
+     "side": "L",
+     "reach": 89,
+     "carry": 101
+    },
+    {
+     "kind": "water",
+     "side": "C",
+     "reach": 103,
+     "carry": 177
+    },
+    {
+     "kind": "water",
+     "side": "L",
+     "reach": 179,
+     "carry": 193
+    },
+    {
+     "kind": "water",
+     "side": "L",
+     "reach": 421,
+     "carry": 477
+    },
+    {
+     "kind": "water",
+     "side": "C",
+     "reach": 479,
+     "carry": 505
+    },
+    {
+     "kind": "water",
+     "side": "R",
+     "reach": 507,
+     "carry": 515
+    }
+   ],
+   "mapped": [
+    "wa"
+   ]
+  },
+  "6": {
+   "par": 4,
+   "yards": 369,
+   "mappedYards": 356,
+   "hazards": [
+    {
+     "kind": "water",
+     "side": "L",
+     "reach": 5,
+     "carry": 73
+    },
+    {
+     "kind": "water",
+     "side": "C",
+     "reach": 75,
+     "carry": 149
+    },
+    {
+     "kind": "water",
+     "side": "L",
+     "reach": 151,
+     "carry": 179
+    }
+   ],
+   "mapped": [
+    "wa"
+   ]
+  },
+  "7": {
+   "par": 3,
+   "yards": 200,
+   "mappedYards": 196,
+   "hazards": [
+    {
+     "kind": "water",
+     "side": "L",
+     "reach": 49,
+     "carry": 69
+    },
+    {
+     "kind": "water",
+     "side": "C",
+     "reach": 71,
+     "carry": 177
+    },
+    {
+     "kind": "water",
+     "side": "L",
+     "reach": 179,
+     "carry": 199
+    }
+   ],
+   "mapped": [
+    "wa"
+   ]
+  },
+  "8": {
+   "par": 5,
+   "yards": 542,
+   "mappedYards": 536,
+   "hazards": [
+    {
+     "kind": "water",
+     "side": "L",
+     "reach": 1,
+     "carry": 157
+    },
+    {
+     "kind": "water",
+     "side": "L",
+     "reach": 303,
+     "carry": 347
+    }
+   ],
+   "mapped": [
+    "wa"
+   ]
+  },
+  "9": {
+   "par": 4,
+   "yards": 460,
+   "mappedYards": 447,
+   "hazards": [],
+   "mapped": [
+    "wa"
+   ]
+  },
+  "10": {
+   "par": 5,
+   "yards": 525,
+   "mappedYards": 499,
+   "hazards": [
+    {
+     "kind": "water",
+     "side": "R",
+     "reach": 18,
+     "carry": 32
+    },
+    {
+     "kind": "water",
+     "side": "R",
+     "reach": 58,
+     "carry": 140
+    }
+   ],
+   "mapped": [
+    "wa"
+   ]
+  },
+  "11": {
+   "par": 3,
+   "yards": 213,
+   "mappedYards": 173,
+   "hazards": [
+    {
+     "kind": "water",
+     "side": "R",
+     "reach": 87,
+     "carry": 169
+    }
+   ],
+   "mapped": [
+    "wa"
+   ]
+  },
+  "12": {
+   "par": 4,
+   "yards": 388,
+   "mappedYards": 395,
+   "hazards": [
+    {
+     "kind": "water",
+     "side": "L",
+     "reach": 0,
+     "carry": 79
+    }
+   ],
+   "mapped": [
+    "wa"
+   ]
+  },
+  "13": {
+   "par": 4,
+   "yards": 450,
+   "mappedYards": 435,
+   "hazards": [
+    {
+     "kind": "water",
+     "side": "R",
+     "reach": 18,
+     "carry": 72
+    },
+    {
+     "kind": "water",
+     "side": "C",
+     "reach": 74,
+     "carry": 214
+    },
+    {
+     "kind": "water",
+     "side": "R",
+     "reach": 216,
+     "carry": 242
+    },
+    {
+     "kind": "water",
+     "side": "R",
+     "reach": 324,
+     "carry": 380
+    }
+   ],
+   "mapped": [
+    "wa"
+   ]
+  },
+  "14": {
+   "par": 4,
+   "yards": 377,
+   "mappedYards": 372,
+   "hazards": [
+    {
+     "kind": "water",
+     "side": "R",
+     "reach": 0,
+     "carry": 44
+    },
+    {
+     "kind": "water",
+     "side": "C",
+     "reach": 46,
+     "carry": 74
+    },
+    {
+     "kind": "water",
+     "side": "R",
+     "reach": 76,
+     "carry": 120
+    }
+   ],
+   "mapped": [
+    "wa"
+   ]
+  },
+  "15": {
+   "par": 5,
+   "yards": 543,
+   "mappedYards": 523,
+   "hazards": [
+    {
+     "kind": "water",
+     "side": "R",
+     "reach": 1,
+     "carry": 47
+    },
+    {
+     "kind": "water",
+     "side": "C",
+     "reach": 49,
+     "carry": 153
+    },
+    {
+     "kind": "water",
+     "side": "R",
+     "reach": 155,
+     "carry": 179
+    },
+    {
+     "kind": "water",
+     "side": "R",
+     "reach": 371,
+     "carry": 401
+    }
+   ],
+   "mapped": [
+    "wa"
+   ]
+  },
+  "16": {
+   "par": 4,
+   "yards": 404,
+   "mappedYards": 382,
+   "hazards": [
+    {
+     "kind": "water",
+     "side": "R",
+     "reach": 1,
+     "carry": 103
+    },
+    {
+     "kind": "water",
+     "side": "R",
+     "reach": 379,
+     "carry": 403
+    }
+   ],
+   "mapped": [
+    "wa"
+   ]
+  },
+  "17": {
+   "par": 3,
+   "yards": 181,
+   "mappedYards": 176,
+   "hazards": [
+    {
+     "kind": "water",
+     "side": "L",
+     "reach": 84,
+     "carry": 102
+    },
+    {
+     "kind": "water",
+     "side": "C",
+     "reach": 104,
+     "carry": 166
+    }
+   ],
+   "mapped": [
+    "wa"
+   ]
+  },
+  "18": {
+   "par": 4,
+   "yards": 472,
+   "mappedYards": 463,
+   "hazards": [],
+   "mapped": [
+    "wa"
+   ]
+  }
+ }
+}

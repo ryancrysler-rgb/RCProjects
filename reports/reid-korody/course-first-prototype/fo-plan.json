@@ -1,0 +1,404 @@
+{
+ "deck": {
+  "club": "2W",
+  "yards": 270,
+  "source": "bag"
+ },
+ "holes": [
+  {
+   "n": 1,
+   "par": 4,
+   "yards": 431,
+   "why": [
+    "31% greens from 201–220",
+    "Driver flirts with the R bunker 279–283; 5W finds 85% fairways vs 69%"
+   ],
+   "play": "5W → 201",
+   "gir": 31,
+   "tee": {
+    "club": "5W",
+    "T": 230,
+    "src": "shots (13)",
+    "fw": 85,
+    "leave": 201,
+    "gir": 31,
+    "dead": false,
+    "flirt": [],
+    "carried": []
+   },
+   "alt": "4i → 208 (31%)"
+  },
+  {
+   "n": 2,
+   "par": 4,
+   "yards": 437,
+   "why": [
+    "31% greens from 201–220",
+    "Driver flirts with the R bunker 273–277; 5W finds 85% fairways vs 69%"
+   ],
+   "play": "5W → 207",
+   "gir": 31,
+   "tee": {
+    "club": "5W",
+    "T": 230,
+    "src": "shots (13)",
+    "fw": 85,
+    "leave": 207,
+    "gir": 31,
+    "dead": false,
+    "flirt": [],
+    "carried": []
+   },
+   "alt": "4i → 214 (31%)"
+  },
+  {
+   "n": 3,
+   "par": 3,
+   "yards": 178,
+   "why": [
+    "53% greens from 161–180",
+    "around the green: R bunker 159–173 — miss to the open side"
+   ],
+   "play": "6 Iron (187)",
+   "gir": 53
+  },
+  {
+   "n": 4,
+   "par": 5,
+   "yards": 525,
+   "why": [
+    "the go % is his 220+ band: 2 of 4, a reading",
+    "the go clears both tests: 50% greens from there, and your 2W reaches, so a miss finishes around the green"
+   ],
+   "tee": {
+    "club": "Driver",
+    "T": 288,
+    "src": "shots (140)",
+    "fw": 69,
+    "leave": 237,
+    "gir": null,
+    "dead": false,
+    "flirt": [],
+    "carried": []
+   },
+   "goLeave": 237,
+   "goGir": 50,
+   "lay": 110,
+   "play": "Driver → go from 237",
+   "gir": 50,
+   "alt": "lay up to 110 (86%)"
+  },
+  {
+   "n": 5,
+   "par": 4,
+   "yards": 458,
+   "why": [
+    "50% greens from 220+",
+    "Driver flirts with the R bunker 268–274; 4i finds 84% fairways vs 69%"
+   ],
+   "play": "4i → 235",
+   "gir": 50,
+   "tee": {
+    "club": "4i",
+    "T": 223,
+    "src": "shots (19 off the tee)",
+    "fw": 84,
+    "leave": 235,
+    "gir": 50,
+    "dead": false,
+    "flirt": [],
+    "carried": []
+   }
+  },
+  {
+   "n": 6,
+   "par": 5,
+   "yards": 562,
+   "why": [
+    "the go % is his 220+ band: 2 of 4, a reading",
+    "the go clears one test (even short, your 2W leaves 4y — inside 40, outside the dead zone), so the lay-up leads",
+    "tee shot carries across water 163–217 by 15 on total yards — check his carry"
+   ],
+   "tee": {
+    "club": "Driver",
+    "T": 288,
+    "src": "shots (140)",
+    "fw": 69,
+    "leave": 274,
+    "gir": null,
+    "dead": false,
+    "flirt": [
+     {
+      "kind": "bunker",
+      "side": "R",
+      "reach": 267,
+      "carry": 277
+     }
+    ],
+    "carried": [
+     {
+      "kind": "water",
+      "side": "C",
+      "reach": 163,
+      "carry": 217
+     }
+    ]
+   },
+   "goLeave": 274,
+   "goGir": 50,
+   "lay": 110,
+   "play": "Driver → lay up to 110 (86%)",
+   "gir": 86,
+   "alt": "go from 274 (50%) — his call",
+   "flag": "tee shot flirts with R bunker 267–277"
+  },
+  {
+   "n": 7,
+   "par": 4,
+   "yards": 409,
+   "why": [
+    "69% greens from 121–140",
+    "carries across water 87–113 by 15 on total yards — check his carry"
+   ],
+   "play": "Driver → 121",
+   "gir": 69,
+   "tee": {
+    "club": "Driver",
+    "T": 288,
+    "src": "shots (140)",
+    "fw": 69,
+    "leave": 121,
+    "gir": 69,
+    "dead": false,
+    "flirt": [],
+    "carried": [
+     {
+      "kind": "water",
+      "side": "C",
+      "reach": 87,
+      "carry": 113
+     }
+    ]
+   },
+   "alt": "2W → 139 (69%)"
+  },
+  {
+   "n": 8,
+   "par": 3,
+   "yards": 200,
+   "why": [
+    "58% greens from 181–200",
+    "around the green: L bunker 178–200, R bunker 186–194 — miss to the open side"
+   ],
+   "play": "4 Iron (201)",
+   "gir": 58
+  },
+  {
+   "n": 9,
+   "par": 4,
+   "yards": 448,
+   "why": [
+    "60% greens from 141–160"
+   ],
+   "play": "Driver → 160",
+   "gir": 60,
+   "tee": {
+    "club": "Driver",
+    "T": 288,
+    "src": "shots (140)",
+    "fw": 69,
+    "leave": 160,
+    "gir": 60,
+    "dead": false,
+    "flirt": [],
+    "carried": []
+   },
+   "alt": "5W → 218 (31%)"
+  },
+  {
+   "n": 10,
+   "par": 4,
+   "yards": 370,
+   "why": [
+    "100% greens from 75–100"
+   ],
+   "play": "Driver → 82",
+   "gir": 100,
+   "tee": {
+    "club": "Driver",
+    "T": 288,
+    "src": "shots (140)",
+    "fw": 69,
+    "leave": 82,
+    "gir": 100,
+    "dead": false,
+    "flirt": [],
+    "carried": []
+   },
+   "alt": "2W → 100 (100%)"
+  },
+  {
+   "n": 11,
+   "par": 5,
+   "yards": 553,
+   "why": [
+    "the go % is his 220+ band: 2 of 4, a reading",
+    "the go clears both tests: 50% greens from there, and your 2W reaches, so a miss finishes around the green"
+   ],
+   "tee": {
+    "club": "Driver",
+    "T": 288,
+    "src": "shots (140)",
+    "fw": 69,
+    "leave": 265,
+    "gir": null,
+    "dead": false,
+    "flirt": [],
+    "carried": []
+   },
+   "goLeave": 265,
+   "goGir": 50,
+   "lay": 110,
+   "play": "Driver → go from 265",
+   "gir": 50,
+   "alt": "lay up to 110 (86%)"
+  },
+  {
+   "n": 12,
+   "par": 4,
+   "yards": 441,
+   "why": [
+    "53% greens from 161–180",
+    "Driver flirts with the R water 291–347; 2W finds 73% fairways vs 69%"
+   ],
+   "play": "2W → 171",
+   "gir": 53,
+   "tee": {
+    "club": "2W",
+    "T": 270,
+    "src": "shots (15)",
+    "fw": 73,
+    "leave": 171,
+    "gir": 53,
+    "dead": false,
+    "flirt": [],
+    "carried": []
+   },
+   "alt": "5W → 211 (31%)"
+  },
+  {
+   "n": 13,
+   "par": 3,
+   "yards": 202,
+   "why": [
+    "31% greens from 201–220",
+    "around the green: across bunker 169–173, R bunker 183–193 — miss to the open side"
+   ],
+   "play": "4 Iron (201)",
+   "gir": 31
+  },
+  {
+   "n": 14,
+   "par": 4,
+   "yards": 357,
+   "why": [
+    "69% greens from 121–140",
+    "Driver leaves 69 (dead zone); 5W finds 85% fairways vs 69%"
+   ],
+   "play": "5W → 127",
+   "gir": 69,
+   "tee": {
+    "club": "5W",
+    "T": 230,
+    "src": "shots (13)",
+    "fw": 85,
+    "leave": 127,
+    "gir": 69,
+    "dead": false,
+    "flirt": [],
+    "carried": []
+   },
+   "alt": "4i → 134 (69%)"
+  },
+  {
+   "n": 15,
+   "par": 4,
+   "yards": 454,
+   "why": [
+    "53% greens from 161–180"
+   ],
+   "play": "Driver → 166",
+   "gir": 53,
+   "tee": {
+    "club": "Driver",
+    "T": 288,
+    "src": "shots (140)",
+    "fw": 69,
+    "leave": 166,
+    "gir": 53,
+    "dead": false,
+    "flirt": [],
+    "carried": []
+   },
+   "alt": "2W → 184 (58%)"
+  },
+  {
+   "n": 16,
+   "par": 4,
+   "yards": 372,
+   "why": [
+    "100% greens from 75–100"
+   ],
+   "play": "Driver → 84",
+   "gir": 100,
+   "tee": {
+    "club": "Driver",
+    "T": 288,
+    "src": "shots (140)",
+    "fw": 69,
+    "leave": 84,
+    "gir": 100,
+    "dead": false,
+    "flirt": [],
+    "carried": []
+   },
+   "alt": "5W → 142 (60%)"
+  },
+  {
+   "n": 17,
+   "par": 3,
+   "yards": 223,
+   "why": [
+    "50% greens from 220+"
+   ],
+   "play": "4i (223)",
+   "gir": 50
+  },
+  {
+   "n": 18,
+   "par": 5,
+   "yards": 578,
+   "why": [
+    "the go % is his 220+ band: 2 of 4, a reading",
+    "the go clears one test (even short, your 2W leaves 20y — inside 40, outside the dead zone), so the lay-up leads"
+   ],
+   "tee": {
+    "club": "Driver",
+    "T": 288,
+    "src": "shots (140)",
+    "fw": 69,
+    "leave": 290,
+    "gir": null,
+    "dead": false,
+    "flirt": [],
+    "carried": []
+   },
+   "goLeave": 290,
+   "goGir": 50,
+   "lay": 110,
+   "play": "Driver → lay up to 110 (86%)",
+   "gir": 86,
+   "alt": "go from 290 (50%) — his call"
+  }
+ ]
+}

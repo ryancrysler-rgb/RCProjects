@@ -1,0 +1,632 @@
+{
+ "holes": {
+  "1": {
+   "par": 4,
+   "yards": 431,
+   "mappedYards": 428,
+   "hazards": [
+    {
+     "kind": "bunker",
+     "side": "R",
+     "reach": 279,
+     "carry": 283
+    },
+    {
+     "kind": "bunker",
+     "side": "R",
+     "reach": 309,
+     "carry": 309
+    },
+    {
+     "kind": "bunker",
+     "side": "R",
+     "reach": 317,
+     "carry": 323
+    },
+    {
+     "kind": "bunker",
+     "side": "L",
+     "reach": 393,
+     "carry": 403
+    },
+    {
+     "kind": "bunker",
+     "side": "R",
+     "reach": 417,
+     "carry": 425
+    },
+    {
+     "kind": "bunker",
+     "side": "L",
+     "reach": 423,
+     "carry": 423
+    }
+   ],
+   "mapped": [
+    "bk",
+    "fw",
+    "gr",
+    "ro",
+    "te",
+    "wa"
+   ]
+  },
+  "2": {
+   "par": 4,
+   "yards": 437,
+   "mappedYards": 388,
+   "hazards": [
+    {
+     "kind": "bunker",
+     "side": "R",
+     "reach": 273,
+     "carry": 277
+    },
+    {
+     "kind": "bunker",
+     "side": "R",
+     "reach": 415,
+     "carry": 431
+    },
+    {
+     "kind": "bunker",
+     "side": "L",
+     "reach": 417,
+     "carry": 425
+    }
+   ],
+   "mapped": [
+    "bk",
+    "fw",
+    "gr",
+    "ro",
+    "te",
+    "wa"
+   ]
+  },
+  "3": {
+   "par": 3,
+   "yards": 178,
+   "mappedYards": 175,
+   "hazards": [
+    {
+     "kind": "bunker",
+     "side": "R",
+     "reach": 159,
+     "carry": 173
+    }
+   ],
+   "mapped": [
+    "bk",
+    "fw",
+    "gr",
+    "ro",
+    "te",
+    "wa"
+   ]
+  },
+  "4": {
+   "par": 5,
+   "yards": 525,
+   "mappedYards": 515,
+   "hazards": [
+    {
+     "kind": "water",
+     "side": "L",
+     "reach": 148,
+     "carry": 160
+    },
+    {
+     "kind": "water",
+     "side": "L",
+     "reach": 304,
+     "carry": 310
+    },
+    {
+     "kind": "water",
+     "side": "C",
+     "reach": 312,
+     "carry": 348
+    },
+    {
+     "kind": "water",
+     "side": "R",
+     "reach": 350,
+     "carry": 352
+    },
+    {
+     "kind": "bunker",
+     "side": "L",
+     "reach": 436,
+     "carry": 440
+    },
+    {
+     "kind": "bunker",
+     "side": "R",
+     "reach": 456,
+     "carry": 464
+    },
+    {
+     "kind": "bunker",
+     "side": "R",
+     "reach": 498,
+     "carry": 508
+    },
+    {
+     "kind": "bunker",
+     "side": "L",
+     "reach": 506,
+     "carry": 522
+    },
+    {
+     "kind": "bunker",
+     "side": "R",
+     "reach": 514,
+     "carry": 524
+    }
+   ],
+   "mapped": [
+    "bk",
+    "fw",
+    "gr",
+    "ro",
+    "te",
+    "wa"
+   ]
+  },
+  "5": {
+   "par": 4,
+   "yards": 458,
+   "mappedYards": 455,
+   "hazards": [
+    {
+     "kind": "bunker",
+     "side": "R",
+     "reach": 244,
+     "carry": 250
+    },
+    {
+     "kind": "bunker",
+     "side": "R",
+     "reach": 268,
+     "carry": 274
+    },
+    {
+     "kind": "bunker",
+     "side": "L",
+     "reach": 322,
+     "carry": 334
+    },
+    {
+     "kind": "bunker",
+     "side": "L",
+     "reach": 442,
+     "carry": 456
+    }
+   ],
+   "mapped": [
+    "bk",
+    "fw",
+    "gr",
+    "ro",
+    "te",
+    "wa"
+   ]
+  },
+  "6": {
+   "par": 5,
+   "yards": 562,
+   "mappedYards": 545,
+   "hazards": [
+    {
+     "kind": "water",
+     "side": "L",
+     "reach": 161,
+     "carry": 161
+    },
+    {
+     "kind": "water",
+     "side": "C",
+     "reach": 163,
+     "carry": 217
+    },
+    {
+     "kind": "bunker",
+     "side": "R",
+     "reach": 267,
+     "carry": 277
+    },
+    {
+     "kind": "bunker",
+     "side": "L",
+     "reach": 325,
+     "carry": 329
+    },
+    {
+     "kind": "bunker",
+     "side": "R",
+     "reach": 489,
+     "carry": 499
+    },
+    {
+     "kind": "bunker",
+     "side": "L",
+     "reach": 547,
+     "carry": 555
+    }
+   ],
+   "mapped": [
+    "bk",
+    "fw",
+    "gr",
+    "ro",
+    "te",
+    "wa"
+   ]
+  },
+  "7": {
+   "par": 4,
+   "yards": 409,
+   "mappedYards": 406,
+   "hazards": [
+    {
+     "kind": "water",
+     "side": "R",
+     "reach": 83,
+     "carry": 85
+    },
+    {
+     "kind": "water",
+     "side": "C",
+     "reach": 87,
+     "carry": 113
+    },
+    {
+     "kind": "water",
+     "side": "R",
+     "reach": 115,
+     "carry": 119
+    },
+    {
+     "kind": "bunker",
+     "side": "L",
+     "reach": 389,
+     "carry": 407
+    },
+    {
+     "kind": "bunker",
+     "side": "R",
+     "reach": 407,
+     "carry": 409
+    }
+   ],
+   "mapped": [
+    "bk",
+    "fw",
+    "gr",
+    "ro",
+    "te",
+    "wa"
+   ]
+  },
+  "8": {
+   "par": 3,
+   "yards": 200,
+   "mappedYards": 216,
+   "hazards": [
+    {
+     "kind": "bunker",
+     "side": "L",
+     "reach": 178,
+     "carry": 200
+    },
+    {
+     "kind": "bunker",
+     "side": "R",
+     "reach": 186,
+     "carry": 194
+    }
+   ],
+   "mapped": [
+    "bk",
+    "fw",
+    "gr",
+    "ro",
+    "te",
+    "wa"
+   ]
+  },
+  "9": {
+   "par": 4,
+   "yards": 448,
+   "mappedYards": 433,
+   "hazards": [
+    {
+     "kind": "bunker",
+     "side": "L",
+     "reach": 267,
+     "carry": 271
+    },
+    {
+     "kind": "bunker",
+     "side": "R",
+     "reach": 425,
+     "carry": 439
+    },
+    {
+     "kind": "bunker",
+     "side": "L",
+     "reach": 427,
+     "carry": 441
+    }
+   ],
+   "mapped": [
+    "bk",
+    "fw",
+    "gr",
+    "ro",
+    "te",
+    "wa"
+   ]
+  },
+  "10": {
+   "par": 4,
+   "yards": 370,
+   "mappedYards": 360,
+   "hazards": [
+    {
+     "kind": "bunker",
+     "side": "R",
+     "reach": 238,
+     "carry": 244
+    },
+    {
+     "kind": "bunker",
+     "side": "C",
+     "reach": 340,
+     "carry": 348
+    },
+    {
+     "kind": "bunker",
+     "side": "R",
+     "reach": 350,
+     "carry": 350
+    }
+   ],
+   "mapped": [
+    "bk",
+    "fw",
+    "gr",
+    "ro",
+    "te",
+    "wa"
+   ]
+  },
+  "11": {
+   "par": 5,
+   "yards": 553,
+   "mappedYards": 555,
+   "hazards": [],
+   "mapped": [
+    "bk",
+    "fw",
+    "gr",
+    "ro",
+    "te",
+    "wa"
+   ]
+  },
+  "12": {
+   "par": 4,
+   "yards": 441,
+   "mappedYards": 438,
+   "hazards": [
+    {
+     "kind": "water",
+     "side": "R",
+     "reach": 291,
+     "carry": 347
+    },
+    {
+     "kind": "water",
+     "side": "C",
+     "reach": 349,
+     "carry": 359
+    },
+    {
+     "kind": "water",
+     "side": "L",
+     "reach": 361,
+     "carry": 363
+    },
+    {
+     "kind": "bunker",
+     "side": "L",
+     "reach": 415,
+     "carry": 425
+    }
+   ],
+   "mapped": [
+    "bk",
+    "fw",
+    "gr",
+    "ro",
+    "te",
+    "wa"
+   ]
+  },
+  "13": {
+   "par": 3,
+   "yards": 202,
+   "mappedYards": 200,
+   "hazards": [
+    {
+     "kind": "bunker",
+     "side": "L",
+     "reach": 165,
+     "carry": 167
+    },
+    {
+     "kind": "bunker",
+     "side": "C",
+     "reach": 169,
+     "carry": 173
+    },
+    {
+     "kind": "bunker",
+     "side": "R",
+     "reach": 183,
+     "carry": 193
+    }
+   ],
+   "mapped": [
+    "bk",
+    "fw",
+    "gr",
+    "ro",
+    "te",
+    "wa"
+   ]
+  },
+  "14": {
+   "par": 4,
+   "yards": 357,
+   "mappedYards": 346,
+   "hazards": [
+    {
+     "kind": "bunker",
+     "side": "R",
+     "reach": 261,
+     "carry": 279
+    },
+    {
+     "kind": "bunker",
+     "side": "R",
+     "reach": 281,
+     "carry": 295
+    },
+    {
+     "kind": "bunker",
+     "side": "R",
+     "reach": 341,
+     "carry": 357
+    }
+   ],
+   "mapped": [
+    "bk",
+    "fw",
+    "gr",
+    "ro",
+    "te",
+    "wa"
+   ]
+  },
+  "15": {
+   "par": 4,
+   "yards": 454,
+   "mappedYards": 458,
+   "hazards": [
+    {
+     "kind": "bunker",
+     "side": "R",
+     "reach": 436,
+     "carry": 454
+    }
+   ],
+   "mapped": [
+    "bk",
+    "fw",
+    "gr",
+    "ro",
+    "te",
+    "wa"
+   ]
+  },
+  "16": {
+   "par": 4,
+   "yards": 372,
+   "mappedYards": 347,
+   "hazards": [
+    {
+     "kind": "bunker",
+     "side": "R",
+     "reach": 249,
+     "carry": 257
+    },
+    {
+     "kind": "water",
+     "side": "L",
+     "reach": 333,
+     "carry": 361
+    },
+    {
+     "kind": "bunker",
+     "side": "L",
+     "reach": 353,
+     "carry": 371
+    }
+   ],
+   "mapped": [
+    "bk",
+    "fw",
+    "gr",
+    "ro",
+    "te",
+    "wa"
+   ]
+  },
+  "17": {
+   "par": 3,
+   "yards": 223,
+   "mappedYards": 216,
+   "hazards": [],
+   "mapped": [
+    "bk",
+    "fw",
+    "gr",
+    "ro",
+    "te",
+    "wa"
+   ]
+  },
+  "18": {
+   "par": 5,
+   "yards": 578,
+   "mappedYards": 576,
+   "hazards": [
+    {
+     "kind": "bunker",
+     "side": "L",
+     "reach": 306,
+     "carry": 330
+    },
+    {
+     "kind": "bunker",
+     "side": "C",
+     "reach": 514,
+     "carry": 524
+    },
+    {
+     "kind": "bunker",
+     "side": "L",
+     "reach": 526,
+     "carry": 538
+    },
+    {
+     "kind": "bunker",
+     "side": "L",
+     "reach": 560,
+     "carry": 576
+    }
+   ],
+   "mapped": [
+    "bk",
+    "fw",
+    "gr",
+    "ro",
+    "te",
+    "wa"
+   ]
+  }
+ }
+}
