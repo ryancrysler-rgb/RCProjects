@@ -1,0 +1,1194 @@
+{
+ "1": {
+  "n": 1,
+  "par": 4,
+  "yards": 398,
+  "playsLike": 0,
+  "elevFt": 0.2,
+  "his": {
+   "txt": "3W → 140",
+   "gir": 69,
+   "land": 260,
+   "leave": 140,
+   "note": "3W 260",
+   "flirt": []
+  },
+  "sent": {
+   "txt": "Dr → 133",
+   "gir": 69,
+   "land": 265,
+   "flirt": []
+  },
+  "cf": {
+   "txt": "Dr → 108",
+   "club": "Dr",
+   "gir": 86,
+   "land": 290,
+   "leave": 108,
+   "alt": "2W → 123 (69%)",
+   "why": [
+    "86% greens from 101–120"
+   ],
+   "flag": null,
+   "goLeave": null,
+   "goGir": null,
+   "lay": null,
+   "flirt": []
+  },
+  "hazards": [
+   {
+    "kind": "course edge",
+    "side": "L",
+    "reach": 0,
+    "carry": 48
+   },
+   {
+    "kind": "water",
+    "side": "L",
+    "reach": 324,
+    "carry": 380
+   },
+   {
+    "kind": "bunker",
+    "side": "L",
+    "reach": 376,
+    "carry": 396
+   }
+  ]
+ },
+ "2": {
+  "n": 2,
+  "par": 4,
+  "yards": 434,
+  "playsLike": -1,
+  "elevFt": -1.9,
+  "his": {
+   "txt": "Dr → 140",
+   "gir": 69,
+   "land": 290,
+   "leave": 140,
+   "note": "",
+   "flirt": []
+  },
+  "sent": {
+   "txt": "Dr → 169",
+   "gir": 53,
+   "land": 265,
+   "flirt": []
+  },
+  "cf": {
+   "txt": "Dr → 144",
+   "club": "Dr",
+   "gir": 60,
+   "land": 290,
+   "leave": 144,
+   "alt": "2W → 159 (60%)",
+   "why": [
+    "60% greens from 141–160",
+    "carries across water 91–99 by 15 (carry 290)"
+   ],
+   "flag": null,
+   "goLeave": null,
+   "goGir": null,
+   "lay": null,
+   "flirt": []
+  },
+  "hazards": [
+   {
+    "kind": "water",
+    "side": "L",
+    "reach": 41,
+    "carry": 89
+   },
+   {
+    "kind": "water",
+    "side": "C",
+    "reach": 91,
+    "carry": 99
+   },
+   {
+    "kind": "water",
+    "side": "L",
+    "reach": 101,
+    "carry": 157
+   },
+   {
+    "kind": "course edge",
+    "side": "L",
+    "reach": 139,
+    "carry": 161
+   },
+   {
+    "kind": "water",
+    "side": "L",
+    "reach": 355,
+    "carry": 433
+   }
+  ]
+ },
+ "3": {
+  "n": 3,
+  "par": 3,
+  "yards": 190,
+  "playsLike": 0,
+  "elevFt": -0.2,
+  "his": {
+   "txt": "7i",
+   "gir": 58,
+   "land": null,
+   "note": ""
+  },
+  "sent": {
+   "txt": "7i",
+   "gir": 58,
+   "land": null
+  },
+  "cf": {
+   "txt": "5i",
+   "club": "5i",
+   "gir": 58,
+   "land": null,
+   "clubYds": 193
+  },
+  "hazards": [
+   {
+    "kind": "water",
+    "side": "L",
+    "reach": 47,
+    "carry": 103
+   },
+   {
+    "kind": "water",
+    "side": "C",
+    "reach": 105,
+    "carry": 141
+   },
+   {
+    "kind": "water",
+    "side": "L",
+    "reach": 143,
+    "carry": 187
+   }
+  ]
+ },
+ "4": {
+  "n": 4,
+  "par": 4,
+  "yards": 371,
+  "playsLike": 1,
+  "elevFt": 2.1,
+  "his": {
+   "txt": "5W → 125",
+   "gir": 69,
+   "land": 250,
+   "leave": 125,
+   "note": "270 to first trap on right",
+   "flirt": [
+    {
+     "kind": "bunker",
+     "side": "R",
+     "reach": 260,
+     "carry": 280
+    }
+   ]
+  },
+  "sent": {
+   "txt": "Dr → 106",
+   "gir": 86,
+   "land": 265,
+   "flirt": [
+    {
+     "kind": "bunker",
+     "side": "R",
+     "reach": 260,
+     "carry": 280
+    }
+   ]
+  },
+  "cf": {
+   "txt": "4i → 148",
+   "club": "4i",
+   "gir": 60,
+   "land": 223,
+   "leave": 148,
+   "alt": null,
+   "why": [
+    "60% greens from 141–160",
+    "Driver flirts with the R bunker 260–280, R bunker 286–300; 4i finds 84% fairways vs 69%",
+    "carries across water 90–138 by 15 on total yards — no carry on file"
+   ],
+   "flag": null,
+   "goLeave": null,
+   "goGir": null,
+   "lay": null,
+   "flirt": []
+  },
+  "hazards": [
+   {
+    "kind": "water",
+    "side": "R",
+    "reach": 88,
+    "carry": 88
+   },
+   {
+    "kind": "water",
+    "side": "C",
+    "reach": 90,
+    "carry": 138
+   },
+   {
+    "kind": "water",
+    "side": "L",
+    "reach": 140,
+    "carry": 204
+   },
+   {
+    "kind": "bunker",
+    "side": "R",
+    "reach": 260,
+    "carry": 280
+   },
+   {
+    "kind": "bunker",
+    "side": "R",
+    "reach": 286,
+    "carry": 300
+   },
+   {
+    "kind": "bunker",
+    "side": "L",
+    "reach": 316,
+    "carry": 324
+   },
+   {
+    "kind": "bunker",
+    "side": "L",
+    "reach": 344,
+    "carry": 352
+   },
+   {
+    "kind": "water",
+    "side": "L",
+    "reach": 360,
+    "carry": 370
+   }
+  ]
+ },
+ "5": {
+  "n": 5,
+  "par": 5,
+  "yards": 518,
+  "playsLike": 0,
+  "elevFt": -1.4,
+  "his": {
+   "txt": "3W → lay 100",
+   "gir": 100,
+   "land": 265,
+   "leave": 100,
+   "note": "3W 265, 3-shot",
+   "flirt": []
+  },
+  "sent": {
+   "txt": "Dr → go 253",
+   "gir": 50,
+   "land": 265,
+   "flirt": []
+  },
+  "cf": {
+   "txt": "Dr → go 228",
+   "club": "Dr",
+   "gir": 50,
+   "land": 290,
+   "leave": 228,
+   "alt": "lay up to 115 (86%)",
+   "why": [
+    "the go % is his 220+ band: 2 of 4, a reading",
+    "the go clears both tests: 50% greens from there, and your 2W reaches, so a miss finishes around the green",
+    "tee shot carries across water 103–177 by 15 (carry 290)"
+   ],
+   "flag": null,
+   "goLeave": 228,
+   "goGir": 50,
+   "lay": 115,
+   "flirt": []
+  },
+  "hazards": [
+   {
+    "kind": "water",
+    "side": "L",
+    "reach": 89,
+    "carry": 101
+   },
+   {
+    "kind": "water",
+    "side": "C",
+    "reach": 103,
+    "carry": 177
+   },
+   {
+    "kind": "water",
+    "side": "L",
+    "reach": 179,
+    "carry": 193
+   },
+   {
+    "kind": "water",
+    "side": "L",
+    "reach": 421,
+    "carry": 477
+   },
+   {
+    "kind": "water",
+    "side": "C",
+    "reach": 479,
+    "carry": 505
+   },
+   {
+    "kind": "water",
+    "side": "R",
+    "reach": 507,
+    "carry": 515
+   }
+  ]
+ },
+ "6": {
+  "n": 6,
+  "par": 4,
+  "yards": 369,
+  "playsLike": 1,
+  "elevFt": 2.5,
+  "his": {
+   "txt": "Dr → 75",
+   "gir": 100,
+   "land": 290,
+   "leave": 75,
+   "note": "265 carry on trap",
+   "flirt": []
+  },
+  "sent": {
+   "txt": "Dr → 104",
+   "gir": 86,
+   "land": 265,
+   "flirt": [
+    {
+     "kind": "bunker",
+     "side": "R",
+     "reach": 253,
+     "carry": 263
+    }
+   ]
+  },
+  "cf": {
+   "txt": "Dr → 79",
+   "club": "Dr",
+   "gir": 100,
+   "land": 290,
+   "leave": 79,
+   "alt": "4i → 146 (60%)",
+   "why": [
+    "100% greens from 75–100",
+    "carries across water 75–149 by 15 (carry 290)"
+   ],
+   "flag": null,
+   "goLeave": null,
+   "goGir": null,
+   "lay": null,
+   "flirt": []
+  },
+  "hazards": [
+   {
+    "kind": "water",
+    "side": "L",
+    "reach": 5,
+    "carry": 73
+   },
+   {
+    "kind": "water",
+    "side": "C",
+    "reach": 75,
+    "carry": 149
+   },
+   {
+    "kind": "water",
+    "side": "L",
+    "reach": 151,
+    "carry": 179
+   },
+   {
+    "kind": "bunker",
+    "side": "R",
+    "reach": 253,
+    "carry": 263
+   }
+  ]
+ },
+ "7": {
+  "n": 7,
+  "par": 3,
+  "yards": 200,
+  "playsLike": -2,
+  "elevFt": -5.8,
+  "his": {
+   "txt": "—",
+   "gir": 58,
+   "land": null,
+   "note": ""
+  },
+  "sent": {
+   "txt": "6i",
+   "gir": 58,
+   "land": null
+  },
+  "cf": {
+   "txt": "4i",
+   "club": "4i",
+   "gir": 58,
+   "land": null,
+   "clubYds": 201
+  },
+  "hazards": [
+   {
+    "kind": "water",
+    "side": "L",
+    "reach": 49,
+    "carry": 69
+   },
+   {
+    "kind": "water",
+    "side": "C",
+    "reach": 71,
+    "carry": 177
+   },
+   {
+    "kind": "water",
+    "side": "L",
+    "reach": 179,
+    "carry": 199
+   }
+  ]
+ },
+ "8": {
+  "n": 8,
+  "par": 5,
+  "yards": 542,
+  "playsLike": 1,
+  "elevFt": 2.9,
+  "his": {
+   "txt": "5W → lay 100",
+   "gir": 100,
+   "land": 250,
+   "leave": 100,
+   "note": "3-shot; Dr if need birdie",
+   "flirt": []
+  },
+  "sent": {
+   "txt": "Dr → lay 110",
+   "gir": 86,
+   "land": 265,
+   "flirt": []
+  },
+  "cf": {
+   "txt": "2W → go 267",
+   "club": "2W",
+   "gir": 50,
+   "land": 275,
+   "leave": 267,
+   "alt": "lay up to 110 (86%)",
+   "why": [
+    "the go % is his 220+ band: 2 of 4, a reading",
+    "the go clears both tests: 50% greens from there, and your 2W reaches, so a miss finishes around the green"
+   ],
+   "flag": null,
+   "goLeave": 267,
+   "goGir": 50,
+   "lay": 110,
+   "flirt": []
+  },
+  "hazards": [
+   {
+    "kind": "water",
+    "side": "L",
+    "reach": 1,
+    "carry": 157
+   },
+   {
+    "kind": "water",
+    "side": "L",
+    "reach": 303,
+    "carry": 347
+   },
+   {
+    "kind": "bunker",
+    "side": "R",
+    "reach": 505,
+    "carry": 511
+   },
+   {
+    "kind": "bunker",
+    "side": "C",
+    "reach": 513,
+    "carry": 517
+   },
+   {
+    "kind": "bunker",
+    "side": "R",
+    "reach": 519,
+    "carry": 519
+   }
+  ]
+ },
+ "9": {
+  "n": 9,
+  "par": 4,
+  "yards": 460,
+  "playsLike": 1,
+  "elevFt": 2.5,
+  "his": {
+   "txt": "Dr → 165",
+   "gir": 53,
+   "land": 290,
+   "leave": 165,
+   "note": "",
+   "flirt": []
+  },
+  "sent": {
+   "txt": "Dr → 195",
+   "gir": 58,
+   "land": 265,
+   "flirt": []
+  },
+  "cf": {
+   "txt": "Dr → 170",
+   "club": "Dr",
+   "gir": 53,
+   "land": 290,
+   "leave": 170,
+   "alt": "2W → 185 (58%)",
+   "why": [
+    "53% greens from 161–180"
+   ],
+   "flag": null,
+   "goLeave": null,
+   "goGir": null,
+   "lay": null,
+   "flirt": []
+  },
+  "hazards": [
+   {
+    "kind": "bunker",
+    "side": "L",
+    "reach": 430,
+    "carry": 454
+   }
+  ]
+ },
+ "10": {
+  "n": 10,
+  "par": 5,
+  "yards": 525,
+  "playsLike": 1,
+  "elevFt": 3.2,
+  "his": {
+   "txt": "Dr → go 235",
+   "gir": 50,
+   "land": 290,
+   "note": "go in 2",
+   "flirt": []
+  },
+  "sent": {
+   "txt": "Dr → go 260",
+   "gir": 50,
+   "land": 265,
+   "flirt": [
+    {
+     "kind": "bunker",
+     "side": "R",
+     "reach": 240,
+     "carry": 260
+    }
+   ]
+  },
+  "cf": {
+   "txt": "Dr → go 235",
+   "club": "Dr",
+   "gir": 50,
+   "land": 290,
+   "leave": 235,
+   "alt": "lay up to 105 (86%)",
+   "why": [
+    "the go % is his 220+ band: 2 of 4, a reading",
+    "the go clears both tests: 50% greens from there, and your 2W reaches, so a miss finishes around the green",
+    "tee shot carries across bunker 228–238 by 15 (carry 290)"
+   ],
+   "flag": null,
+   "goLeave": 235,
+   "goGir": 50,
+   "lay": 105,
+   "flirt": []
+  },
+  "hazards": [
+   {
+    "kind": "water",
+    "side": "R",
+    "reach": 18,
+    "carry": 32
+   },
+   {
+    "kind": "water",
+    "side": "R",
+    "reach": 58,
+    "carry": 140
+   },
+   {
+    "kind": "bunker",
+    "side": "R",
+    "reach": 172,
+    "carry": 226
+   },
+   {
+    "kind": "bunker",
+    "side": "C",
+    "reach": 228,
+    "carry": 238
+   },
+   {
+    "kind": "bunker",
+    "side": "R",
+    "reach": 240,
+    "carry": 260
+   },
+   {
+    "kind": "bunker",
+    "side": "R",
+    "reach": 348,
+    "carry": 404
+   },
+   {
+    "kind": "bunker",
+    "side": "R",
+    "reach": 458,
+    "carry": 464
+   },
+   {
+    "kind": "bunker",
+    "side": "L",
+    "reach": 494,
+    "carry": 510
+   },
+   {
+    "kind": "bunker",
+    "side": "R",
+    "reach": 496,
+    "carry": 520
+   }
+  ]
+ },
+ "11": {
+  "n": 11,
+  "par": 3,
+  "yards": 213,
+  "playsLike": 0,
+  "elevFt": -1.2,
+  "his": {
+   "txt": "5i",
+   "gir": 31,
+   "land": null,
+   "note": ""
+  },
+  "sent": {
+   "txt": "5i",
+   "gir": 31,
+   "land": null
+  },
+  "cf": {
+   "txt": "4i",
+   "club": "4i",
+   "gir": 31,
+   "land": null,
+   "clubYds": 201
+  },
+  "hazards": [
+   {
+    "kind": "course edge",
+    "side": "L",
+    "reach": 1,
+    "carry": 83
+   },
+   {
+    "kind": "water",
+    "side": "R",
+    "reach": 87,
+    "carry": 169
+   }
+  ]
+ },
+ "12": {
+  "n": 12,
+  "par": 4,
+  "yards": 388,
+  "playsLike": 2,
+  "elevFt": 5.0,
+  "his": {
+   "txt": "5i → 160",
+   "gir": 60,
+   "land": 200,
+   "leave": 160,
+   "note": "5i (200 shot)",
+   "flirt": []
+  },
+  "sent": {
+   "txt": "5i → 188",
+   "gir": 58,
+   "land": 200,
+   "was": "5i → 123",
+   "corrected": true,
+   "flirt": []
+  },
+  "cf": {
+   "txt": "2W → 113",
+   "club": "2W",
+   "gir": 86,
+   "land": 275,
+   "leave": 113,
+   "alt": "5W → 128 (69%)",
+   "why": [
+    "86% greens from 101–120",
+    "Driver flirts with the R course edge 291–387; 2W finds 73% fairways vs 69%"
+   ],
+   "flag": null,
+   "goLeave": null,
+   "goGir": null,
+   "lay": null,
+   "flirt": []
+  },
+  "hazards": [
+   {
+    "kind": "water",
+    "side": "L",
+    "reach": 0,
+    "carry": 79
+   },
+   {
+    "kind": "bunker",
+    "side": "R",
+    "reach": 139,
+    "carry": 151
+   },
+   {
+    "kind": "course edge",
+    "side": "R",
+    "reach": 291,
+    "carry": 387
+   }
+  ]
+ },
+ "13": {
+  "n": 13,
+  "par": 4,
+  "yards": 450,
+  "playsLike": 0,
+  "elevFt": 1.1,
+  "his": {
+   "txt": "Dr → 160",
+   "gir": 60,
+   "land": 290,
+   "leave": 160,
+   "note": "Dr 290",
+   "flirt": []
+  },
+  "sent": {
+   "txt": "Dr → 185",
+   "gir": 58,
+   "land": 265,
+   "flirt": []
+  },
+  "cf": {
+   "txt": "Dr → 160",
+   "club": "Dr",
+   "gir": 60,
+   "land": 290,
+   "leave": 160,
+   "alt": "2W → 175 (53%)",
+   "why": [
+    "60% greens from 141–160",
+    "carries across water 74–214 by 15 (carry 290)"
+   ],
+   "flag": null,
+   "goLeave": null,
+   "goGir": null,
+   "lay": null,
+   "flirt": []
+  },
+  "hazards": [
+   {
+    "kind": "water",
+    "side": "R",
+    "reach": 18,
+    "carry": 72
+   },
+   {
+    "kind": "water",
+    "side": "C",
+    "reach": 74,
+    "carry": 214
+   },
+   {
+    "kind": "course edge",
+    "side": "R",
+    "reach": 104,
+    "carry": 116
+   },
+   {
+    "kind": "water",
+    "side": "R",
+    "reach": 216,
+    "carry": 242
+   },
+   {
+    "kind": "water",
+    "side": "R",
+    "reach": 324,
+    "carry": 380
+   },
+   {
+    "kind": "bunker",
+    "side": "R",
+    "reach": 434,
+    "carry": 448
+   }
+  ]
+ },
+ "14": {
+  "n": 14,
+  "par": 4,
+  "yards": 377,
+  "playsLike": 2,
+  "elevFt": 7.0,
+  "his": {
+   "txt": "4i → 155",
+   "gir": 60,
+   "land": 220,
+   "leave": 155,
+   "note": "4i (220)",
+   "flirt": [
+    {
+     "kind": "bunker",
+     "side": "L",
+     "reach": 224,
+     "carry": 244
+    }
+   ]
+  },
+  "sent": {
+   "txt": "Dr → 112",
+   "gir": 86,
+   "land": 265,
+   "flirt": [
+    {
+     "kind": "bunker",
+     "side": "R",
+     "reach": 270,
+     "carry": 286
+    }
+   ]
+  },
+  "cf": {
+   "txt": "5i → 184",
+   "club": "5i",
+   "gir": 58,
+   "land": 193,
+   "leave": 184,
+   "alt": "Driver → 87 (100%) — flirts, coach call",
+   "why": [
+    "58% greens from 181–200",
+    "no wood is clean: Driver flirts with the R bunker 270–286; 2W flirts with the R bunker 270–286; 3W flirts with the R bunker 270–286; 5W flirts with the R bunker 270–286; 4i flirts with the L bunker 224–244"
+   ],
+   "flag": null,
+   "goLeave": null,
+   "goGir": null,
+   "lay": null,
+   "flirt": []
+  },
+  "hazards": [
+   {
+    "kind": "water",
+    "side": "R",
+    "reach": 0,
+    "carry": 44
+   },
+   {
+    "kind": "water",
+    "side": "C",
+    "reach": 46,
+    "carry": 74
+   },
+   {
+    "kind": "water",
+    "side": "R",
+    "reach": 76,
+    "carry": 120
+   },
+   {
+    "kind": "bunker",
+    "side": "L",
+    "reach": 224,
+    "carry": 244
+   },
+   {
+    "kind": "bunker",
+    "side": "R",
+    "reach": 270,
+    "carry": 286
+   },
+   {
+    "kind": "bunker",
+    "side": "R",
+    "reach": 350,
+    "carry": 370
+   }
+  ]
+ },
+ "15": {
+  "n": 15,
+  "par": 5,
+  "yards": 543,
+  "playsLike": 0,
+  "elevFt": -1.4,
+  "his": {
+   "txt": "Dr → lay 80",
+   "gir": 100,
+   "land": 290,
+   "leave": 80,
+   "note": "go ≤235 (lists par 4)",
+   "flirt": []
+  },
+  "sent": {
+   "txt": "Dr → lay 110",
+   "gir": 86,
+   "land": 265,
+   "flirt": [
+    {
+     "kind": "bunker",
+     "side": "L",
+     "reach": 225,
+     "carry": 273
+    }
+   ]
+  },
+  "cf": {
+   "txt": "Dr → go 253",
+   "club": "Dr",
+   "gir": 50,
+   "land": 290,
+   "leave": 253,
+   "alt": "lay up to 110 (86%)",
+   "why": [
+    "the go % is his 220+ band: 2 of 4, a reading",
+    "the go clears both tests: 50% greens from there, and your 2W reaches, so a miss finishes around the green",
+    "tee shot carries across water 49–153 by 15 (carry 290)"
+   ],
+   "flag": null,
+   "goLeave": 253,
+   "goGir": 50,
+   "lay": 110,
+   "flirt": []
+  },
+  "hazards": [
+   {
+    "kind": "water",
+    "side": "R",
+    "reach": 1,
+    "carry": 47
+   },
+   {
+    "kind": "water",
+    "side": "C",
+    "reach": 49,
+    "carry": 153
+   },
+   {
+    "kind": "water",
+    "side": "R",
+    "reach": 155,
+    "carry": 179
+   },
+   {
+    "kind": "bunker",
+    "side": "L",
+    "reach": 225,
+    "carry": 273
+   },
+   {
+    "kind": "water",
+    "side": "R",
+    "reach": 371,
+    "carry": 401
+   },
+   {
+    "kind": "bunker",
+    "side": "R",
+    "reach": 511,
+    "carry": 519
+   },
+   {
+    "kind": "bunker",
+    "side": "C",
+    "reach": 521,
+    "carry": 525
+   },
+   {
+    "kind": "bunker",
+    "side": "R",
+    "reach": 527,
+    "carry": 527
+   },
+   {
+    "kind": "bunker",
+    "side": "L",
+    "reach": 541,
+    "carry": 543
+   }
+  ]
+ },
+ "16": {
+  "n": 16,
+  "par": 4,
+  "yards": 404,
+  "playsLike": -1,
+  "elevFt": -4.2,
+  "his": {
+   "txt": "Dr → 120",
+   "gir": 86,
+   "land": 290,
+   "leave": 120,
+   "note": "Dr 290",
+   "flirt": []
+  },
+  "sent": {
+   "txt": "Dr → 139",
+   "gir": 69,
+   "land": 265,
+   "flirt": []
+  },
+  "cf": {
+   "txt": "Dr → 114",
+   "club": "Dr",
+   "gir": 86,
+   "land": 290,
+   "leave": 114,
+   "alt": "2W → 129 (69%)",
+   "why": [
+    "86% greens from 101–120"
+   ],
+   "flag": null,
+   "goLeave": null,
+   "goGir": null,
+   "lay": null,
+   "flirt": []
+  },
+  "hazards": [
+   {
+    "kind": "water",
+    "side": "R",
+    "reach": 1,
+    "carry": 103
+   },
+   {
+    "kind": "course edge",
+    "side": "L",
+    "reach": 95,
+    "carry": 145
+   },
+   {
+    "kind": "water",
+    "side": "R",
+    "reach": 379,
+    "carry": 403
+   }
+  ]
+ },
+ "17": {
+  "n": 17,
+  "par": 3,
+  "yards": 181,
+  "playsLike": -2,
+  "elevFt": -4.8,
+  "his": {
+   "txt": "—",
+   "gir": 58,
+   "land": null,
+   "note": ""
+  },
+  "sent": {
+   "txt": "5i",
+   "gir": 58,
+   "land": null
+  },
+  "cf": {
+   "txt": "6i",
+   "club": "6i",
+   "gir": 58,
+   "land": null,
+   "clubYds": 187
+  },
+  "hazards": [
+   {
+    "kind": "water",
+    "side": "L",
+    "reach": 84,
+    "carry": 102
+   },
+   {
+    "kind": "water",
+    "side": "C",
+    "reach": 104,
+    "carry": 166
+   }
+  ]
+ },
+ "18": {
+  "n": 18,
+  "par": 4,
+  "yards": 472,
+  "playsLike": 0,
+  "elevFt": 1.0,
+  "his": {
+   "txt": "Dr → 175",
+   "gir": 53,
+   "land": 290,
+   "leave": 175,
+   "note": "",
+   "flirt": []
+  },
+  "sent": {
+   "txt": "Dr → 207",
+   "gir": 31,
+   "land": 265,
+   "flirt": []
+  },
+  "cf": {
+   "txt": "Dr → 182",
+   "club": "Dr",
+   "gir": 58,
+   "land": 290,
+   "leave": 182,
+   "alt": "2W → 197 (58%)",
+   "why": [
+    "58% greens from 181–200"
+   ],
+   "flag": null,
+   "goLeave": null,
+   "goGir": null,
+   "lay": null,
+   "flirt": []
+  },
+  "hazards": [
+   {
+    "kind": "bunker",
+    "side": "R",
+    "reach": 434,
+    "carry": 456
+   }
+  ]
+ }
+}

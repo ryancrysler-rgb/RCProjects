@@ -1,0 +1,43 @@
+@import url("https://fonts.googleapis.com/css2?family=Archivo:ital,wght@1,800&family=Hanken+Grotesk:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap");
+@page{size:3.5in 7in;margin:0}
+html,body{margin:0;background:#FBF9F3;color:#22332B;font-family:"Hanken Grotesk",sans-serif}
+.pg{width:336px;height:672px;overflow:hidden;position:relative;page-break-after:always;background:#FBF9F3}
+header{background:#0E2018;color:#FBF9F3;border-bottom:3px solid #B4EA32}
+header.cv{padding:9px 12px 8px}
+.kick{font:700 7px "JetBrains Mono";letter-spacing:.14em;color:#B4EA32}
+h1{font:800 italic 21px/1 Archivo;margin:3px 0 2px}.sub{font:500 8.6px "JetBrains Mono";color:#C5F2D7}
+table.sum{width:100%;border-collapse:collapse;margin-top:2px}
+.sum th{font:700 6.4px "JetBrains Mono";color:#1E7048;text-align:left;padding:2px 3px;letter-spacing:.05em}
+.sum td{font-size:9.6px;padding:5.4px 3px;border-bottom:1px solid #EFE9DA;white-space:nowrap}
+.sum td.n{font:800 italic 11px Archivo;color:#1E7048;width:13px}.sum td.s{color:#6B5A3E}.sum td.nw{font-weight:700}
+.sum td.g{font:700 8.4px "JetBrains Mono";color:#1E7048}
+tr.chg td{background:#F1F9E0}tr.err td{background:#FBE3DF}tr.err td.s{color:#A3271B;font-weight:700}b.x{color:#A3271B}
+.key{display:flex;gap:9px;padding:4px 9px;font-size:7.6px;align-items:center}.key i{display:inline-block;width:9px;height:9px;margin-right:3px;vertical-align:-1px}
+.tot{margin:4px 9px 0;padding:6px 9px;border:1px dashed #1E7048;font:700 8.6px "JetBrains Mono";line-height:1.4}
+footer{position:absolute;bottom:0;left:0;right:0;padding:3px 9px 4px;font-size:6.3px;line-height:1.25;color:#5F6E64;border-top:1px dashed #C7AF80;background:#FBF9F3}
+/* hole pages */
+.hole header{display:flex;align-items:center;gap:9px;padding:6px 10px}
+.hn{font:800 italic 34px/1 Archivo;color:#B4EA32;min-width:34px;text-align:center}
+.ht{font:700 13px "Hanken Grotesk";margin-top:1px}
+.tags{margin-top:2px;display:flex;gap:4px}.tg{font:700 6.4px "JetBrains Mono";letter-spacing:.08em;padding:2px 5px;transform:skewX(-10deg)}
+.tg.e{background:#A3271B;color:#fff}.tg.c{background:#B4EA32;color:#0E2018}
+.body{display:flex;gap:7px;padding:6px 7px 0}
+.ph img{display:block;border:1px solid #0E2018}
+.tx{flex:1;min-width:0}
+.pb{border-left:3px solid #C7AF80;padding:2px 0 3px 5px;margin-bottom:4px}
+.pb.cf{border-left-color:#B4EA32;background:#F1F9E0}.pb.his{border-left-color:#22332B}
+.lb{font:700 6.2px "JetBrains Mono";letter-spacing:.1em;color:#5F6E64}
+.pl{display:flex;justify-content:space-between;align-items:baseline}.pl b{font-size:11.6px}.pl i{font:700 8.6px "JetBrains Mono";font-style:normal;color:#1E7048}
+.nt{font-size:7.4px;color:#5F6E64;line-height:1.25}
+.fl{font-size:7.4px;color:#A3271B;font-weight:700;line-height:1.25}
+.why{font-size:8.3px;line-height:1.35;margin:5px 0 4px;color:#22332B}
+.sh{font:700 6.2px "JetBrains Mono";letter-spacing:.1em;color:#1E7048;margin-top:5px;border-top:1px dashed #C7AF80;padding-top:3px}
+ul.hz{margin:2px 0 0;padding-left:10px;font:500 7.4px/1.35 "JetBrains Mono"}
+.nm{font-size:7.8px;line-height:1.3;margin-top:1px}
+/* text pages */
+.box{margin:8px 9px 0;padding:7px 9px;font-size:8.9px;line-height:1.38}
+.box h2{font:800 italic 12px Archivo;margin:0 0 3px}
+.e{background:#FBE3DF;border-left:4px solid #A3271B}.e h2{color:#A3271B}
+.c{background:#0E2018;color:#E3F8EC}.c h2{color:#CDF36A}.c b{color:#CDF36A}
+.box ul{margin:3px 0 0;padding-left:12px}.box li{margin:2px 0}
+.p{background:#fff;border:1px solid #E5DDC9}.p h2{color:#1E7048}
