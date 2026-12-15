@@ -36,3 +36,26 @@ Key = a Network secret for api.golfkit.dev (the proxy adds it; scripts send a pl
   or lay back by 15) flagged 10 of 14 holes with a mapped hazard inside the 15-yd margin. CAVEATS: 265 is a bag TOTAL, the rule needs
   CARRY; long lateral water reads as one huge "carry" (needs side + line logic, not a carry test); landing is along the centre line,
   no dispersion, wind or roll. No GolfKit numbers are kept here (their terms: no storing); re-run `gk.py` calls to see them again.
+
+## CROSS-CHECK 2026-12-15 — Reid Korody, Gate City R1, Forest Oaks (course 83, Championship Tees M)
+
+Owner: "cross check shot by shot we submitted with Golfkits map … see how we can use this system."
+Only ONE shot round is on file at Forest Oaks (Gate City R1, 72; report_inputs request 264b3903, the 4 sent
+Raws are rebuilds of it). Scripts: `xcheck.py` (tee shot laid on the mapped centerline: landing lie, yards
+left vs his next shot, hazards near the landing) and `nn4check.py` (NN4 15-yd margin per tee shot, the mapped
+hazards moved by the day's tee shift). GolfKit's numbers were shown on screen only, not saved (terms).
+
+What it showed (counts, no GolfKit yardages kept):
+- Card: the mapped Championship Tees total = his card total exactly; single holes differ up to 24 yd (tee of the day).
+- Distances: yards left after the tee shot agree with his recorded next shot within ~10 yd on 6 of the 15
+  par 4/5 holes; 5 holes disagree a lot (2nd shot played short/wide, a chip-out, or a data error) — a cross-check flag.
+- Lies: a centerline landing cannot see a miss left/right: 5 tee shots he recorded Rough/Recovery land on mapped
+  fairway on the line. Grading lies needs GPS end points, which his CSV does not carry.
+- Par 3s: his file labels some approach/fringe finishes "Fairway" where the map says green or short of it.
+- NN4: 10 of 18 tee shots finished inside a mapped hazard's reach–carry span (2 of them lateral water that
+  runs along the hole), 4 more within 15 yd of one; 6 clear. Not a grade: his distances are totals (not carry),
+  with no side — a literal NN4 grade needs carry + side (GPS).
+Uses: (a) pre-round plans (hazard carry per tee club, lay-up leave, plays-like) — the best fit;
+(b) literal NN4 + lie grading for shot files with GPS; (c) a data-error flag on submitted rounds.
+All three are blocked for anything we keep (plans, reports) by the no-storage terms until Grassy answers.
+Spend: ~$0.20 of the $0.999 credit.
