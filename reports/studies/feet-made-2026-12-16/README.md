@@ -7,3 +7,9 @@ data/qschool-2026 full-field-inhouse (644 rounds). Run: python3 count.py tour.js
 
 ## Our players (2026-12-16, owner "Count our players")
 players.py reads RCProjects data/players-2026 house shot tables (Cameron Smith 40 rounds, metres for distances, putts in feet; Laurie Canter 38 of 39 — one round has a putt with no length; Dustin Johnson 12) and the graded shot tables on sent reports (report_inputs kind 'shots': Carson Klawonn 6, Reid Korody 2, Alanna Tee 2). players.json = every putt.
+
+## Second pass (owner "There should be a ton of shot by shot rounds … Reid mostly in builder")
+clippd.py reads every Clippd shot file (builder report_inputs bodies + rc-greenlight uploads CSV/XLSX), de-duplicated by every shot distance.
+Reid Korody 29 rounds (28 Clippd + Jonathan's Landing graded table; JL PDF text not a table), Carson Klawonn 11 (a Reid file uploaded on
+his account dropped), Alanna Tee 8 tournament rounds (3 practice rounds left out). Cam/Laurie/Dustin unchanged: every 2026 shot file on
+record is already in their season tables (Drive checked; Australian events and Mauritius are card-only). players-all.json + players-summary.json.

@@ -1,0 +1,72 @@
+Hole,Par,Distance,Score,Shot ID,Category,Club,Start Lie,End Lie,Shot Distance,Shot Quality
+1,4,394,6,1,OTT,4 Iron,Tee,Recovery,264 yds,45
+1,4,394,6,2,APP,Lob Wedge,Recovery,Fairway,38 yds,51
+1,4,394,6,3,APP,Lob Wedge,Fairway,Fairway,64 yds,15
+1,4,394,6,4,ARG,Lob Wedge,Fairway,Fairway,4 yds,7
+1,4,394,6,5,ARG,Lob Wedge,Fairway,Green,25 yds,153
+1,4,394,6,6,PUTT,Putter,Green,In The Hole,3 ft,103
+2,3,168,3,1,APP,9 Iron,Tee,Rough,160 yds,44
+2,3,168,3,2,ARG,Lob Wedge,Rough,Green,14 yds,99
+2,3,168,3,3,PUTT,Putter,Green,In The Hole,6 ft,130
+3,4,383,4,1,OTT,5 Wood,Tee,Fairway,265 yds,112
+3,4,383,4,2,APP,Gap Wedge,Fairway,Green,122 yds,84
+3,4,383,4,3,PUTT,Putter,Green,Green,19 ft,79
+3,4,383,4,4,PUTT,Putter,Green,In The Hole,1 ft,100
+4,3,189,3,1,APP,7 Iron,Tee,Green,189 yds,135
+4,3,189,3,2,PUTT,Putter,Green,Green,14 ft,66
+4,3,189,3,3,PUTT,Putter,Green,In The Hole,2 ft,101
+5,5,535,4,1,OTT,Driver,Tee,Fairway,310 yds,114
+5,5,535,4,2,APP,5 Iron,Fairway,Rough,228 yds,34
+5,5,535,4,3,ARG,Lob Wedge,Rough,Green,36 yds,116
+5,5,535,4,4,PUTT,Putter,Green,In The Hole,10 ft,157
+6,4,435,5,1,OTT,Driver,Tee,Fairway,285 yds,112
+6,4,435,5,2,APP,9 Iron,Fairway,Green,161 yds,77
+6,4,435,5,3,PUTT,Putter,Green,Green,39 ft,52
+6,4,435,5,4,PUTT,Putter,Green,Green,7 ft,45
+6,4,435,5,5,PUTT,Putter,Green,In The Hole,1 ft,100
+7,4,435,4,1,OTT,Driver,Tee,Fairway,301 yds,117
+7,4,435,4,2,APP,Gap Wedge,Fairway,Green,139 yds,85
+7,4,435,4,3,PUTT,Putter,Green,Green,22 ft,84
+7,4,435,4,4,PUTT,Putter,Green,In The Hole,1 ft,100
+8,4,327,5,1,OTT,4 Iron,Tee,Rough,166 yds,41
+8,4,327,5,2,APP,9 Iron,Rough,Green,161 yds,120
+8,4,327,5,3,PUTT,Putter,Green,Green,27 ft,52
+8,4,327,5,4,PUTT,Putter,Green,Green,7 ft,45
+8,4,327,5,5,PUTT,Putter,Green,In The Hole,1 ft,100
+9,4,424,4,1,OTT,Driver,Tee,Fairway,283 yds,113
+9,4,424,4,2,APP,9 Iron,Fairway,Green,146 yds,88
+9,4,424,4,3,PUTT,Putter,Green,Green,27 ft,44
+9,4,424,4,4,PUTT,Putter,Green,In The Hole,6 ft,130
+10,4,433,4,1,OTT,3 Wood,Tee,Fairway,297 yds,116
+10,4,433,4,2,APP,Pitching Wedge,Fairway,Green,134 yds,129
+10,4,433,4,3,PUTT,Putter,Green,Green,9 ft,57
+10,4,433,4,4,PUTT,Putter,Green,In The Hole,1 ft,100
+11,4,403,4,1,OTT,3 Wood,Tee,Fairway,268 yds,111
+11,4,403,4,2,APP,Pitching Wedge,Fairway,Rough,136 yds,25
+11,4,403,4,3,ARG,Lob Wedge,Rough,Green,12 yds,89
+11,4,403,4,4,PUTT,Putter,Green,In The Hole,8 ft,145
+12,4,361,4,1,OTT,5 Wood,Tee,Fairway,273 yds,113
+12,4,361,4,2,APP,Lob Wedge,Fairway,Green,90 yds,87
+12,4,361,4,3,PUTT,Putter,Green,Green,16 ft,72
+12,4,361,4,4,PUTT,Putter,Green,In The Hole,1 ft,100
+13,3,140,3,1,APP,Gap Wedge,Tee,Green,140 yds,100
+13,3,140,3,2,PUTT,Putter,Green,Green,19 ft,79
+13,3,140,3,3,PUTT,Putter,Green,In The Hole,1 ft,100
+14,4,364,4,1,OTT,5 Iron,Tee,Fairway,225 yds,98
+14,4,364,4,2,APP,Gap Wedge,Fairway,Green,128 yds,72
+14,4,364,4,3,PUTT,Putter,Green,Green,34 ft,98
+14,4,364,4,4,PUTT,Putter,Green,In The Hole,1 ft,100
+15,4,455,3,1,OTT,Driver,Tee,Fairway,311 yds,119
+15,4,455,3,2,APP,Gap Wedge,Fairway,Green,147 yds,132
+15,4,455,3,3,PUTT,Putter,Green,In The Hole,9 ft,151
+16,5,475,4,1,OTT,Driver,Tee,Rough,267 yds,54
+16,5,475,4,2,APP,5 Iron,Rough,Fairway,193 yds,115
+16,5,475,4,3,ARG,Lob Wedge,Fairway,Green,18 yds,60
+16,5,475,4,4,PUTT,Putter,Green,In The Hole,8 ft,145
+17,3,211,4,1,APP,4 Iron,Tee,Rough,224 yds,52
+17,3,211,4,2,ARG,Lob Wedge,Rough,Green,19 yds,41
+17,3,211,4,3,PUTT,Putter,Green,Green,17 ft,79
+17,3,211,4,4,PUTT,Putter,Green,In The Hole,1 ft,100
+18,4,408,3,1,OTT,3 Wood,Tee,Fairway,278 yds,114
+18,4,408,3,2,APP,Gap Wedge,Fairway,Green,131 yds,175
+18,4,408,3,3,PUTT,Putter,Green,In The Hole,4 ft,109

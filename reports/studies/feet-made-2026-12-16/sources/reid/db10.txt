@@ -1,0 +1,72 @@
+Hole	Par	Distance	Score	Shot ID	Category	Club	Start Lie	End Lie	Shot Distance	Shot Quality														
+1	4	426	5	1	OTT	Driver	Tee	Recovery	296 yds	51														
+1	4	426	5	2	APP	W50	Recovery	Fairway	113 yds	105														
+1	4	426	5	3	ARG	W54	Fairway	Green	21 yds	43														
+1	4	426	5	4	PUTT	Putter	Green	Green	13 ft	67														
+1	4	426	5	5	PUTT	Putter	Green	In The Hole	1 ft	100														
+2	4	455	4	1	OTT	Driver	Tee	Fairway	300 yds	117														
+2	4	455	4	2	APP	Pitching Wedge	Fairway	Green	146 yds	82														
+2	4	455	4	3	PUTT	Putter	Green	Green	40 ft	105														
+2	4	455	4	4	PUTT	Putter	Green	In The Hole	1 ft	100														
+3	5	552	5	1	OTT	2 Wood	Tee	Fairway	232 yds	65														
+3	5	552	5	2	APP	4 Iron	Fairway	Fairway	194 yds	96														
+3	5	552	5	3	APP	Pitching Wedge	Fairway	Fairway	132 yds	34														
+3	5	552	5	4	ARG	W50	Fairway	Green	17 yds	98														
+3	5	552	5	5	PUTT	Putter	Green	In The Hole	6 ft	131														
+4	3	170	3	1	APP	6 Iron	Tee	Green	168 yds	114														
+4	3	170	3	2	PUTT	Putter	Green	Green	19 ft	82														
+4	3	170	3	3	PUTT	Putter	Green	In The Hole	1 ft	100														
+5	4	340	4	1	OTT	4 Iron	Tee	Fairway	210 yds	90														
+5	4	340	4	2	APP	Pitching Wedge	Fairway	Green	134 yds	116														
+5	4	340	4	3	PUTT	Putter	Green	Green	13 ft	67														
+5	4	340	4	4	PUTT	Putter	Green	In The Hole	1 ft	100														
+6	3	186	4	1	APP	5 Iron	Tee	Bunker	184 yds	37														
+6	3	186	4	2	ARG	Lob Wedge	Bunker	Green	24 yds	59														
+6	3	186	4	3	PUTT	Putter	Green	Green	19 ft	80														
+6	3	186	4	4	PUTT	Putter	Green	In The Hole	1 ft	100														
+7	5	545	4	1	OTT	Driver	Tee	Fairway	295 yds	111														
+7	5	545	4	2	APP	5 Wood	Fairway	Fringe	244 yds	124														
+7	5	545	4	3	ARG	Putter	Fringe	Green	14 yds	63														
+7	5	545	4	4	PUTT	Putter	Green	In The Hole	7 ft	139														
+8	4	446	3	1	OTT	Driver	Tee	Rough	288 yds	86														
+8	4	446	3	2	APP	8 Iron	Rough	Green	160 yds	130														
+8	4	446	3	3	PUTT	Putter	Green	In The Hole	19 ft	184														
+9	4	348	4	1	OTT	4 Iron	Tee	Fairway	248 yds	103														
+9	4	348	4	2	APP	Lob Wedge	Fairway	Fringe	92 yds	58														
+9	4	348	4	3	ARG	Putter	Fringe	Green	9 yds	93														
+9	4	348	4	4	PUTT	Putter	Green	In The Hole	2 ft	101														
+10	4	400	4	1	OTT	Driver	Tee	Fairway	301 yds	123														
+10	4	400	4	2	APP	Lob Wedge	Fairway	Green	94 yds	93														
+10	4	400	4	3	PUTT	Putter	Green	Green	16 ft	76														
+10	4	400	4	4	PUTT	Putter	Green	In The Hole	1 ft	100														
+11	3	188	2	1	APP	6 Iron	Tee	Fringe	188 yds	85														
+11	3	188	2	2	ARG	Putter	Fringe	In The Hole	10 yds	193														
+12	5	515	5	1	OTT	Driver	Tee	Fairway	285 yds	96														
+12	5	515	5	2	APP	5 Wood	Fairway	Fairway	235 yds	108														
+12	5	515	5	3	ARG	W54	Fairway	Green	18 yds	47														
+12	5	515	5	4	PUTT	Putter	Green	Green	11 ft	61														
+12	5	515	5	5	PUTT	Putter	Green	In The Hole	1 ft	100														
+13	4	360	3	1	OTT	5 Iron	Tee	Fairway	229 yds	98														
+13	4	360	3	2	APP	W50	Fairway	Green	135 yds	108														
+13	4	360	3	3	PUTT	Putter	Green	In The Hole	14 ft	175														
+14	4	470	5	1	OTT	Driver	Tee	Rough	292 yds	85														
+14	4	470	5	2	APP	7 Iron	Rough	Green	210 yds	74														
+14	4	470	5	3	PUTT	Putter	Green	Green	102 ft	100														
+14	4	470	5	4	PUTT	Putter	Green	Green	7 ft	50														
+14	4	470	5	5	PUTT	Putter	Green	In The Hole	1 ft	100														
+15	4	324	4	1	OTT	4 Iron	Tee	Fairway	207 yds	89														
+15	4	324	4	2	APP	W50	Fairway	Green	117 yds	100														
+15	4	324	4	3	PUTT	Putter	Green	Green	16 ft	73														
+15	4	324	4	4	PUTT	Putter	Green	In The Hole	1 ft	100														
+16	3	180	3	1	APP	7 Iron	Tee	Green	173 yds	113														
+16	3	180	3	2	PUTT	Putter	Green	Green	22 ft	86														
+16	3	180	3	3	PUTT	Putter	Green	In The Hole	1 ft	100														
+17	5	535	5	1	OTT	Driver	Tee	Fairway	277 yds	96														
+17	5	535	5	2	APP	8 Iron	Fairway	Fairway	158 yds	58														
+17	5	535	5	3	APP	W54	Fairway	Green	92 yds	77														
+17	5	535	5	4	PUTT	Putter	Green	Green	22 ft	60														
+17	5	535	5	5	PUTT	Putter	Green	In The Hole	5 ft	121														
+18	4	453	4	1	OTT	Driver	Tee	Fairway	315 yds	124														
+18	4	453	4	2	APP	Pitching Wedge	Fairway	Fairway	155 yds	30														
+18	4	453	4	3	ARG	W54	Fairway	Green	24 yds	157														
+18	4	453	4	4	PUTT	Putter	Green	In The Hole	2 ft	101

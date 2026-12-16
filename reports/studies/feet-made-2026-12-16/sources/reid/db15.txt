@@ -1,0 +1,81 @@
+Home		Performance		Teams	What	To	Work On		Add	activity	3
+Scorecard Round Insights	Shot	by Shot									Reid Korody
+Reid 22 Nov	Korody 2026 at 7:42	PM - Jonathans	Landing	CC - Match
+Round of	Golf at				Fairways		Greens
+Jonathans	Landing	CC -…		Round Score	Hit 77%	Hit	61%			100	99 78
+Clippd Round	Tee:	Plates (M)		68 -2 18 Holes	Up & Down 88%	One	Putts 44%	94 Shot	Quality	50 0	OTT APP
+Hole	Par	Distance	Score	Shot ID	Category	Club	Start Lie	End	Lie	Shot Distance	Shot Quality
+1	5	522	5	1	OTT	Driver	Tee	Recovery		272 yds	33
+1	5	522	5	2	APP	W54	Recovery	Fairway		50 yds	70
+1	5	522	5	3	APP	5 Iron	Fairway	Green		191 yds	119
+1	5	522	5	4	PUTT	Putter	Green	Green		28 ft	91
+1	5	522	5	5	PUTT	Putter	Green	In Hole	The	1 ft	100
+Home	Performance	Teams	What	To	Work On	3
+Scorecard Round Insights 2	Shot by Shot 5 530	5 1	OTT	Driver	Tee Fairway 250	yds 80
+2	5 530	5 2	APP	6 Iron	Fairway Fairway 172	yds 68
+2	5 530	5 3	APP	W54	Fairway Green 110	yds 94
+2	5 530	5 4	PUTT	Putter	Green Green 13	ft 70
+2	5 530	5 5	PUTT	Putter	In The Green 1 ft Hole	100
+3	4 438	4 1	OTT	Driver	Tee Fairway 304	yds 121
+3	4 438	4 2	APP	9 Iron	Fairway Green 136	yds 89
+3	4 438	4 3	PUTT	Putter	Green Green 21	ft 83
+3	4 438	4 4	PUTT	Putter	In The Green 1 ft Hole	100
+4	3 155	3 1	APP	8 Iron	Tee Green 170	yds 78
+4	3 155	3 2	PUTT	Putter	Green Green 50	ft 76
+4	3 155	3 3	PUTT	Putter	In The Green 5 ft Hole	120
+Home	Performance	Teams	What	To	Work On	3
+Scorecard Round Insights 5	Shot by Shot 4 358	4 1	OTT	4 Iron	Tee Fairway 232	yds 100
+5	4 358	4 2	APP	Pitching Wedge	Fairway Green 132	yds 81
+5	4 358	4 3	PUTT	Putter	Green Green 22	ft 87
+5	4 358	4 4	PUTT	Putter	In The Green 1 ft Hole	100
+6	4 439	3 1	OTT	Driver	Tee Fairway 315	yds 125
+6	4 439	3 2	APP	W54	Fairway Green 124	yds 104
+6	4 439	3 3	PUTT	Putter	In The Green 13 Hole	ft 171
+7	4 370	4 1	OTT 5	Wood	Tee Fairway 242	yds 105
+7	4 370	4 2	APP	Pitching Wedge	Fairway Fairway 129	yds 49
+7	4 370	4 3	ARG	Lob Wedge	Fairway Green 14	yds 59
+7	4 370	4 4	PUTT	Putter	In The Green 7 ft Hole	138
+Home	Performance	Teams	What	To	Work On	3
+Scorecard Round Insights 8	Shot by Shot 4 336	4 1	OTT 5	Wood	Tee Fairway 253	yds 106
+8	4 336	4 2	APP	Lob Wedge	Fairway Green 87	yds 97
+8	4 336	4 3	PUTT	Putter	Green Green 13	ft 66
+8	4 336	4 4	PUTT	Putter	In The Green 1 ft Hole	100
+9	3 122	3 1	APP	W50	Tee Fringe 135	yds 51
+9	3 122	3 2	ARG	Putter	Fringe Green 13	yds 110
+9	3 122	3 3	PUTT	Putter	In The Green 1 ft Hole	100
+10	5 523	4 1	OTT	Driver	Tee Rough 253	yds 62
+10	5 523	4 2	APP	5 Iron	Rough Fairway 162	yds 86
+10	5 523	4 3	APP	W54	Fairway Fringe 102	yds 60
+10	5 523	4 4	ARG	Putter	In The Fringe 6 yds Hole	185
+11	3 202	4 1	APP	5 Iron	Tee Bunker 194	yds 44
+Home	Performance	Teams	What	To	Work On	3
+Scorecard Round Insights 11	Shot by Shot 3 202	4 2	ARG	Lob Wedge	Bunker Fringe 30	yds 22
+11	3 202	4 3	ARG	Putter	Fringe Green 21	yds 40
+11	3 202	4 4	PUTT	Putter	In The Green 11 Hole	ft 163
+12	4 426	4 1	OTT	Driver	Tee Fairway 296	yds 119
+12	4 426	4 2	APP	W50	Fairway Green 131	yds 116
+12	4 426	4 3	PUTT	Putter	Green Green 11	ft 64
+12	4 426	4 4	PUTT	Putter	In The Green 1 ft Hole	100
+13	4 285	3 1	OTT	Driver	Tee Bunker 277	yds 111
+13	4 285	3 2	ARG	Lob Wedge	Bunker Green 7 yds	147
+13	4 285	3 3	PUTT	Putter	In The Green 3 ft Hole	103
+14	3 220	3 1	APP	5 Iron	Tee Fringe 223	yds 92
+Home	Performance	Teams	What	To	Work On	3
+Scorecard Round Insights 14	Shot by Shot 3 220	3 2	ARG	Putter	Fringe Green 10	yds 101
+14	3 220	3 3	PUTT	Putter	In The Green 1 ft Hole	100
+15	4 320	4 1	OTT	5 Iron	Tee Fairway 207	yds 90
+15	4 320	4 2	APP	W54	Fairway Green 113	yds 68
+15	4 320	4 3	PUTT	Putter	Green Green 29	ft 94
+15	4 320	4 4	PUTT	Putter	In The Green 1 ft Hole	100
+16	3 239	3 1	APP	4 Iron	Tee Fairway 209	yds 52
+16	3 239	3 2	ARG	W50	Fairway Green 32	yds 121
+16	3 239	3 3	PUTT	Putter	In The Green 6 ft Hole	130
+17	4 405	4 1	OTT 5	Wood	Tee Fairway 276	yds 115
+17	4 405	4 2	APP	W50	Fairway Fairway 134	yds 44
+17	4 405	4 3	ARG	W50	Fairway Green 14	yds 130
+Home	Performance	Teams	What	To	Work On	3
+Scorecard Round Insights 17	Shot by Shot 4 405	4 4	PUTT	Putter	In The Green 1 ft Hole	100
+18	4 481	4 1	OTT	Driver	Tee Fairway 309	yds 122
+18	4 481	4 2	APP	8 Iron	Fairway Green 182	yds 96
+18	4 481	4 3	PUTT	Putter	Green Green 26	ft 80
+18	4 481	4 4	PUTT	Putter	In The Green 4 ft Hole	109
