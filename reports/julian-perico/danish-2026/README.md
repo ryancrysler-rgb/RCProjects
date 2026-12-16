@@ -14,3 +14,14 @@ Built 2026-12-16 at the owner's request ("do a 4 round raw with a tournament sum
   "Danish Golf Championship · R<n>" (course in the footnote); tee-shot distance copied from each stroke's own measured
   Shot Distance; summary page 2 rows tightened to fit four rounds; summary footnote names the real sources.
 - Rebuild: `cd build && node conv.js && for R in 1 2 3 4; do node raw.js $R $PWD/raw-perico-r$R.html; done && node sum.js $PWD/summary-perico-danish.html`
+
+## Rebuilt 2026-12-16 (evening): PW 155 bag, Rev 437 builder code, Clutch Putting Rating
+- Bag (owner: "i would also assume he hits PW 155 so anything inside 155 is most likely a wedge"): `build/bag-perico.json`,
+  Driver 282 · 3W 249 · 4i 222 · 5i 212 · 6i 201 · 7i 189 · 8i 177 · 9i 165 · PW 155, wedge ceiling 155 (an estimate).
+- Built on the Rev 437 code (rc-greenlight branch claude/exciting-bardeen-faa85u): the tee distance, the header tiles and
+  summary page 2 fit are now the builder's own fixes, so the handcraft adjustments above are no longer needed (raw.js still
+  shortens the event line). Header: "Danish Golf Championship · Great Northern · R<n>"; R4 Place T13 · 279 (−9) thru R4.
+- CLUTCH PUTTING RATING (owner: "Let's call it Clutch Putting Rating" · "put it in the builder and the Perico report"):
+  feet of putts holed ÷ feet putted, printed like a batting average. R1 .220 · R2 .243 · R3 .130 · R4 .423 · week .236
+  (332 of 1,408 feet holed). Tour .222, winners .257. (The .237 said earlier in the session was from per-round feet rounded
+  to the foot; these are exact.)

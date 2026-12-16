@@ -1,0 +1,54 @@
+{
+ "source": "Julian Perico: PW 155 yd (owner 2026-12-16: \"i would also assume he hits PW 155 so anything inside 155 is most likely a wedge\"); 4i-9i moved up the same 13 yd so the tour-average gaps stay; driver and 3-wood at TrackMan PGA Tour average carries (the tracker measures every drive). An ESTIMATE.",
+ "bag": {
+  "units": "yd",
+  "clubs": [
+   {
+    "name": "Driver",
+    "total": 282,
+    "tee": true
+   },
+   {
+    "name": "3W",
+    "total": 249,
+    "tee": true
+   },
+   {
+    "name": "4i",
+    "total": 222,
+    "tee": false
+   },
+   {
+    "name": "5i",
+    "total": 212,
+    "tee": false
+   },
+   {
+    "name": "6i",
+    "total": 201,
+    "tee": false
+   },
+   {
+    "name": "7i",
+    "total": 189,
+    "tee": false
+   },
+   {
+    "name": "8i",
+    "total": 177,
+    "tee": false
+   },
+   {
+    "name": "9i",
+    "total": 165,
+    "tee": false
+   },
+   {
+    "name": "PW",
+    "total": 155,
+    "tee": true
+   }
+  ]
+ },
+ "wedgeMaxYd": 155
+}

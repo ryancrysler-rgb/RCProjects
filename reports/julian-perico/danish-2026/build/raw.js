@@ -4,7 +4,7 @@
 const fs = require('fs'), path = require('path'); const ROOT = '/home/user/rc-greenlight'; const A = (f) => require(path.join(ROOT, 'automation', f));
 const RF = A('raw-facts.js'), SC = A('shot-csv.js'), M = A('metrics.js'), RP = A('round-patterns.js'), RB = A('raw-report-builder.js'), BC = A('bag-clubs.js'), SR = A('summary-rules.js'), DS = A('data-slot.js');
 const [R, out, dry] = process.argv.slice(2); const W = __dirname;
-const bag = JSON.parse(fs.readFileSync(W + '/bag-tour-average.json', 'utf8'));
+const bag = JSON.parse(fs.readFileSync(W + '/bag-perico.json', 'utf8'));
 const card = JSON.parse(fs.readFileSync(W + '/card.json', 'utf8')), hs = JSON.parse(fs.readFileSync(W + '/holestats.json', 'utf8'));
 const H = SC.parse(fs.readFileSync(`${W}/perico-r${R}.csv`, 'utf8')).holes;
 // The reader fills a stroke's travel (distYd) only when the file has no start-distance column; the tracker file has one, so the
@@ -23,10 +23,10 @@ if (fs.existsSync(aiFile)) { const r = RF.render(JSON.parse(fs.readFileSync(aiFi
   if (r.problems.length) { console.error(JSON.stringify(r.problems, null, 1)); if (!dry) process.exit(3); } } if (dry && !ai.decisions) ai.decisions = Object.fromEntries(Array.from({ length: 18 }, (_, i) => [String(i + 1), 'x']));
 const tpS = (x) => x === 0 ? 'E' : (x > 0 ? '+' + x : String(x));
 const yards = card.course.reduce((a, c) => a + c[2], 0);
-const rd = RB.buildRawReportData({ player: 'Julian Perico', event: `Danish Golf Championship · R${R}`, par, yards,
+const rd = RB.buildRawReportData({ player: 'Julian Perico', event: `Danish Golf Championship · Great Northern · R${R}`, par, yards,
   round: { score, toPar: tpS(score - par), note: '' }, putts: sm.putts.value, birdies: sm.counts.birdies, holes: H, plan: null, facets: null, summary: sm, patterns: p,
   wedgeMaxYd: bag.wedgeMaxYd, totals: { fw: sm.fairways.display, par, yards, gir: sm.gir.display, putts: sm.putts.value, flags: '' },
-  footnote: 'Great Northern, Kerteminde · Shots: the tour’s shot tracker, every hole checked against the official card · Clubs: the tracker names none, so every club is read from the tour-average bag (TrackMan PGA TOUR carries), an ESTIMATE · field = the tracker’s own average on each hole this round',
+  footnote: 'Shots: the tour’s shot tracker, every hole checked against the official card · Clubs: the tracker names none, so every club is read from an estimated bag: PW 155 yd (wedges inside 155), irons at tour-average gaps above it, driver and 3W at TrackMan PGA TOUR average · field = the tracker’s own average on each hole this round',
   identity: 'RC Greenlight · Raw', decisionGained: null, inBand: null, bandsFrom: 0, ai, bag: bag.bag });
 rd.roundNumber = +R;
 const priors = []; for (let n = 1; n < +R; n++) { const s = Object.values(card.cards[n].holes).reduce((a, v) => a + v[1], 0); priors.push({ score: s, toPar: tpS(s - 72) }); }
