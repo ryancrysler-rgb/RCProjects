@@ -25,3 +25,4 @@ Built 2026-12-16 at the owner's request ("do a 4 round raw with a tournament sum
   feet of putts holed ÷ feet putted, printed like a batting average. R1 .220 · R2 .243 · R3 .130 · R4 .423 · week .236
   (332 of 1,408 feet holed). Tour .222, winners .257. (The .237 said earlier in the session was from per-round feet rounded
   to the foot; these are exact.)
+- Tee penalties: R2 1 (H7), R4 1 (H9) — the tour file's drop row after the tee shot, counted since Rev 437 (it printed 0).
