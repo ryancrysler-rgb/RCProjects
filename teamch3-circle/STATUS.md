@@ -325,3 +325,4 @@ Reusable 8.5 x 11 gift card in `gift-cards/` (template, fonts, logos, render scr
 
 - Dec 15: TeamFLO Alumni one-pager PDF made (teamflo-onepagers/). Not posted anywhere.
 - Dec 15: TeamFLO Elite Team one-pager PDF made (teamflo-onepagers/). Not posted anywhere.
+- Dec 16: workflow test coach added: Scott (scottg@ch3performancegolf.com, member 103389156) in Coaches · CH3 Dubai (167198). Invitation sent; 13 spaces (no Elite); workflow added Coach + CH3 Dubai tags. Moderator flags still to set by hand.

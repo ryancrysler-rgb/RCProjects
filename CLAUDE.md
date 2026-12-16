@@ -59,6 +59,7 @@ Detailed history lives in `teamch3-circle/STATUS.md` (read it first when resumin
 
 ## Recent work log
 - Dec 14: custom domain live; 12 Days of Christmas challenge posted in CH3 Dubai (post 39339711).
+- Dec 16: CH3 Dubai coach Scott (scottg@ch3performancegolf.com, member 103389156) added via Coaches · CH3 Dubai (access group 167198) to test the coach workflow; tags applied.
 - Dec 15: CH3 Dubai Nov/Dec 2026 newsletter posted in CH3 Dubai (post 39388475, PDF + 7 page images),
   files in `teamch3-circle/ch3-dubai/newsletter/`. TeamFLO Alumni and Elite Team one-pagers built.
 
