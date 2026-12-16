@@ -326,3 +326,4 @@ Reusable 8.5 x 11 gift card in `gift-cards/` (template, fonts, logos, render scr
 - Dec 15: TeamFLO Alumni one-pager PDF made (teamflo-onepagers/). Not posted anywhere.
 - Dec 15: TeamFLO Elite Team one-pager PDF made (teamflo-onepagers/). Not posted anywhere.
 - Dec 16: workflow test coach added: Scott (scottg@ch3performancegolf.com, member 103389156) in Coaches · CH3 Dubai (167198). Invitation sent; 13 spaces (no Elite); workflow added Coach + CH3 Dubai tags. Moderator flags still to set by hand.
+- Dec 16: Sean Fitzpatrick Development Session posted in Global Basecamp (post 39429637), same format as the Dec 3 playing lesson: YouTube video leads (FeUVpBE6-20, published by Riverside), no cover, takeaways list, comment question. Pinned, truncation off. Topics Long game 610841, Short game 610842, Putting 610843.
