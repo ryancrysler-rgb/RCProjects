@@ -7,3 +7,4 @@ Restore in a new container: `cd rc-greenlight && git am /path/to/RCProjects/pend
 Delete a patch from here once its commit is pushed to rc-greenlight.
 
 - 0001: memory note, Rev 435 held (CLAUDE.md "Current state").
+- 0002: memory note, Rev 435 in docs/memory/rev-history.md + how held work is saved.
