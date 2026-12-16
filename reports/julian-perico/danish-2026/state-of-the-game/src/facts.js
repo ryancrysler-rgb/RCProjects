@@ -1,0 +1,10 @@
+'use strict';
+const fs = require('fs'), A = (f) => require('/home/user/rc-greenlight/automation/' + f);
+const TS = A('tournament-summary.js'), SR = A('summary-rules.js');
+const W = process.env.W || require('path').join(__dirname, '../../build');
+const rows = [1, 2, 3, 4].map((R) => ({ report_data: JSON.parse(fs.readFileSync(`${W}/rd-r${R}.json`, 'utf8')), link: null }));
+const data = TS.assemble(rows, { playerName: 'Julian Perico', event: 'Danish Golf Championship', finish: 'T13' });
+const bag = JSON.parse(fs.readFileSync(W + '/bag-perico.json', 'utf8'));
+data.rulesPage = SR.page([1, 2, 3, 4].map((R) => { const g = JSON.parse(fs.readFileSync(`${W}/graded-r${R}.json`, 'utf8')); return { n: R, holes: g.holes, source: 'files', order: g.order }; }), { units: 'yd', wedgeMaxYd: bag.wedgeMaxYd });
+fs.writeFileSync(process.argv[2] || 'week.json', JSON.stringify(data, null, 1));
+console.log(Object.keys(data));
