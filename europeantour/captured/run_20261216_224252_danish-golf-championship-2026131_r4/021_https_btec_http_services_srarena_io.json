@@ -1,0 +1,81 @@
+{
+  "data": {
+    "getGolfMedia3DShots": [
+      {
+        "__typename": "GolfTeam3DShot",
+        "x": 603179.1060203821,
+        "y": null,
+        "z": 6147193.927661889,
+        "addressing": false,
+        "provisionalIndex": null,
+        "ballHoled": false,
+        "isApproximate": false,
+        "strokeNo": 0,
+        "holeNo": 3,
+        "surfaceTypeCode": "OTB",
+        "teamId": 143,
+        "courseId": 1296,
+        "seqNum": 37,
+        "isBallDrop": false,
+        "isProvisional": false,
+        "isProvisionalSelected": false,
+        "shotDistance": null,
+        "score": null,
+        "distanceToPin": 180.14,
+        "player": {
+          "id": 9868
+        }
+      },
+      {
+        "__typename": "GolfTeam3DShot",
+        "x": 603020.3294417314,
+        "y": null,
+        "z": 6147247.389945768,
+        "addressing": false,
+        "provisionalIndex": 0,
+        "ballHoled": false,
+        "isApproximate": false,
+        "strokeNo": 1,
+        "holeNo": 3,
+        "surfaceTypeCode": "OGR",
+        "teamId": 143,
+        "courseId": 1296,
+        "seqNum": 42,
+        "isBallDrop": false,
+        "isProvisional": false,
+        "isProvisionalSelected": false,
+        "shotDistance": 167.199157659507,
+        "score": null,
+        "distanceToPin": 10.8226416190458,
+        "player": {
+          "id": 9868
+        }
+      },
+      {
+        "__typename": "GolfTeam3DShot",
+        "x": 603010.4939760305,
+        "y": null,
+        "z": 6147251.9533804525,
+        "addressing": false,
+        "provisionalIndex": 0,
+        "ballHoled": true,
+        "isApproximate": false,
+        "strokeNo": 2,
+        "holeNo": 3,
+        "surfaceTypeCode": null,
+        "teamId": 143,
+        "courseId": 1296,
+        "seqNum": 46,
+        "isBallDrop": false,
+        "isProvisional": false,
+        "isProvisionalSelected": false,
+        "shotDistance": 10.8226416190458,
+        "score": "Birdie",
+        "distanceToPin": null,
+        "player": {
+          "id": 9868
+        }
+      }
+    ]
+  }
+}

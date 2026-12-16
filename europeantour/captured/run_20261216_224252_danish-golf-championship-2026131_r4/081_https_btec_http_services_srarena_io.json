@@ -1,0 +1,106 @@
+{
+  "data": {
+    "getGolfMedia3DShots": [
+      {
+        "__typename": "GolfTeam3DShot",
+        "x": 604171.3506127312,
+        "y": null,
+        "z": 6147780.782086412,
+        "addressing": false,
+        "provisionalIndex": null,
+        "ballHoled": false,
+        "isApproximate": false,
+        "strokeNo": 0,
+        "holeNo": 18,
+        "surfaceTypeCode": "OTB",
+        "teamId": 143,
+        "courseId": 1296,
+        "seqNum": 319,
+        "isBallDrop": false,
+        "isProvisional": false,
+        "isProvisionalSelected": false,
+        "shotDistance": null,
+        "score": null,
+        "distanceToPin": 150.88,
+        "player": {
+          "id": 9868
+        }
+      },
+      {
+        "__typename": "GolfTeam3DShot",
+        "x": 604094.7827839234,
+        "y": null,
+        "z": 6147644.850783509,
+        "addressing": false,
+        "provisionalIndex": 0,
+        "ballHoled": false,
+        "isApproximate": false,
+        "strokeNo": 1,
+        "holeNo": 18,
+        "surfaceTypeCode": "OGS",
+        "teamId": 143,
+        "courseId": 1296,
+        "seqNum": 323,
+        "isBallDrop": false,
+        "isProvisional": false,
+        "isProvisionalSelected": false,
+        "shotDistance": 155.908598500967,
+        "score": null,
+        "distanceToPin": 20.6963691862625,
+        "player": {
+          "id": 9868
+        }
+      },
+      {
+        "__typename": "GolfTeam3DShot",
+        "x": 604079.3901624716,
+        "y": null,
+        "z": 6147653.855541113,
+        "addressing": false,
+        "provisionalIndex": 0,
+        "ballHoled": false,
+        "isApproximate": false,
+        "strokeNo": 2,
+        "holeNo": 18,
+        "surfaceTypeCode": "OGR",
+        "teamId": 143,
+        "courseId": 1296,
+        "seqNum": 327,
+        "isBallDrop": false,
+        "isProvisional": false,
+        "isProvisionalSelected": false,
+        "shotDistance": 17.8033465338346,
+        "score": null,
+        "distanceToPin": 2.89646702185858,
+        "player": {
+          "id": 9868
+        }
+      },
+      {
+        "__typename": "GolfTeam3DShot",
+        "x": 604076.9665526133,
+        "y": null,
+        "z": 6147655.449881285,
+        "addressing": false,
+        "provisionalIndex": 0,
+        "ballHoled": true,
+        "isApproximate": false,
+        "strokeNo": 3,
+        "holeNo": 18,
+        "surfaceTypeCode": null,
+        "teamId": 143,
+        "courseId": 1296,
+        "seqNum": 330,
+        "isBallDrop": false,
+        "isProvisional": false,
+        "isProvisionalSelected": false,
+        "shotDistance": 2.89646702185858,
+        "score": "Par",
+        "distanceToPin": null,
+        "player": {
+          "id": 9868
+        }
+      }
+    ]
+  }
+}

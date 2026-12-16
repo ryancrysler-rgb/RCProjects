@@ -1,0 +1,71 @@
+{
+  "data": {
+    "getGolfTournamentTeamsShotFeed": [
+      {
+        "id": 1786796256307,
+        "teamId": 143,
+        "shotNo": 5,
+        "eventType": "BallHoled",
+        "isProvisional": null,
+        "provisionalIndex": 0,
+        "holeScore": "Par",
+        "surfaceTypeCode": null,
+        "prevSurfaceTypeCode": null,
+        "shotDistance": null,
+        "distanceToPin": null
+      },
+      {
+        "id": 1786796052304,
+        "teamId": 143,
+        "shotNo": 4,
+        "eventType": "DetailedLie",
+        "isProvisional": false,
+        "provisionalIndex": 0,
+        "holeScore": null,
+        "surfaceTypeCode": "OGR",
+        "prevSurfaceTypeCode": "OGR",
+        "shotDistance": 11.5855388047355,
+        "distanceToPin": 2.9962215013194
+      },
+      {
+        "id": 1786795650300,
+        "teamId": 143,
+        "shotNo": 3,
+        "eventType": "DetailedLie",
+        "isProvisional": false,
+        "provisionalIndex": 0,
+        "holeScore": null,
+        "surfaceTypeCode": "OGR",
+        "prevSurfaceTypeCode": "OIR",
+        "shotDistance": 139.735638994032,
+        "distanceToPin": 13.8170617280211
+      },
+      {
+        "id": 1786795367296,
+        "teamId": 143,
+        "shotNo": 2,
+        "eventType": "DetailedLie",
+        "isProvisional": false,
+        "provisionalIndex": 0,
+        "holeScore": null,
+        "surfaceTypeCode": "OIR",
+        "prevSurfaceTypeCode": null,
+        "shotDistance": 57.6916267552731,
+        "distanceToPin": 126.713853160302
+      },
+      {
+        "id": 1786795153291,
+        "teamId": 143,
+        "shotNo": 1,
+        "eventType": "DetailedLie",
+        "isProvisional": false,
+        "provisionalIndex": 0,
+        "holeScore": null,
+        "surfaceTypeCode": "OST",
+        "prevSurfaceTypeCode": null,
+        "shotDistance": 293.656041534576,
+        "distanceToPin": 183.191369921567
+      }
+    ]
+  }
+}

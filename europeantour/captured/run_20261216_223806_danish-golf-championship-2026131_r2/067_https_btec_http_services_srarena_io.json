@@ -1,0 +1,11 @@
+{
+  "data": {
+    "getGolfHoleStats": {
+      "roundNo": 2,
+      "holeNo": 14,
+      "holePar": 4,
+      "averageHoleScore": 0.2919999999999998,
+      "difficulty": 2
+    }
+  }
+}

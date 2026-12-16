@@ -1,0 +1,257 @@
+{
+  "data": {
+    "getGolfTournament": {
+      "l1Event": true,
+      "streamingHoles": [],
+      "tour": "European Tour",
+      "format": null,
+      "mainCourseId": 1296,
+      "mainExternalCourseId": "ET-2230",
+      "startDate": "2026-08-13",
+      "startTeeTime": "2026-08-13T07:30:00+02:00",
+      "golfCourses": [
+        {
+          "id": 1296,
+          "rounds": [
+            {
+              "roundNo": 1,
+              "holes": [
+                {
+                  "par": 4
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 3
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 5
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 3
+                },
+                {
+                  "par": 5
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 5
+                },
+                {
+                  "par": 3
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 5
+                },
+                {
+                  "par": 3
+                }
+              ]
+            },
+            {
+              "roundNo": 2,
+              "holes": [
+                {
+                  "par": 4
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 3
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 5
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 3
+                },
+                {
+                  "par": 5
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 5
+                },
+                {
+                  "par": 3
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 5
+                },
+                {
+                  "par": 3
+                }
+              ]
+            },
+            {
+              "roundNo": 3,
+              "holes": [
+                {
+                  "par": 4
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 3
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 5
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 3
+                },
+                {
+                  "par": 5
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 5
+                },
+                {
+                  "par": 3
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 5
+                },
+                {
+                  "par": 3
+                }
+              ]
+            },
+            {
+              "roundNo": 4,
+              "holes": [
+                {
+                  "par": 4
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 3
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 5
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 3
+                },
+                {
+                  "par": 5
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 5
+                },
+                {
+                  "par": 3
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 4
+                },
+                {
+                  "par": 5
+                },
+                {
+                  "par": 3
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

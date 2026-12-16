@@ -1,0 +1,1014 @@
+{
+  "data": {
+    "getGolfCommentary": {
+      "roundNo": 4,
+      "holes": [
+        {
+          "holeNo": 1,
+          "holeOrder": 1,
+          "shots": [
+            {
+              "comments": {
+                "en": "Perico (T15) finds the rough with a 276-yard drive, leaving 182 yards to the hole on the opening hole.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-1-1",
+              "shotNo": 1
+            },
+            {
+              "comments": {
+                "en": "Perico finds the green from 183 yards out of the rough, gaining 0.44 strokes *approach*, leaving a 17-footer for birdie.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-1-2",
+              "shotNo": 2
+            },
+            {
+              "comments": {
+                "en": "Perico missed a 17-footer for birdie, leaving a 12-inch putt for par.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-1-3",
+              "shotNo": 3
+            },
+            {
+              "comments": {
+                "en": "Perico taps in from one foot to complete his par on the opening hole.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-1-4",
+              "shotNo": 4
+            }
+          ]
+        },
+        {
+          "holeNo": 2,
+          "holeOrder": 2,
+          "shots": [
+            {
+              "comments": {
+                "en": "Perico (T15) finds the fairway with a 281-yard drive, leaving 139 yards to the hole.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-2-1",
+              "shotNo": 1
+            },
+            {
+              "comments": {
+                "en": "Perico finds the green from 139 yards, leaving an 11-foot putt for birdie.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-2-2",
+              "shotNo": 2
+            },
+            {
+              "comments": {
+                "en": "Perico missed an 11-footer for birdie, leaving a two-foot putt for par.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-2-3",
+              "shotNo": 3
+            },
+            {
+              "comments": {
+                "en": "Perico holes a two-footer for par on the second.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-2-4",
+              "shotNo": 4
+            }
+          ]
+        },
+        {
+          "holeNo": 3,
+          "holeOrder": 3,
+          "shots": [
+            {
+              "comments": {
+                "en": "Perico (T15) finds the green from 197 yards on the third, leaving a 36-foot birdie putt.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-3-1",
+              "shotNo": 1
+            },
+            {
+              "comments": {
+                "en": "Perico drains a 36-footer for birdie, gaining 1.03 strokes *putting* \u2014 the best putt on the hole this week.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-3-2",
+              "shotNo": 2
+            }
+          ]
+        },
+        {
+          "holeNo": 4,
+          "holeOrder": 4,
+          "shots": [
+            {
+              "comments": {
+                "en": "Perico (T11) finds the fairway with a 263-yard drive, leaving 62 yards to the hole.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-4-1",
+              "shotNo": 1
+            },
+            {
+              "comments": {
+                "en": "Perico sticks his approach from 62 yards to 17 inches, gaining 0.65 strokes *approach* and recording the best approach on the hole this week.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-4-2",
+              "shotNo": 2
+            },
+            {
+              "comments": {
+                "en": "Perico taps in from 17 inches to complete the birdie on the fourth.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-4-3",
+              "shotNo": 3
+            }
+          ]
+        },
+        {
+          "holeNo": 5,
+          "holeOrder": 5,
+          "shots": [
+            {
+              "comments": {
+                "en": "Perico (T7) finds the fairway with a 404-yard drive, gaining 0.66 strokes *off the tee* \u2014 the longest and best drive on the fifth hole this week.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-5-1",
+              "shotNo": 1
+            },
+            {
+              "comments": {
+                "en": "Perico's approach from 195 yards misses the green, settling in the fairway 20 yards from the hole.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-5-2",
+              "shotNo": 2
+            },
+            {
+              "comments": {
+                "en": "Perico chips from the fairway to five feet, leaving a birdie opportunity on the par-five fifth.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-5-3",
+              "shotNo": 3
+            },
+            {
+              "comments": {
+                "en": "Perico rolls in a five-footer for birdie on the par-five fifth.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-5-4",
+              "shotNo": 4
+            }
+          ]
+        },
+        {
+          "holeNo": 6,
+          "holeOrder": 6,
+          "shots": [
+            {
+              "comments": {
+                "en": "Perico (T6) finds the fairway with a 256-yard drive, leaving 146 yards to the hole.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-6-1",
+              "shotNo": 1
+            },
+            {
+              "comments": {
+                "en": "Perico's approach from 147 yards finds the green but leaves a 47-foot birdie putt on the sixth.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-6-2",
+              "shotNo": 2
+            },
+            {
+              "comments": {
+                "en": "Perico missed a 47-footer for birdie, leaving 17 inches for par.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-6-3",
+              "shotNo": 3
+            },
+            {
+              "comments": {
+                "en": "Perico taps in from seventeen inches to save par on the sixth.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-6-4",
+              "shotNo": 4
+            }
+          ]
+        },
+        {
+          "holeNo": 7,
+          "holeOrder": 7,
+          "shots": [
+            {
+              "comments": {
+                "en": "Perico (T6) finds a fairway bunker with a 301-yard drive, leaving 167 yards to the hole on the seventh.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-7-1",
+              "shotNo": 1
+            },
+            {
+              "comments": {
+                "en": "Perico finds the green from 167 yards out of the fairway bunker, leaving a 13-footer for birdie and gaining 0.65 strokes *approach*.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-7-2",
+              "shotNo": 2
+            },
+            {
+              "comments": {
+                "en": "Perico drains a 13-footer for birdie, gaining 0.72 strokes *putting* and recording the best putt on the hole today.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-7-3",
+              "shotNo": 3
+            }
+          ]
+        },
+        {
+          "holeNo": 8,
+          "holeOrder": 8,
+          "shots": [
+            {
+              "comments": {
+                "en": "Perico (T2) finds the greenside bunker from 216 yards on the par-three eighth, leaving 16 yards to the hole.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-8-1",
+              "shotNo": 1
+            },
+            {
+              "comments": {
+                "en": "Perico's bunker shot from 16 yards leaves 11 yards to the hole in the rough, losing 0.96 strokes *around the green*.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-8-2",
+              "shotNo": 2
+            },
+            {
+              "comments": {
+                "en": "Perico chips from the rough to four feet, leaving a putt for bogey on the eighth.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-8-3",
+              "shotNo": 3
+            },
+            {
+              "comments": {
+                "en": "Perico holes a four-footer for bogey on the eighth.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-8-4",
+              "shotNo": 4
+            }
+          ]
+        },
+        {
+          "holeNo": 9,
+          "holeOrder": 9,
+          "shots": [
+            {
+              "comments": {
+                "en": "Perico (T6) finds the rough with his drive, leaving 197 yards to the hole and losing 0.86 strokes *off the tee*.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-9-1",
+              "shotNo": 1
+            },
+            {
+              "comments": {
+                "en": "Perico's approach from the rough travels 93 yards but finds the fairway 103 yards from the hole.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-9-3",
+              "shotNo": 3
+            },
+            {
+              "comments": {
+                "en": "Perico's approach from 104 yards finds the green, leaving a 17-foot putt for par on the ninth.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-9-4",
+              "shotNo": 4
+            },
+            {
+              "comments": {
+                "en": "Perico sinks a 17-footer for par, gaining 0.83 strokes *putting* with one of the best putts on the ninth this week.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-9-5",
+              "shotNo": 5
+            }
+          ]
+        },
+        {
+          "holeNo": 10,
+          "holeOrder": 10,
+          "shots": [
+            {
+              "comments": {
+                "en": "Perico (T7) finds the fairway with a 277-yard drive, leaving 195 yards to the hole.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-10-1",
+              "shotNo": 1
+            },
+            {
+              "comments": {
+                "en": "Perico's approach from 196 yards finds the greenside bunker, 56 feet from the hole, losing 0.50 strokes *approach*.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-10-2",
+              "shotNo": 2
+            },
+            {
+              "comments": {
+                "en": "Perico's bunker shot from 18 yards leaves a 12-foot putt for par on the tenth.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-10-3",
+              "shotNo": 3
+            },
+            {
+              "comments": {
+                "en": "Perico missed a 12-footer for par, leaving 13 inches for bogey.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-10-4",
+              "shotNo": 4
+            },
+            {
+              "comments": {
+                "en": "Perico taps in from thirteen inches to complete a bogey on the tenth.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-10-5",
+              "shotNo": 5
+            }
+          ]
+        },
+        {
+          "holeNo": 11,
+          "holeOrder": 11,
+          "shots": [
+            {
+              "comments": {
+                "en": "Perico (T11) finds the rough with a 283-yard drive, leaving 277 yards to the hole on the par-five 11th.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-11-1",
+              "shotNo": 1
+            },
+            {
+              "comments": {
+                "en": "Perico's approach from the rough finds the fairway, leaving 105 yards to the hole on the par-five 11th.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-11-2",
+              "shotNo": 2
+            },
+            {
+              "comments": {
+                "en": "Perico finds the green from 105 yards, leaving a nine-foot putt for birdie on the par-five 11th.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-11-3",
+              "shotNo": 3
+            },
+            {
+              "comments": {
+                "en": "Perico missed a nine-footer for birdie, leaving a two-foot putt for par.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-11-4",
+              "shotNo": 4
+            },
+            {
+              "comments": {
+                "en": "Perico holes a two-footer to save par on the 11th.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-11-5",
+              "shotNo": 5
+            }
+          ]
+        },
+        {
+          "holeNo": 12,
+          "holeOrder": 12,
+          "shots": [
+            {
+              "comments": {
+                "en": "Perico (T10) misses the green with his tee shot on the par-three 12th, finding the intermediate rough 21 yards from the hole.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-12-1",
+              "shotNo": 1
+            },
+            {
+              "comments": {
+                "en": "Perico's chip from the intermediate rough barely moves, settling back in the intermediate rough about 21 yards from the hole, losing 1.05 strokes *around the green*.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-12-2",
+              "shotNo": 2
+            },
+            {
+              "comments": {
+                "en": "Perico chips from the intermediate rough to 10 feet, leaving a putt for bogey.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-12-3",
+              "shotNo": 3
+            },
+            {
+              "comments": {
+                "en": "Perico holes a ten-footer for bogey, gaining 0.64 strokes *putting*.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-12-4",
+              "shotNo": 4
+            }
+          ]
+        },
+        {
+          "holeNo": 13,
+          "holeOrder": 13,
+          "shots": [
+            {
+              "comments": {
+                "en": "Perico (T17) finds the fairway with a 292-yard drive, leaving 209 yards to the hole.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-13-1",
+              "shotNo": 1
+            },
+            {
+              "comments": {
+                "en": "Perico's approach from 209 yards misses the green, leaving 19 yards from the fairway.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-13-2",
+              "shotNo": 2
+            },
+            {
+              "comments": {
+                "en": "Perico chips from the fairway to 10 feet, leaving a putt for par.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-13-3",
+              "shotNo": 3
+            },
+            {
+              "comments": {
+                "en": "Perico missed a ten-footer for par, losing 0.40 strokes *putting*, leaving ten inches for bogey.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-13-4",
+              "shotNo": 4
+            },
+            {
+              "comments": {
+                "en": "Perico taps in from ten inches to close out a bogey on the 13th.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-13-5",
+              "shotNo": 5
+            }
+          ]
+        },
+        {
+          "holeNo": 14,
+          "holeOrder": 14,
+          "shots": [
+            {
+              "comments": {
+                "en": "Perico (T21) finds the fairway with a 274-yard drive, leaving 205 yards to the hole on the 14th.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-14-1",
+              "shotNo": 1
+            },
+            {
+              "comments": {
+                "en": "Perico finds the green from 206 yards out, leaving a 17-footer for birdie on the 14th.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-14-2",
+              "shotNo": 2
+            },
+            {
+              "comments": {
+                "en": "Perico missed a 17-footer for birdie, leaving a two-foot putt for par on the 14th.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-14-3",
+              "shotNo": 3
+            },
+            {
+              "comments": {
+                "en": "Perico sinks a two-footer to save par on the 14th.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-14-4",
+              "shotNo": 4
+            }
+          ]
+        },
+        {
+          "holeNo": 15,
+          "holeOrder": 15,
+          "shots": [
+            {
+              "comments": {
+                "en": "Perico (T20) finds the fairway with a 277-yard drive, leaving 148 yards to the pin.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-15-1",
+              "shotNo": 1
+            },
+            {
+              "comments": {
+                "en": "Perico's approach from 149 yards finds the green, leaving a seven-footer for birdie and gaining 0.55 strokes *approach*.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-15-2",
+              "shotNo": 2
+            },
+            {
+              "comments": {
+                "en": "Perico rolls in a seven-footer for birdie, gaining 0.44 strokes *putting*.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-15-3",
+              "shotNo": 3
+            }
+          ]
+        },
+        {
+          "holeNo": 16,
+          "holeOrder": 16,
+          "shots": [
+            {
+              "comments": {
+                "en": "Perico (T17) finds the fairway with a 293-yard drive, leaving 27 yards to the hole.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-16-1",
+              "shotNo": 1
+            },
+            {
+              "comments": {
+                "en": "Perico chips from the fairway to two feet, gaining 0.49 strokes *around the green* and leaving a birdie opportunity.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-16-2",
+              "shotNo": 2
+            },
+            {
+              "comments": {
+                "en": "Perico sinks a two-footer for birdie on the 16th, moving to nine under for the tournament.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-16-3",
+              "shotNo": 3
+            }
+          ]
+        },
+        {
+          "holeNo": 17,
+          "holeOrder": 17,
+          "shots": [
+            {
+              "comments": {
+                "en": "Perico (T11) finds a fairway bunker with his drive, leaving 243 yards to the hole on the par-five 17th.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-17-1",
+              "shotNo": 1
+            },
+            {
+              "comments": {
+                "en": "Perico's approach from 243 yards leaves 130 yards to the hole on the par-five 17th.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-17-2",
+              "shotNo": 2
+            },
+            {
+              "comments": {
+                "en": "Perico's approach from 130 yards settles 33 feet from the hole on the 17th green, leaving a birdie putt.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-17-3",
+              "shotNo": 3
+            },
+            {
+              "comments": {
+                "en": "Perico missed a 33-footer for birdie on the 17th, leaving nine inches for par.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-17-4",
+              "shotNo": 4
+            },
+            {
+              "comments": {
+                "en": "Perico taps in from nine inches to save par on the 17th.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-17-5",
+              "shotNo": 5
+            }
+          ]
+        },
+        {
+          "holeNo": 18,
+          "holeOrder": 18,
+          "shots": [
+            {
+              "comments": {
+                "en": "Perico (T13) finds the greenside bunker from 165 yards on the closing hole, losing 0.42 strokes *approach*, with 22 yards remaining.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-18-1",
+              "shotNo": 1
+            },
+            {
+              "comments": {
+                "en": "Perico splashes out from the greenside bunker to 10 feet, leaving a putt for par on the closing hole.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-18-2",
+              "shotNo": 2
+            },
+            {
+              "comments": {
+                "en": "Perico holes a ten-footer for par, gaining 0.64 strokes *putting* on the closing 18th.",
+                "da": null,
+                "es": null,
+                "fr": null,
+                "ko": null,
+                "sv": null
+              },
+              "playerId": 9868,
+              "shotId": "1431-143-4-18-3",
+              "shotNo": 3
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

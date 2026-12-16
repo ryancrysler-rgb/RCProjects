@@ -1,0 +1,84 @@
+{
+  "data": {
+    "getGolfTournamentTeamsShotFeed": [
+      {
+        "id": 1786798397354,
+        "teamId": 143,
+        "shotNo": 6,
+        "eventType": "BallHoled",
+        "isProvisional": null,
+        "provisionalIndex": 0,
+        "holeScore": "Bogey",
+        "surfaceTypeCode": null,
+        "prevSurfaceTypeCode": null,
+        "shotDistance": null,
+        "distanceToPin": null
+      },
+      {
+        "id": 1786798396351,
+        "teamId": 143,
+        "shotNo": 5,
+        "eventType": "DetailedLie",
+        "isProvisional": false,
+        "provisionalIndex": 0,
+        "holeScore": null,
+        "surfaceTypeCode": "OGR",
+        "prevSurfaceTypeCode": "OGR",
+        "shotDistance": 1.50916704142182,
+        "distanceToPin": 0.30396172913937
+      },
+      {
+        "id": 1786798232347,
+        "teamId": 143,
+        "shotNo": 4,
+        "eventType": "DetailedLie",
+        "isProvisional": false,
+        "provisionalIndex": 0,
+        "holeScore": null,
+        "surfaceTypeCode": "OGR",
+        "prevSurfaceTypeCode": "OIR",
+        "shotDistance": 6.08952239907319,
+        "distanceToPin": 1.2054547008729
+      },
+      {
+        "id": 1786798212343,
+        "teamId": 143,
+        "shotNo": 3,
+        "eventType": "DetailedLie",
+        "isProvisional": false,
+        "provisionalIndex": 0,
+        "holeScore": null,
+        "surfaceTypeCode": "OIR",
+        "prevSurfaceTypeCode": null,
+        "shotDistance": 101.261168425971,
+        "distanceToPin": 4.99951508398068
+      },
+      {
+        "id": 1786797890339,
+        "teamId": 143,
+        "shotNo": 2,
+        "eventType": "DetailedLie",
+        "isProvisional": false,
+        "provisionalIndex": 0,
+        "holeScore": null,
+        "surfaceTypeCode": "OFW",
+        "prevSurfaceTypeCode": null,
+        "shotDistance": 159.030387762696,
+        "distanceToPin": 96.3812846637274
+      },
+      {
+        "id": 1786797542335,
+        "teamId": 143,
+        "shotNo": 1,
+        "eventType": "DetailedLie",
+        "isProvisional": false,
+        "provisionalIndex": 0,
+        "holeScore": null,
+        "surfaceTypeCode": "ORO",
+        "prevSurfaceTypeCode": null,
+        "shotDistance": 261.782345949967,
+        "distanceToPin": 252.468302175989
+      }
+    ]
+  }
+}

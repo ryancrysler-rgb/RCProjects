@@ -1,0 +1,84 @@
+{
+  "data": {
+    "getGolfTournamentTeamsShotFeed": [
+      {
+        "id": 1786692533255,
+        "teamId": 143,
+        "shotNo": 5,
+        "eventType": "BallHoled",
+        "isProvisional": null,
+        "provisionalIndex": 0,
+        "holeScore": "Bogey",
+        "surfaceTypeCode": null,
+        "prevSurfaceTypeCode": null,
+        "shotDistance": null,
+        "distanceToPin": null
+      },
+      {
+        "id": 1786692420252,
+        "teamId": 143,
+        "shotNo": 4,
+        "eventType": "DetailedLie",
+        "isProvisional": false,
+        "provisionalIndex": 0,
+        "holeScore": null,
+        "surfaceTypeCode": "OGR",
+        "prevSurfaceTypeCode": "OGR",
+        "shotDistance": 13.0912566185856,
+        "distanceToPin": 2.05133404622362
+      },
+      {
+        "id": 1786692256248,
+        "teamId": 143,
+        "shotNo": 3,
+        "eventType": "DetailedLie",
+        "isProvisional": false,
+        "provisionalIndex": 0,
+        "holeScore": null,
+        "surfaceTypeCode": "OGR",
+        "prevSurfaceTypeCode": "ONA",
+        "shotDistance": 131.041147433013,
+        "distanceToPin": 11.3816181266728
+      },
+      {
+        "id": 1786692067244,
+        "teamId": 143,
+        "shotNo": 2,
+        "eventType": "BallDrop",
+        "isProvisional": false,
+        "provisionalIndex": 0,
+        "holeScore": null,
+        "surfaceTypeCode": "ONA",
+        "prevSurfaceTypeCode": null,
+        "shotDistance": null,
+        "distanceToPin": 122.373545352771
+      },
+      {
+        "id": 1786692045243,
+        "teamId": 143,
+        "shotNo": 2,
+        "eventType": "Penalty",
+        "isProvisional": null,
+        "provisionalIndex": 0,
+        "holeScore": null,
+        "surfaceTypeCode": null,
+        "prevSurfaceTypeCode": null,
+        "shotDistance": null,
+        "distanceToPin": null
+      },
+      {
+        "id": 1786692023242,
+        "teamId": 143,
+        "shotNo": 1,
+        "eventType": "DetailedLie",
+        "isProvisional": false,
+        "provisionalIndex": 0,
+        "holeScore": null,
+        "surfaceTypeCode": "OWA",
+        "prevSurfaceTypeCode": null,
+        "shotDistance": 292.408943745648,
+        "distanceToPin": 122.587207604862
+      }
+    ]
+  }
+}
