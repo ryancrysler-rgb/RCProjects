@@ -15,3 +15,4 @@ his account dropped), Alanna Tee 8 tournament rounds (3 practice rounds left out
 record is already in their season tables (Drive checked; Australian events and Mauritius are card-only). players-all.json + players-summary.json.
 - Third pass: rc-greenlight uploads (the Claude Design uploads) add Alanna Tee's Keppel R1–R3 and AJGA Ninja R1–R2 (13 tournament rounds). clippd_shots-1784460732083.csv (72, H1 par 4 454) names no player: left out until the owner says whose it is. Dustin Johnson: no shot file beyond the 12 LIV feed rounds (research/dj-sotg-clippd.json is a 20-round Clippd aggregate, no rounds).
 - Owner 2026-12-16: the unlabeled 72 (clippd_shots-1784460732083.csv) is counted as 'Unnamed player' (1 round).
+- OWNER 2026-12-16: print the ratio like a batting average: .260 (three decimals, no leading zero, no %).
