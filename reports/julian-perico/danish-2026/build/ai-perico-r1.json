@@ -1,0 +1,12 @@
+{"decisions":{
+ "9":"Lay up to {B:75–100} again and attack the flag with a full swing.",
+ "16":"Pick the tee club that leaves {B:75–100}, never the dead zone, then attack the flag.",
+ "14":"Same plan: driver in play, then the middle of the green from {B:201–220}.",
+ "4":"On the short hole, find the fairway first, then a pitch from {B:under 40} to set up birdie.",
+ "11":"Keep going for it when the miss stays {B:under 40}; land the pitch past the hole.",
+ "5":"Advance to {B:under 40}, then pitch to the long side for a short birdie putt."},
+ "swot":{
+ "strengths":[{"fact":"F29","coach":"Hold this: the short putts never gave a shot back."},{"fact":"F27","coach":"The scrambling kept the card clean all day."}],
+ "next":[{"fact":"F33","coach":"Lag speed into tap-in range is the next thing to master."},{"fact":"F14","coach":"More fairways turn more greens into birdie looks."}],
+ "opportunities":[{"fact":"F9","coach":"The par fives are the scoring holes; keep the plan."},{"fact":"F34","coach":"Attack the bands you own to turn greens into birdies."}],
+ "threats":[{"fact":"F30","coach":"Give the mid-range putts the same routine as the short ones."},{"fact":"F19","coach":"Tighten distance control from this band."}]}}

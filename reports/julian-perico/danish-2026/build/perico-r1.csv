@@ -1,0 +1,70 @@
+Hole,Par,Score,Shot,Category,Club,Start Lie,End Lie,Start Distance,Putt Distance,Shot Distance,Proximity,Penalty,Hole Yardage
+1,4,4,1,Tee Shot,,Tee,Intermediate Rough,456 yds,,338.2 yds,122.8 yds,no,456 yds
+1,4,4,2,Approach,,Intermediate Rough,Fairway,122.8 yds,,134.7 yds,12.8 yds,no,456 yds
+1,4,4,3,Around Green,,Fairway,Green,12.8 yds,,12.9 yds,0.8 ft,no,456 yds
+1,4,4,4,Putt,,Green,In the hole,0.8 ft,0.8 ft,0.8 ft,0 ft,no,456 yds
+2,4,4,1,Tee Shot,,Tee,Rough,418 yds,,307.7 yds,115.9 yds,no,418 yds
+2,4,4,2,Approach,,Rough,Green,115.9 yds,,120.1 yds,6.8 yds,no,418 yds
+2,4,4,3,Putt,,Green,Green,20.5 ft,20.5 ft,20.9 ft,0.4 ft,no,418 yds
+2,4,4,4,Putt,,Green,In the hole,0.4 ft,0.4 ft,0.4 ft,0 ft,no,418 yds
+3,3,3,1,Approach,,Tee,Green,190 yds,,180.6 yds,9.1 yds,no,190 yds
+3,3,3,2,Putt,,Green,Green,27.2 ft,27.2 ft,25.5 ft,1.9 ft,no,190 yds
+3,3,3,3,Putt,,Green,In the hole,1.9 ft,1.9 ft,1.9 ft,0 ft,no,190 yds
+4,4,4,1,Tee Shot,,Tee,Rough,323 yds,,310.3 yds,22.2 yds,no,323 yds
+4,4,4,2,Around Green,,Rough,Green,22.2 yds,,17.4 yds,9.9 yds,no,323 yds
+4,4,4,3,Putt,,Green,Green,29.6 ft,29.6 ft,26.8 ft,2.9 ft,no,323 yds
+4,4,4,4,Putt,,Green,In the hole,2.9 ft,2.9 ft,2.9 ft,0 ft,no,323 yds
+5,5,5,1,Tee Shot,,Tee,Fairway,604 yds,,308.1 yds,290.3 yds,no,604 yds
+5,5,5,2,Approach,,Fairway,Fairway,290.3 yds,,255.3 yds,36.1 yds,no,604 yds
+5,5,5,3,Around Green,,Fairway,Green,36.1 yds,,38.1 yds,6.9 ft,no,604 yds
+5,5,5,4,Putt,,Green,Green,6.9 ft,6.9 ft,7 ft,0.6 ft,no,604 yds
+5,5,5,5,Putt,,Green,In the hole,0.6 ft,0.6 ft,0.6 ft,0 ft,no,604 yds
+6,4,4,1,Tee Shot,,Tee,Intermediate Rough,406 yds,,307.1 yds,94 yds,no,406 yds
+6,4,4,2,Approach,,Intermediate Rough,Rough,94 yds,,103.7 yds,9.8 yds,no,406 yds
+6,4,4,3,Around Green,,Rough,Green,9.8 yds,,9.5 yds,0.9 ft,no,406 yds
+6,4,4,4,Putt,,Green,In the hole,0.9 ft,0.9 ft,0.9 ft,0 ft,no,406 yds
+7,4,4,1,Tee Shot,,Tee,Fairway,462 yds,,286.7 yds,173 yds,no,462 yds
+7,4,4,2,Approach,,Fairway,Green,173 yds,,162.1 yds,13.4 yds,no,462 yds
+7,4,4,3,Putt,,Green,Green,40.3 ft,40.3 ft,40.5 ft,0.4 ft,no,462 yds
+7,4,4,4,Putt,,Green,In the hole,0.4 ft,0.4 ft,0.4 ft,0 ft,no,462 yds
+8,3,3,1,Approach,,Tee,Fairway,224 yds,,199.4 yds,17.7 yds,no,224 yds
+8,3,3,2,Around Green,,Fairway,Green,17.7 yds,,20 yds,6.9 ft,no,224 yds
+8,3,3,3,Putt,,Green,In the hole,6.9 ft,6.9 ft,6.9 ft,0 ft,no,224 yds
+9,5,4,1,Tee Shot,,Tee,Fairway,535 yds,,285.5 yds,255.1 yds,no,535 yds
+9,5,4,2,Approach,,Fairway,Fairway,255.1 yds,,177.9 yds,79.3 yds,no,535 yds
+9,5,4,3,Approach,,Fairway,Green,79.3 yds,,76.1 yds,11.3 yds,no,535 yds
+9,5,4,4,Putt,,Green,In the hole,33.9 ft,33.9 ft,33.9 ft,0 ft,no,535 yds
+10,4,4,1,Tee Shot,,Tee,Rough,470 yds,,318.1 yds,156.5 yds,no,470 yds
+10,4,4,2,Approach,,Rough,Rough,156.5 yds,,161.3 yds,7.5 yds,no,470 yds
+10,4,4,3,Around Green,,Rough,Green,7.5 yds,,6.7 yds,2.5 ft,no,470 yds
+10,4,4,4,Putt,,Green,In the hole,2.5 ft,2.5 ft,2.5 ft,0 ft,no,470 yds
+11,5,5,1,Tee Shot,,Tee,Fairway,548 yds,,323.3 yds,218.2 yds,no,548 yds
+11,5,5,2,Approach,,Fairway,Fairway,218.2 yds,,192.9 yds,28.2 yds,no,548 yds
+11,5,5,3,Around Green,,Fairway,Green,28.2 yds,,24.5 yds,5.1 yds,no,548 yds
+11,5,5,4,Putt,,Green,Green,15.4 ft,15.4 ft,14.6 ft,0.8 ft,no,548 yds
+11,5,5,5,Putt,,Green,In the hole,0.8 ft,0.8 ft,0.8 ft,0 ft,no,548 yds
+12,3,3,1,Approach,,Tee,Green,200 yds,,212.7 yds,19.2 yds,no,200 yds
+12,3,3,2,Putt,,Green,Green,57.5 ft,57.5 ft,58 ft,1.6 ft,no,200 yds
+12,3,3,3,Putt,,Green,In the hole,1.6 ft,1.6 ft,1.6 ft,0 ft,no,200 yds
+13,4,4,1,Tee Shot,,Tee,Fairway,496 yds,,313.7 yds,175.6 yds,no,496 yds
+13,4,4,2,Approach,,Fairway,Fairway,175.6 yds,,160.2 yds,16.6 yds,no,496 yds
+13,4,4,3,Around Green,,Fairway,Green,16.6 yds,,16.6 yds,0.8 ft,no,496 yds
+13,4,4,4,Putt,,Green,In the hole,0.8 ft,0.8 ft,0.8 ft,0 ft,no,496 yds
+14,4,4,1,Tee Shot,,Tee,Fairway,476 yds,,278.4 yds,209.1 yds,no,476 yds
+14,4,4,2,Approach,,Fairway,Green,209.1 yds,,200 yds,12.4 yds,no,476 yds
+14,4,4,3,Putt,,Green,Green,37.1 ft,37.1 ft,36 ft,1.6 ft,no,476 yds
+14,4,4,4,Putt,,Green,In the hole,1.6 ft,1.6 ft,1.6 ft,0 ft,no,476 yds
+15,4,4,1,Tee Shot,,Tee,Fairway,423 yds,,243.6 yds,188.5 yds,no,423 yds
+15,4,4,2,Approach,,Fairway,Intermediate Rough,188.5 yds,,193 yds,4.6 yds,no,423 yds
+15,4,4,3,Around Green,,Intermediate Rough,Green,4.6 yds,,4.3 yds,0.8 ft,no,423 yds
+15,4,4,4,Putt,,Green,In the hole,0.8 ft,0.8 ft,0.8 ft,0 ft,no,423 yds
+16,4,3,1,Tee Shot,,Tee,Fairway,329 yds,,275.2 yds,56 yds,no,329 yds
+16,4,3,2,Approach,,Fairway,Green,56 yds,,54.1 yds,4.8 yds,no,329 yds
+16,4,3,3,Putt,,Green,In the hole,14.3 ft,14.3 ft,14.3 ft,0 ft,no,329 yds
+17,5,4,1,Tee Shot,,Tee,Rough,577 yds,,353.1 yds,226.5 yds,no,577 yds
+17,5,4,2,Approach,,Rough,Fairway,226.5 yds,,208.8 yds,17.8 yds,no,577 yds
+17,5,4,3,Around Green,,Fairway,Green,17.8 yds,,17.3 yds,1.6 ft,no,577 yds
+17,5,4,4,Putt,,Green,In the hole,1.6 ft,1.6 ft,1.6 ft,0 ft,no,577 yds
+18,3,3,1,Approach,,Tee,Green,177 yds,,180.3 yds,10.3 yds,no,177 yds
+18,3,3,2,Putt,,Green,Green,30.9 ft,30.9 ft,28.7 ft,2.2 ft,no,177 yds
+18,3,3,3,Putt,,Green,In the hole,2.2 ft,2.2 ft,2.2 ft,0 ft,no,177 yds

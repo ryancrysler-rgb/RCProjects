@@ -1,0 +1,12 @@
+{"decisions":{
+ "15":"Same: commit to the middle of the green from {B:181–200}.",
+ "12":"Same club, same target: the middle of the green, then a confident stroke.",
+ "18":"Hold the plan: the middle of the green beats the flag on this hole.",
+ "4":"Take a tee club that stays out of the bunker and leaves {B:75–100}.",
+ "11":"From the rough, lay up to {B:75–100} so the next swing is a full one at the green.",
+ "3":"Club up to the middle of the green; a miss short needs the chip inside tap-in range."},
+ "swot":{
+ "strengths":[{"fact":"F36","coach":"The short putts held up on a tough day."},{"fact":"F34","coach":"The bunker game is a weapon; trust it."}],
+ "next":[{"fact":"F21","coach":"Tee shots in play first; the rest of the round follows."},{"fact":"F33","coach":"Pitches that finish close are the next thing to master."}],
+ "opportunities":[{"fact":"F30","coach":"This band is reliable; build the plan around it."},{"fact":"F12","coach":"Reset on the next tee after a bogey, every time."}],
+ "threats":[{"fact":"F40","coach":"Lag speed into tap-in range is the next thing to master."},{"fact":"F27","coach":"Tighten distance control from this band."}]}}

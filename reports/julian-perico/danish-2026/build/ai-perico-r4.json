@@ -1,0 +1,12 @@
+{"decisions":{
+ "3":"Same: the middle of the green from the tee, then a confident roll.",
+ "7":"From the fairway bunker, take the club that clears the lip and aim at the middle.",
+ "15":"Driver in play, then attack the flag from {B:141–160}.",
+ "13":"From {B:201–220}, take enough club to reach the green and miss on the long side.",
+ "10":"From {B:181–200}, aim at the middle and miss on the long side of the green.",
+ "8":"Aim at the middle of the green from the tee; keep the bunker out of play."},
+ "swot":{
+ "strengths":[{"fact":"F38","coach":"The short putts never gave a shot back."},{"fact":"F30","coach":"This band is dialled; attack from here."}],
+ "next":[{"fact":"F32","coach":"Miss on the long side when the long approaches drift."},{"fact":"F36","coach":"Bunker play to tap-in range is the next thing to master."}],
+ "opportunities":[{"fact":"F42","coach":"Greens hit became birdies; keep attacking the bands you own."},{"fact":"F14","coach":"Reset on the next tee after a bogey, every time."}],
+ "threats":[{"fact":"F15","coach":"Play the middle stretch with the same plan as the start."},{"fact":"F24","coach":"Choose the tee shot that keeps trouble out of play."}]}}

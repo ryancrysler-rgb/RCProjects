@@ -1,0 +1,514 @@
+{
+ "2": {
+  "1": {
+   "roundNo": 2,
+   "holeNo": 1,
+   "holePar": 4,
+   "averageHoleScore": -0.05600000000000005,
+   "difficulty": 10
+  },
+  "2": {
+   "roundNo": 2,
+   "holeNo": 2,
+   "holePar": 4,
+   "averageHoleScore": -0.19600000000000017,
+   "difficulty": 13
+  },
+  "3": {
+   "roundNo": 2,
+   "holeNo": 3,
+   "holePar": 3,
+   "averageHoleScore": -0.09799999999999986,
+   "difficulty": 12
+  },
+  "4": {
+   "roundNo": 2,
+   "holeNo": 4,
+   "holePar": 4,
+   "averageHoleScore": -0.5800000000000001,
+   "difficulty": 18
+  },
+  "5": {
+   "roundNo": 2,
+   "holeNo": 5,
+   "holePar": 5,
+   "averageHoleScore": -0.2240000000000002,
+   "difficulty": 15
+  },
+  "6": {
+   "roundNo": 2,
+   "holeNo": 6,
+   "holePar": 4,
+   "averageHoleScore": 0.05600000000000005,
+   "difficulty": 9
+  },
+  "7": {
+   "roundNo": 2,
+   "holeNo": 7,
+   "holePar": 4,
+   "averageHoleScore": 0.1120000000000001,
+   "difficulty": 5
+  },
+  "8": {
+   "roundNo": 2,
+   "holeNo": 8,
+   "holePar": 3,
+   "averageHoleScore": 0.2320000000000002,
+   "difficulty": 3
+  },
+  "9": {
+   "roundNo": 2,
+   "holeNo": 9,
+   "holePar": 5,
+   "averageHoleScore": 0.11899999999999977,
+   "difficulty": 4
+  },
+  "10": {
+   "roundNo": 2,
+   "holeNo": 10,
+   "holePar": 4,
+   "averageHoleScore": -0.06199999999999983,
+   "difficulty": 11
+  },
+  "11": {
+   "roundNo": 2,
+   "holeNo": 11,
+   "holePar": 5,
+   "averageHoleScore": -0.3470000000000004,
+   "difficulty": 16
+  },
+  "12": {
+   "roundNo": 2,
+   "holeNo": 12,
+   "holePar": 3,
+   "averageHoleScore": 0.08300000000000018,
+   "difficulty": 7
+  },
+  "13": {
+   "roundNo": 2,
+   "holeNo": 13,
+   "holePar": 4,
+   "averageHoleScore": 0.08999999999999986,
+   "difficulty": 6
+  },
+  "14": {
+   "roundNo": 2,
+   "holeNo": 14,
+   "holePar": 4,
+   "averageHoleScore": 0.2919999999999998,
+   "difficulty": 2
+  },
+  "15": {
+   "roundNo": 2,
+   "holeNo": 15,
+   "holePar": 4,
+   "averageHoleScore": 0.07599999999999962,
+   "difficulty": 8
+  },
+  "16": {
+   "roundNo": 2,
+   "holeNo": 16,
+   "holePar": 4,
+   "averageHoleScore": -0.20999999999999996,
+   "difficulty": 14
+  },
+  "17": {
+   "roundNo": 2,
+   "holeNo": 17,
+   "holePar": 5,
+   "averageHoleScore": -0.5140000000000002,
+   "difficulty": 17
+  },
+  "18": {
+   "roundNo": 2,
+   "holeNo": 18,
+   "holePar": 3,
+   "averageHoleScore": 0.3330000000000002,
+   "difficulty": 1
+  }
+ },
+ "4": {
+  "1": {
+   "roundNo": 4,
+   "holeNo": 1,
+   "holePar": 4,
+   "averageHoleScore": 0.20699999999999985,
+   "difficulty": 5
+  },
+  "2": {
+   "roundNo": 4,
+   "holeNo": 2,
+   "holePar": 4,
+   "averageHoleScore": 0.28000000000000025,
+   "difficulty": 3
+  },
+  "3": {
+   "roundNo": 4,
+   "holeNo": 3,
+   "holePar": 3,
+   "averageHoleScore": 0.18299999999999983,
+   "difficulty": 8
+  },
+  "4": {
+   "roundNo": 4,
+   "holeNo": 4,
+   "holePar": 4,
+   "averageHoleScore": -0.20699999999999985,
+   "difficulty": 14
+  },
+  "5": {
+   "roundNo": 4,
+   "holeNo": 5,
+   "holePar": 5,
+   "averageHoleScore": -0.6589999999999998,
+   "difficulty": 18
+  },
+  "6": {
+   "roundNo": 4,
+   "holeNo": 6,
+   "holePar": 4,
+   "averageHoleScore": 0.5119999999999996,
+   "difficulty": 2
+  },
+  "7": {
+   "roundNo": 4,
+   "holeNo": 7,
+   "holePar": 4,
+   "averageHoleScore": 0.0730000000000004,
+   "difficulty": 11
+  },
+  "8": {
+   "roundNo": 4,
+   "holeNo": 8,
+   "holePar": 3,
+   "averageHoleScore": 0.19499999999999984,
+   "difficulty": 6
+  },
+  "9": {
+   "roundNo": 4,
+   "holeNo": 9,
+   "holePar": 5,
+   "averageHoleScore": -0.3899999999999997,
+   "difficulty": 15
+  },
+  "10": {
+   "roundNo": 4,
+   "holeNo": 10,
+   "holePar": 4,
+   "averageHoleScore": 0.17100000000000026,
+   "difficulty": 9
+  },
+  "11": {
+   "roundNo": 4,
+   "holeNo": 11,
+   "holePar": 5,
+   "averageHoleScore": -0.09799999999999986,
+   "difficulty": 13
+  },
+  "12": {
+   "roundNo": 4,
+   "holeNo": 12,
+   "holePar": 3,
+   "averageHoleScore": 0.19499999999999984,
+   "difficulty": 6
+  },
+  "13": {
+   "roundNo": 4,
+   "holeNo": 13,
+   "holePar": 4,
+   "averageHoleScore": 0.09799999999999986,
+   "difficulty": 10
+  },
+  "14": {
+   "roundNo": 4,
+   "holeNo": 14,
+   "holePar": 4,
+   "averageHoleScore": 0.2320000000000002,
+   "difficulty": 4
+  },
+  "15": {
+   "roundNo": 4,
+   "holeNo": 15,
+   "holePar": 4,
+   "averageHoleScore": 0.02400000000000002,
+   "difficulty": 12
+  },
+  "16": {
+   "roundNo": 4,
+   "holeNo": 16,
+   "holePar": 4,
+   "averageHoleScore": -0.488,
+   "difficulty": 17
+  },
+  "17": {
+   "roundNo": 4,
+   "holeNo": 17,
+   "holePar": 5,
+   "averageHoleScore": -0.40200000000000014,
+   "difficulty": 16
+  },
+  "18": {
+   "roundNo": 4,
+   "holeNo": 18,
+   "holePar": 3,
+   "averageHoleScore": 0.5619999999999998,
+   "difficulty": 1
+  }
+ },
+ "1": {
+  "1": {
+   "roundNo": 1,
+   "holeNo": 1,
+   "holePar": 4,
+   "averageHoleScore": 0.03500000000000014,
+   "difficulty": 9
+  },
+  "2": {
+   "roundNo": 1,
+   "holeNo": 2,
+   "holePar": 4,
+   "averageHoleScore": -0.041999999999999815,
+   "difficulty": 11
+  },
+  "3": {
+   "roundNo": 1,
+   "holeNo": 3,
+   "holePar": 3,
+   "averageHoleScore": 0.028000000000000025,
+   "difficulty": 10
+  },
+  "4": {
+   "roundNo": 1,
+   "holeNo": 4,
+   "holePar": 4,
+   "averageHoleScore": -0.44399999999999995,
+   "difficulty": 17
+  },
+  "5": {
+   "roundNo": 1,
+   "holeNo": 5,
+   "holePar": 5,
+   "averageHoleScore": -0.3540000000000001,
+   "difficulty": 15
+  },
+  "6": {
+   "roundNo": 1,
+   "holeNo": 6,
+   "holePar": 4,
+   "averageHoleScore": -0.11799999999999988,
+   "difficulty": 13
+  },
+  "7": {
+   "roundNo": 1,
+   "holeNo": 7,
+   "holePar": 4,
+   "averageHoleScore": 0.22200000000000042,
+   "difficulty": 4
+  },
+  "8": {
+   "roundNo": 1,
+   "holeNo": 8,
+   "holePar": 3,
+   "averageHoleScore": 0.30600000000000005,
+   "difficulty": 3
+  },
+  "9": {
+   "roundNo": 1,
+   "holeNo": 9,
+   "holePar": 5,
+   "averageHoleScore": 0.06200000000000028,
+   "difficulty": 7
+  },
+  "10": {
+   "roundNo": 1,
+   "holeNo": 10,
+   "holePar": 4,
+   "averageHoleScore": -0.11100000000000021,
+   "difficulty": 12
+  },
+  "11": {
+   "roundNo": 1,
+   "holeNo": 11,
+   "holePar": 5,
+   "averageHoleScore": -0.4379999999999997,
+   "difficulty": 16
+  },
+  "12": {
+   "roundNo": 1,
+   "holeNo": 12,
+   "holePar": 3,
+   "averageHoleScore": 0.07600000000000007,
+   "difficulty": 6
+  },
+  "13": {
+   "roundNo": 1,
+   "holeNo": 13,
+   "holePar": 4,
+   "averageHoleScore": 0.11099999999999977,
+   "difficulty": 5
+  },
+  "14": {
+   "roundNo": 1,
+   "holeNo": 14,
+   "holePar": 4,
+   "averageHoleScore": 0.5069999999999997,
+   "difficulty": 1
+  },
+  "15": {
+   "roundNo": 1,
+   "holeNo": 15,
+   "holePar": 4,
+   "averageHoleScore": 0.06200000000000028,
+   "difficulty": 7
+  },
+  "16": {
+   "roundNo": 1,
+   "holeNo": 16,
+   "holePar": 4,
+   "averageHoleScore": -0.16699999999999982,
+   "difficulty": 14
+  },
+  "17": {
+   "roundNo": 1,
+   "holeNo": 17,
+   "holePar": 5,
+   "averageHoleScore": -0.6600000000000001,
+   "difficulty": 18
+  },
+  "18": {
+   "roundNo": 1,
+   "holeNo": 18,
+   "holePar": 3,
+   "averageHoleScore": 0.3330000000000002,
+   "difficulty": 2
+  }
+ },
+ "3": {
+  "1": {
+   "roundNo": 3,
+   "holeNo": 1,
+   "holePar": 4,
+   "averageHoleScore": 0.12199999999999989,
+   "difficulty": 7
+  },
+  "2": {
+   "roundNo": 3,
+   "holeNo": 2,
+   "holePar": 4,
+   "averageHoleScore": 0.04900000000000038,
+   "difficulty": 11
+  },
+  "3": {
+   "roundNo": 3,
+   "holeNo": 3,
+   "holePar": 3,
+   "averageHoleScore": 0.07299999999999995,
+   "difficulty": 9
+  },
+  "4": {
+   "roundNo": 3,
+   "holeNo": 4,
+   "holePar": 4,
+   "averageHoleScore": -0.18299999999999983,
+   "difficulty": 14
+  },
+  "5": {
+   "roundNo": 3,
+   "holeNo": 5,
+   "holePar": 5,
+   "averageHoleScore": -0.6950000000000003,
+   "difficulty": 18
+  },
+  "6": {
+   "roundNo": 3,
+   "holeNo": 6,
+   "holePar": 4,
+   "averageHoleScore": 0.5,
+   "difficulty": 1
+  },
+  "7": {
+   "roundNo": 3,
+   "holeNo": 7,
+   "holePar": 4,
+   "averageHoleScore": 0.0730000000000004,
+   "difficulty": 9
+  },
+  "8": {
+   "roundNo": 3,
+   "holeNo": 8,
+   "holePar": 3,
+   "averageHoleScore": 0.24400000000000022,
+   "difficulty": 4
+  },
+  "9": {
+   "roundNo": 3,
+   "holeNo": 9,
+   "holePar": 5,
+   "averageHoleScore": -0.40200000000000014,
+   "difficulty": 16
+  },
+  "10": {
+   "roundNo": 3,
+   "holeNo": 10,
+   "holePar": 4,
+   "averageHoleScore": 0.2320000000000002,
+   "difficulty": 5
+  },
+  "11": {
+   "roundNo": 3,
+   "holeNo": 11,
+   "holePar": 5,
+   "averageHoleScore": -0.08499999999999996,
+   "difficulty": 13
+  },
+  "12": {
+   "roundNo": 3,
+   "holeNo": 12,
+   "holePar": 3,
+   "averageHoleScore": 0.10999999999999988,
+   "difficulty": 8
+  },
+  "13": {
+   "roundNo": 3,
+   "holeNo": 13,
+   "holePar": 4,
+   "averageHoleScore": 0.32899999999999974,
+   "difficulty": 3
+  },
+  "14": {
+   "roundNo": 3,
+   "holeNo": 14,
+   "holePar": 4,
+   "averageHoleScore": -0.07299999999999995,
+   "difficulty": 12
+  },
+  "15": {
+   "roundNo": 3,
+   "holeNo": 15,
+   "holePar": 4,
+   "averageHoleScore": 0.13400000000000034,
+   "difficulty": 6
+  },
+  "16": {
+   "roundNo": 3,
+   "holeNo": 16,
+   "holePar": 4,
+   "averageHoleScore": -0.43900000000000006,
+   "difficulty": 17
+  },
+  "17": {
+   "roundNo": 3,
+   "holeNo": 17,
+   "holePar": 5,
+   "averageHoleScore": -0.28000000000000025,
+   "difficulty": 15
+  },
+  "18": {
+   "roundNo": 3,
+   "holeNo": 18,
+   "holePar": 3,
+   "averageHoleScore": 0.41500000000000004,
+   "difficulty": 2
+  }
+ }
+}
