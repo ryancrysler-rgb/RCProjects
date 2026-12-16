@@ -68,7 +68,8 @@ for (const [n, h] of Object.entries(course.holes)) {
     if (pick) {
       r.play = `${pick.club} → ${pick.leave}`; r.gir = pick.gir; r.tee = pick;
       r.why.push(`${pick.gir}% greens from ${band(pick.leave).band}`);
-      if (pick !== drv) r.why.push(`Driver ${drv.dead ? 'leaves ' + drv.leave + ' (dead zone)' : drv.flirt.length ? 'flirts with the ' + drv.flirt.map(zs).join(', ') : 'is not better'}; ${pick.club} ` + (pick.fw == null ? 'lays back short of it (fairways not on file)' : `finds ${pick.fw}% fairways vs ${drv.fw}%`));
+      if (pick !== drv) /* worded as avoidance (2026-12-16): the website's dead-zone gate (raw-facts prescribesDeadZone) reads "leaves 51 (dead zone)" as a prescription */
+      r.why.push(`${drv.dead ? 'avoids the dead zone (Driver would leave ' + drv.leave + ')' : drv.flirt.length ? 'Driver flirts with the ' + drv.flirt.map(zs).join(', ') : 'Driver is not better'}; ${pick.club} ` + (pick.fw == null ? 'lays back short of it (fairways not on file)' : `finds ${pick.fw}% fairways vs ${drv.fw}%`));
       if (pick.carried.length) r.why.push(`carries ${pick.carried.map(zs).join(', ')} by 15` + (pick.onTotals ? ' on total yards — no carry on file' : ` (carry ${pick.carry})`));
       const alt = ok.filter(o => o !== pick).sort((a, b) => (mgir(b.leave) - mgir(a.leave)) || (a.leave - b.leave) || ((b.fw == null ? -1 : b.fw) - (a.fw == null ? -1 : a.fw)))[0];
       if (alt) r.alt = `${alt.club} → ${alt.leave} (${alt.gir}%)` + (alt.fw == null && alt !== drv ? ', fairways not on file' : '');

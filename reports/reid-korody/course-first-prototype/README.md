@@ -47,3 +47,19 @@ greens %, the option, why, hazards in play). "Download the book" saves an HTML f
 - A par 5 with no clean lay-up spot draws the second leg dashed: that shot is the coach's call. No lay-up is invented.
 - Eagle Trace has no bunkers or fairways mapped: its cards show the hole corridor and the water only.
 - Build: `python3 -I egg-build.py <this folder> <out.html>` (reads egg-page.html and maps/ from this folder).
+
+## The quality check (2026-12-16)
+Owner: "apply the new prototyping rules to our elite gameplan generator" (the quality checks made permanent the same day: the
+replay, screenshots from real data, a control that goes red, the weekly patrol).
+- `node check.js` — THE REPLAY: every course the generator can plan (the 12 in the course store + the Eagle Trace and Forest Oaks
+  scorecards) × Reid's file × four field sets (none · long Driver 320 / 3W 290 · short Driver 250 / 3W 230 / Hybrid 205 · the
+  owner's test Driver 300 / Hybrid 235) = 56 plans, 1,008 holes, through the same `plan-core.js` the test page inlines. Every hole:
+  A a play · B no planned leave in 40–74 (par-4 tee leave, par-5 lay-up) · C no unflagged hazard flirt · D no printed sentence
+  prescribes the dead zone (the website's own gate, `rc-greenlight/automation/raw-facts.js` `prescribesDeadZone`, Rev 436) ·
+  E a lay-back with a fairway record finds more fairways than the Driver · F no fields = the saved et/fo plans (no drift).
+  `PLANT=1 node check.js` switches the dead-zone test off and must exit 1 (the control).
+- First run found D on 63 lines: the lay-back reason said "Driver leaves 51 (dead zone)", which the gate reads as a prescription.
+  Now worded "avoids the dead zone (Driver would leave 51)". No play changed (F: 36/36 saved holes identical).
+- `node page-check.js "<test page.html>" <out.png>` — the page itself: every ready course renders 18 rows, no script error, no
+  dead-zone prescription; screenshot = Forest Oaks with Driver 300 + Hybrid 235 (`check-forest-oaks-driver300-hybrid235.png`).
+- Run both after any change to plan-core.js, distances.js, a course file or the page, before sending a test page or a book.
