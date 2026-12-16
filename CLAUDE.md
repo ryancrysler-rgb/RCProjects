@@ -46,7 +46,7 @@ Detailed history lives in `teamch3-circle/STATUS.md` (read it first when resumin
 
 ## TeamFLO programmes (one-pagers, Dec 15 2026; not posted anywhere)
 - **Alumni:** limited to 4 players, $2,000/month, practice Tue–Fri, rounds with Floridian members when possible.
-- **Elite Team:** limited to 4 players, $2,500/month, scripted practice Tue–Fri, Round Defense on Fridays,
+- **Elite Team:** limited to 4 players, $2,500/month, HIGT (High Intensity Golf Training) Scripted Practice Tue–Fri, Round Defense on Fridays,
   interaction with the CH3 Elite Team in Dubai (30+ players) and in Thailand (13+ players).
 - Both: **Wednesday TeamFLO Challenge Day** = course challenge on the Harmon Course and the Championship Course,
   tee times 10am–12pm. Both include the TeamFLO digital community, Clippd data and RC Greenlight.
