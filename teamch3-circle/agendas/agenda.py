@@ -14,7 +14,7 @@ EVENT = {
         ('9:00', '9:45', 'We Focus On Playing', 'Presentation',
          'How TeamCH3 coaches the game: the Non-Negotiables and the House Rules you will play by today.'),
         ('9:45', '12:30', 'Warmup & Playing Assessment', 'On course',
-         'Warm up, then head to the course. The coaches walk with you and assess how you play: decisions, routine, scoring and stats.'),
+         'Warm up, then Ryan Crysler takes you on the course and assesses how you play: decisions, routine, scoring and stats.'),
         ('12:30', '1:30', 'Lunch', 'The Floridian',
          'Return from the course and break for lunch.', 'lunch'),
         ('1:30', '4:30', 'Assessment Review & Total Game Improvement', 'TeamFLO',
