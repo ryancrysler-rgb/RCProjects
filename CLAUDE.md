@@ -60,6 +60,7 @@ Detailed history lives in `teamch3-circle/STATUS.md` (read it first when resumin
 ## Recent work log
 - Dec 14: custom domain live; 12 Days of Christmas challenge posted in CH3 Dubai (post 39339711).
 - Dec 16: Sean Fitzpatrick Development Session posted in Global Basecamp (post 39429637), video leads like the Dec 3 playing lesson; topics Long game, Short game, Putting.
+- Dec 17: CH3 Thailand coach Abbie O'Riordan (abigail.o@reignwoodth.com, member 103420770) added via Coaches · CH3 Thailand (167199).
 - Dec 16: CH3 Dubai Head Coach Mike Bolt (mike@ch3performancegolf.com, member 103408927) added via Coaches · CH3 Dubai (167198).
 - Dec 16: CH3 Thailand Head Coach Joe Marshall (joe.m@reignwoodth.com, member 103408899) added via Coaches · CH3 Thailand (167199).
 - Dec 16: CH3 Thailand coach Billy Fyfe (billyfyfe@hotmail.com, member 103408861) added via Coaches · CH3 Thailand (access group 167199).
