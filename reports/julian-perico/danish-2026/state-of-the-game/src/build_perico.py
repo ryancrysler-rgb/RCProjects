@@ -97,7 +97,7 @@ LB = row('Lay back and you hit the fairway', 1); WG = row('Wedges always find th
 DZ = row('Never leave 40–74 yards', 1)
 IN6 = row('Inside 6 feet is sacred'); IN36 = row('Inside 6 feet is sacred', 1)
 P5 = row('Every par 5 on the green in three'); A40 = row('Approach inside 40 feet'); LAG = row('Beyond 24 feet, the target is the leave')
-BADW = row('Take the bogey before the double'); SG6 = row('Short game finishes inside 6 feet'); BC = row('Birdie conversion')
+BADW = row('Take the bogey before the double'); SG6 = row('Short game finishes inside 6 feet'); _c = [tuple(int(v) for v in x.split('/')) for x in SG6['cells']]; CH12 = (_c[0][0]+_c[1][0], _c[0][1]+_c[1][1]); CH34 = (_c[2][0]+_c[3][0], _c[2][1]+_c[3][1]); BC = row('Birdie conversion')
 LP4 = row('Long par 4s: bogey is the enemy'); RESET = row('The reset hole'); LAY = row('A par-5 lay-up stays in the fairway')
 assert IN6['week'] == [53, 55] and DZ['week'] == 4 and BADW['week'] == [1, 7] and RESET['week'] == [3, 10]
 CF = {k: row(k) for k in ('Clutch Factor Ball Striking', 'Clutch Factor Putting', 'Clutch Factor Response', 'Clutch Factor Damage Control')}
@@ -142,7 +142,7 @@ S.append(f'''<section data-label="Cover" data-screen-label="01" style="backgroun
   </div>
   <div style="position:relative;padding:0 64px;margin-top:48px;">
     <div class="kick" style="color:var(--lime4);margin-bottom:20px;">Julian Perico · {EVENT} 2026 · {COURSE} · 4 rounds</div>
-    <h1 class="dsp" style="font-size:74px;line-height:.93;color:#fff;margin-bottom:24px;">Inside 160 yards, a winner’s week.<br><span style="color:var(--lime);">The next shot to master:<br>the long iron.</span></h1>
+    <h1 class="dsp" style="font-size:74px;line-height:.93;color:#fff;margin-bottom:24px;">Inside 160 yards, a winner’s week.<br><span style="color:var(--lime);">The next shot to master:<br>the chip inside 6 feet.</span></h1>
     <p style="font-size:17px;line-height:1.5;color:var(--g200);max-width:820px;">{'–'.join(map(str, SC))}, {TOT} ({MN(TOPAR)}), {FIN}. He beat the field’s average by {shots(VSW / 4)} a round, made no double bogey and no three-putt in 72 holes. The shots he gave back started with an iron from 190 yards and out, and with the tee shot in round 3.</p>
   </div>
   <div style="position:absolute;left:0;right:0;bottom:0;padding:0 64px 52px;display:flex;gap:14px;">
@@ -158,7 +158,7 @@ S.append(f'''<section data-label="The Week" data-screen-label="02" style="backgr
   <svg class="ctour" viewBox="0 0 1056 816" fill="none" aria-hidden="true" style="opacity:.08;"><ellipse cx="528" cy="408" rx="540" ry="360" stroke="#5BD891" stroke-width="1.1"/><ellipse cx="528" cy="408" rx="380" ry="250" stroke="#5BD891" stroke-width="1"/></svg>
   <div style="position:absolute;inset:0;padding:56px 64px;display:flex;flex-direction:column;justify-content:center;">
     <div class="kick" style="color:var(--lime4);margin-bottom:22px;">The week in three lines</div>
-    <h2 class="dsp" style="font-size:52px;line-height:1.03;color:#fff;margin-bottom:30px;">The wedges and the putter were ready.<br>The long iron gave shots back.<br>Round 3 started on the tee.</h2>
+    <h2 class="dsp" style="font-size:42px;line-height:1.08;color:#fff;margin-bottom:30px;">The irons were ready inside 160 yards.<br>The weekend chips stopped finishing close.<br>The saves went with them.</h2>
     <p style="font-size:19px;line-height:1.5;color:var(--g100);max-width:880px;margin-bottom:16px;"><b style="color:var(--lime4);">What he does well:</b> {IN160[0]} of {IN160[1]} greens from 160 yards and in; {IN6['week'][0]} of {IN6['week'][1]} putts holed from 6 feet and in; no three-putt and no double bogey all week; {abs(PT[5]['toPar'])} under par on the par 5s.</p>
     <p style="font-size:19px;line-height:1.5;color:var(--g100);max-width:880px;margin-bottom:16px;"><b style="color:var(--lime4);">What cost him:</b> all {len(ROOTAPP)} bogeys that started with the approach came from {APPYD[0]} to {APPYD[-1]} yards. From 181 yards and out he hit {L181[0]} of {L181[1]} greens.</p>
     <p style="font-size:19px;line-height:1.5;color:var(--g100);max-width:880px;"><b style="color:var(--lime4);">The shape of the week:</b> {SC[0]} and {SC[1]} beat the field by {round(VSF[1])} and {round(VSF[2])} shots. In round 3 he hit {FW[3][0]} of {FW[3][1]} fairways and shot {SC[2]}, {shots(-VSF[3])} behind the field. He came back with {SC[3]} on Sunday.</p>
@@ -348,7 +348,7 @@ HRT = [hrrow(1, 'Inside 6 feet is sacred', IN6), hrrow(2, 'Every par 5 on the gr
 HRT[4][1] += ' (bad lies played with a driver or wood)'; HRT[7][1] += ' (bogey or worse, 400 yd+)'; HRT[8][1] += ' (bogey after a bogey)'
 hr = '<div style="display:flex;gap:14px;flex:1;min-height:0;">'
 hr += card('The eleven house rules, ranked · his week', re.sub(r'(<t[dh] style="text-align:)right(;[^>]*>[^<]*</t[dh]>)(?=(?:<t[dh][^>]*>[^<]*</t[dh]>){3}</tr>)', r'\1left\2', tbl(['#', 'House rule', 'Week', 'R1 · R2 · R3 · R4', 'Order of work'], HRT, 2)).replace('font-size:12px', 'font-size:11px'), 2.1)
-hr += card('The read', bd(f'<b>Ahead, leave alone</b>: the par 5s ({P5["week"][0]} of {P5["week"][1]} on in three), the chip (rule 6) and birdie conversion ({BC["weekPct"]}%, elite is 35%).', 12) + bd(f'<b>Behind</b>: inside 6 feet (two misses), the approach inside 40 feet ({A40["weekPct"]}%), the long putt leave, the reset hole ({RESET["week"][0]} of {RESET["week"][1]}) and one par-5 lay-up off the fairway.', 12) + bd(f'<b>Rule 5</b>: no double all week. One bad lie was played with a wood (R4 H17, a 3-wood from the fairway bunker, estimated; par).', 12) + bd('<b>Rule 11 is not measured</b>: no pin positions in the files.', 12), 1)
+hr += card('The read', bd(f'<b>Ahead, leave alone</b>: the par 5s ({P5["week"][0]} of {P5["week"][1]} on in three) and birdie conversion ({BC["weekPct"]}%, elite is 35%).', 12) + bd(f'<b>First, the chip (rule 6)</b>: {SG6["week"][0]} of {SG6["week"][1]} inside 6 feet beats the field’s 35%, but it fell from {CH12[0]} of {CH12[1]} in rounds 1–2 to {CH34[0]} of {CH34[1]} at the weekend. We lead with it.', 12) + bd(f'<b>Behind</b>: inside 6 feet (two misses), the approach inside 40 feet ({A40["weekPct"]}%), the long putt leave, the reset hole ({RESET["week"][0]} of {RESET["week"][1]}) and one par-5 lay-up off the fairway.', 12) + bd(f'<b>Rule 5</b>: no double all week. One bad lie was played with a wood (R4 H17, a 3-wood from the fairway bunker, estimated; par).', 12) + bd('<b>Rule 11 is not measured</b>: no pin positions in the files.', 12), 1)
 hr += '</div>'
 S.append(paper(15, 'House Rules', f'— The house rules, ranked · the {EDITION}', 'Par 5s and birdies ahead.<br>Five rules to sharpen.', 'Each rule’s own measure', hr,
  f'Order of work (the website’s work-order code): “work” = behind the standard or the tour line; “leave alone” = kept or ahead; rule 8 is a reading, never graded. Par-5 lay-ups leaving 121 yards or more (a reading): {len(LAY121)} of {len(LAYL)}.'))
@@ -382,11 +382,12 @@ def ow(tag, name, state, plan, lead=False):
     sty = 'background:color-mix(in oklch,var(--lime) 13%,transparent);border-color:var(--lime6);' if lead else ''
     return f'<div class="blw" style="padding:8px 13px;{sty}"><div style="display:flex;align-items:baseline;gap:9px;margin-bottom:3px;"><span class="mono" style="font-size:10px;color:var(--lime4);letter-spacing:.06em;">{tag}</span><span class="dsp" style="font-size:13.5px;color:#fff;">{name}</span><span class="mono" style="font-size:10px;color:var(--g300);margin-left:auto;">{state}</span></div><p class="bdw" style="font-size:11.1px;line-height:1.36;color:var(--g100);">{plan}</p></div>'
 Lw = '<div style="display:flex;flex-direction:column;gap:7px;flex:1;min-height:0;"><div class="kick" style="color:var(--lime4);font-size:9px;">First · the non-negotiables, in order</div>'
-Lw += ow('NN 3', NNSAYS[2][0], f'kept {NN[3]["kept"]} of 4', 'On H4 and H16 (323 and 329 yards) pick the tee club before he gets there: the driver that finishes inside 40 yards (house rule 2: going is the plan), or a lay-back to a full-swing number. Not 40–74.', True)
+Lw += ow('NN 3', NNSAYS[2][0], f'kept {NN[3]["kept"]} of 4', 'On H4 and H16 (323 and 329 yards) pick the tee club before he gets there: the driver that finishes inside 40 yards (house rule 2: going is the plan), or a lay-back to a full-swing number. Not 40–74.')
 Lw += ow('NN 4', NNSAYS[3][0], f'{PEN} penalty strokes', 'Both came from the driver. Two clubs at trouble: the one that clears it by 15, the one that stops 15 short.')
 Lw += ow('NN 5', NNSAYS[4][0], 'one MEDIUM, three HIGH', f'The tee shot was the first link every round: {pc(*FWW)} of fairways, the line is 64%. Commit to the tee club that finds the fairway.')
 Lw += f'<div class="blw" style="padding:8px 13px;"><div class="kick" style="color:var(--lime4);font-size:9px;margin-bottom:4px;">Counted from the estimated bag · shown as counts</div><p class="bdw" style="font-size:11.1px;line-height:1.36;color:var(--g100);">Non-negotiable 1: lay-backs {LB["week"][0]} of {LB["week"][1]} in the fairway. Non-negotiable 2: wedges {WG["week"][0]} of {WG["week"][1]} on the green. Clubs are read from distance, so they are counts, not items of work.</p></div></div>'
 Rw = '<div style="display:flex;flex-direction:column;gap:7px;flex:1;min-height:0;"><div class="kick" style="color:var(--lime4);font-size:9px;">Then · the house rules, by rank, where he is behind</div>'
+Rw += ow('HR 6 · LEADS', 'Short game finishes inside 6 feet', f'{CH12[0]} of {CH12[1]} → {CH34[0]} of {CH34[1]}', f'The coach’s pick to lead: rounds 1–2 {CH12[0]} of {CH12[1]} inside 6 feet, the weekend {CH34[0]} of {CH34[1]}. Of the ten weekend chips outside 6 feet, five were from the fairway and five from sand or rough. The lower shot that runs to the hole.', True)
 Rw += ow('HR 1', 'Inside 6 feet is sacred', f'{IN6["week"][0]} of {IN6["week"][1]}', 'Two misses from 3 and 4 feet. The rule is 100%, every round.')
 Rw += ow('HR 3', 'Approach inside 40 feet', f'{A40["weekPct"]}%', f'{A40["week"][0]} of {A40["week"][1]}. From the 181–200, 201–220 and 220+ bands, the middle of the green is the target.')
 Rw += ow('HR 4', 'Beyond 24 feet, the target is the leave', f'{LAG["week"][0]} of {LAG["week"][1]}', 'Four long first putts finished outside a tenth, three in round 3. Putt to a distance.')
@@ -402,13 +403,14 @@ def blk(n, rule, game, why, lead=False):
     g = GB[game]; sty = 'border-color:var(--g600);' if lead else ''
     return f'<div class="bl" style="display:flex;gap:14px;align-items:flex-start;padding:9px 14px;{sty}"><span class="mono" style="font-size:18px;font-weight:700;color:var(--g600);width:20px;">{n}</span><div style="flex:1;"><div style="display:flex;align-items:baseline;gap:9px;margin-bottom:3px;"><span class="dsp" style="font-size:14.5px;color:var(--ink9);">{game}</span><span class="kick" style="color:var(--ink5);font-size:8.6px;">{rule}</span></div><p class="bd" style="font-size:11.6px;"><b>Gate: {g["gate"]}.</b> {why}</p></div></div>'
 pp = '<div style="display:flex;flex-direction:column;gap:7px;flex:1;min-height:0;">'
-pp += blk(1, 'Non-negotiables 3 and 4', 'The Ladder', 'Call a number, carry it by 15 or stop 15 short. Never in between: the short par 4 tee shot and the trouble off the tee.', True)
-pp += blk(2, 'Non-negotiable 5', 'The Link', 'The tee shot through the window, then the iron on the green, as one pair.')
-pp += blk(3, 'House rule 1', 'The Clock', 'Four balls at 6 feet, then one must-make. Ends every session.')
-pp += blk(4, 'House rule 4', 'The Putting 100', 'One foot at a time out to the marked hole, no three-putt.')
-pp += blk(5, 'House rule 5', 'Back to a Normal Lie', 'Ten bad lies, an iron, hybrid or wedge back to a normal lie, never a wood.')
-pp += blk(6, 'House rule 9', 'The Reset', 'Nine holes; the hole after each marked bogey is played for par.')
-pp += blk(7, 'House rule 10', 'Lay-Up Lane', 'The lay-up in the fairway, a number inside his best band.')
+pp += blk(1, 'House rule 6 · leads', 'Short Sided', 'A good lie, then a bad one: half the weekend misses were from sand or rough. Opens every session.', True)
+pp += blk(2, 'Non-negotiables 3 and 4', 'The Ladder', 'Call a number, carry it by 15 or stop 15 short. Never in between: the short par 4 tee shot and the trouble off the tee.')
+pp += blk(3, 'Non-negotiable 5', 'The Link', 'The tee shot through the window, then the iron on the green, as one pair.')
+pp += blk(4, 'House rule 1', 'The Clock', 'Four balls at 6 feet, then one must-make. Ends every session.')
+pp += blk(5, 'House rule 4', 'The Putting 100', 'One foot at a time out to the marked hole, no three-putt.')
+pp += blk(6, 'House rule 5', 'Back to a Normal Lie', 'Ten bad lies, an iron, hybrid or wedge back to a normal lie, never a wood.')
+pp += blk(7, 'House rule 9', 'The Reset', 'Nine holes; the hole after each marked bogey is played for par.')
+pp += blk(8, 'House rule 10', 'Lay-Up Lane', 'The lay-up in the fairway, a number inside his best band.')
 pp += '</div>'
 S.append(paper(18, 'The Practice Plan', '— Practice in the order of the rules · the house games', 'One game for each item,<br>in order.', 'Every gate from the game bank', pp,
  'Every game and gate is the house game bank’s, word for word. House rule 3 (approach inside 40 feet) has no house game yet: it is played on the course: from the 181–200, 201–220 and 220+ bands, the middle of the green. Equipment and the swing are the coach’s call.'))
@@ -418,7 +420,7 @@ S.append(f'''<section data-label="Close" data-screen-label="19" style="backgroun
   <svg class="ctour" viewBox="0 0 1056 816" fill="none" aria-hidden="true" style="opacity:.12;"><ellipse cx="830" cy="180" rx="520" ry="330" stroke="#5BD891" stroke-width="1.2"/><ellipse cx="200" cy="700" rx="380" ry="250" stroke="#B4EA32" stroke-width="1.1"/></svg>
   <div style="position:relative;padding:52px 64px 0;"><div class="lock"><div><div class="wm"><span style="color:#fff;">RCGreen</span><span style="color:var(--g400);">light</span></div><div class="desc" style="color:var(--g300);">State of the Game · Julian Perico</div></div></div></div>
   <div style="position:relative;padding:0 64px;">
-    <h2 class="dsp" style="font-size:58px;line-height:1.0;color:#fff;margin-bottom:24px;">The wedges and the putter are ready.<br><span style="color:var(--lime);">Next to master: the fairway<br>and the long iron.</span></h2>
+    <h2 class="dsp" style="font-size:58px;line-height:1.0;color:#fff;margin-bottom:24px;">The irons and the putter are ready.<br><span style="color:var(--lime);">Next to master: the chip<br>inside 6 feet.</span></h2>
     <p style="font-size:17px;line-height:1.5;color:var(--g200);max-width:840px;margin-bottom:14px;">One tournament, four rounds: a small sample, read literally. What would sharpen the grading: his own yardage for each club (every club here is estimated from distance), the pin positions for the long side / open side, and his place after each round for Clutch Factor Closing.</p>
   </div>
   <div style="position:relative;padding:0 64px 44px;"><div class="kick" style="color:var(--g300);">Every number ends with a choice</div></div>
@@ -432,11 +434,12 @@ found = (f_(f'{IN160[0]}/{IN160[1]}', 'var(--g600)', 'Greens from 160 yards and 
          + f_(pc(*FWW), 'var(--bogT)', 'Fairways hit.', f'The line is 64%. Round 3: {FW[3][0]} of {FW[3][1]}, and three bogeys started on the tee.')
          + f_(f'{DZ["week"]}', 'var(--bogT)', 'Leaves in 40–74 yards.', 'Three from the driver on the short par 4s, H4 and H16.')
          + f_(f'{KW}–{KL}', 'var(--g600)', 'Holes won–lost with every rule kept.', f'{pc(KW, KW + KL)}, the tour 63%. Keep the rules and the holes follow.'))
-work = (a_(1, 'Decide the short par 4 before the tee.', 'Driver inside 40 yards, or lay back to a full swing. Never 40–74.', 'Non-negotiable 3 · Never leave 40–74 yards')
-        + a_(2, 'Two clubs at trouble off the tee.', 'The one that clears it by 15, the one that stops 15 short.', 'Non-negotiable 4 · Carry by 15, or lay back by 15')
-        + a_(3, 'The tee shot that finds the fairway.', 'Commit to it: 64% of fairways is the line.', 'Non-negotiable 5 · Choose to play stress free')
-        + a_(4, 'Every putt from 6 feet.', 'Holed. The Clock ends every session.', 'House rule 1 · Inside 6 feet is sacred')
-        + a_(5, 'From 181–200, 201–220 and 220+: the middle of the green.', 'Inside 40 feet is a great shot; the long putt to a distance.', 'House rules 3 and 4'))
+work = (a_(1, 'The chip finishes inside 6 feet.', f'Rounds 1–2: {CH12[0]} of {CH12[1]}. The weekend: {CH34[0]} of {CH34[1]}. The lower shot that runs to the hole.', 'House rule 6 · Short game finishes inside 6 feet')
+        + a_(2, 'Decide the short par 4 before the tee.', 'Driver inside 40 yards, or lay back to a full swing. Never 40–74.', 'Non-negotiable 3 · Never leave 40–74 yards')
+        + a_(3, 'Two clubs at trouble off the tee.', 'The one that clears it by 15, the one that stops 15 short.', 'Non-negotiable 4 · Carry by 15, or lay back by 15')
+        + a_(4, 'The tee shot that finds the fairway.', 'Commit to it: 64% of fairways is the line.', 'Non-negotiable 5 · Choose to play stress free')
+        + a_(5, 'Every putt from 6 feet.', 'Holed. The Clock ends every session.', 'House rule 1 · Inside 6 feet is sacred')
+        + a_(6, 'From 181–200, 201–220 and 220+: the middle of the green.', 'Inside 40 feet is a great shot; the long putt to a distance.', 'House rules 3 and 4'))
 gp = f'''<section data-label="The Game Plan" data-screen-label="20" class="gp" style="background:var(--paper);color:var(--ink9);">
   <div style="position:absolute;inset:0;padding:30px 40px 22px;display:flex;flex-direction:column;">
     <div style="display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1px solid var(--bs);padding-bottom:12px;margin-bottom:12px;">

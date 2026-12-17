@@ -19,3 +19,8 @@ Rebuild: `python3 src/build_perico.py` (race.js runs at the end; asserts the pub
 → `node src/fit.js <html> <pdf> [pngdir]` (20/20 clean) → Handcraft Gate (`reports/rickie-fowler/2026-state-of-the-game/src/gate.js
 <html>`): geometry = the racing kit's lap bars only; consistency/math clean; claim blocks = the rules' own measures ("inside 6 feet",
 "inside 40 feet"), the 160-and-in scoring zone, and "Clutch Factor" as the umbrella name (owner 2026-11-19).
+
+2026-12-17 (owner "Yes lead with chips"): the chip's finish (house rule 6, Short game finishes inside 6 feet) now LEADS: cover, the week
+in three lines, slide 15's read, slide 17 (HR 6 · LEADS, the coach's pick over the literal "leave alone": the week 15 of 31 beats the
+field's 35%, but rounds 1–2 10 of 16 → the weekend 5 of 15), the practice plan (Short Sided first, gate 7/12 inside 6 ft), the close
+and the Game Plan (item 1). Weekend chips outside 6 ft: 10, five from the fairway, five from sand or rough. Fit 20/20 clean.
