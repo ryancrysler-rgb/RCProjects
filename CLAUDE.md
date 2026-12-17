@@ -58,6 +58,7 @@ Detailed history lives in `teamch3-circle/STATUS.md` (read it first when resumin
   not set yet) and posting to the coaches.
 
 ## Recent work log
+- Dec 17: TeamFLO coaches Jason Sedan (jason@oncourse.golf, 103469208), Matt Gallant (mdgallant18@gmail.com, 103469209), Josh Littell (josh@jlrehabfitness.com, 103469211) added via Coaches · TeamFLO (167200).
 - Dec 14: custom domain live; 12 Days of Christmas challenge posted in CH3 Dubai (post 39339711).
 - Dec 16: Sean Fitzpatrick Development Session posted in Global Basecamp (post 39429637), video leads like the Dec 3 playing lesson; topics Long game, Short game, Putting.
 - Dec 17: 2027 America + Europe Pathway handouts posted in TeamFLO (post 39465186) and Coaches' Basecamp (39465193); Asia Pathway in TeamFLO (39465417) and Coaches' (39465418) and CH3 Thailand (39465527); Europe also in CH3 Dubai (39465540); files in `teamch3-circle/pathways/`. Ryan Crysler Training Day + Training Series agendas in `teamch3-circle/agendas/` (`python3 agenda.py [visits] [--player "Name"]`; Brian Connelly Training Day version built).
