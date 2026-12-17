@@ -4,3 +4,8 @@ Posted Dec 17, 2026, pinned, truncation off:
 - TeamFLO Basecamp: post 39465186, topics Tour updates + Practice plans
 - Coaches' Basecamp: post 39465193 (cross-post)
 PDFs: America https://assets-v2.circle.so/ifnax9nzq42glg68umbyuvx8y83q · Europe https://assets-v2.circle.so/skk44th8fwz9ewvkw1wzxpectw46
+
+Asia Pathway (asia.jpg), posted Dec 17, 2026 as its own post "2027 Pathway: Asia", pinned, truncation off:
+- TeamFLO Basecamp: post 39465417, topics Tour updates + Practice plans
+- Coaches' Basecamp: post 39465418 (cross-post)
+PDF: https://assets-v2.circle.so/nh9n9hv37xbo34zkyycyrfupylp2 · image https://assets-v2.circle.so/nfqrwj20yj2uz23hp5j5z95byl5a
