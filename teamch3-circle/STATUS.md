@@ -343,3 +343,4 @@ Reusable 8.5 x 11 gift card in `gift-cards/` (template, fonts, logos, render scr
 - Dec 17: Ryan pasted the website file with the Round Defense countdown (Claude couldn't check the live page: Circle returns 403 to automated requests).
 - Dec 17: TeamFLO coaches added via Coaches · TeamFLO (167200), headline "Coach, TeamFLO", 13 spaces each, no Elite: Jason Sedan (jason@oncourse.golf, member 103469208, had a Circle account so added rather than invited), Matt Gallant (mdgallant18@gmail.com, 103469209), Josh Littell (josh@jlrehabfitness.com, 103469211).
 - Dec 17: Sent Jason Sedan a sign-in email from Ryan's Gmail (no Circle invite went out because he already had an account).
+- Dec 17: America Pathway handout: added Final Stage $4,500. Updated everywhere: PDF + image in Circle posts 39465186 (TeamFLO) and 39465193 (Coaches), and slide 2 of the Jan 1 Buffer carousel (still 7am ET Jan 1).
