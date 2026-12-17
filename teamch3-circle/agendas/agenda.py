@@ -5,8 +5,9 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 A = '../teamflo-games/assets/'; e = html.escape
 
 EVENT = {
+    'title': 'Ryan Crysler Training Day Experience',
     'date': 'Wednesday, December 2, 2026',
-    'file': 'CH3 Performance Experience - December 2 2026 - Fitzpatrick and Byer.pdf',
+    'file': 'Ryan Crysler Training Day Experience - DRAFT.pdf',
     'coaches': ['Claude Harmon III', 'Ryan Crysler'],
     'players': ['Sean Fitzpatrick', 'Bubba Byer'],
     'blocks': [
@@ -65,12 +66,12 @@ for blk in ev['blocks']:
     rows.append(f'<div class="b{cls}"><div class="t">{ampm(a)}<small>to {ampm(b)} · {dur(a, b)}</small></div>'
                 f'<div><div class="n"><h2>{e(title)}</h2><span>{e(loc)}</span></div><div class="d">{e(desc)}</div></div></div>')
 page = (f'<div class="pg"><div class="top"><div class="row"><img class="m" src="{A}mark.png"><img class="f" src="{A}flor-white.png"></div>'
-        f'<div class="eb">TeamCH3 · TeamFLO at the Floridian</div><h1>CH3 Performance Experience</h1>'
+        f'<div class="eb">TeamCH3 · TeamFLO at the Floridian</div><h1>{e(ev["title"])}</h1>'
         f'<div class="dt"><b>{e(ev["date"])}</b> · {ampm(ev["blocks"][0][0])} – {ampm(ev["blocks"][-1][1])}</div>'
         f'<div class="who"><div><span>Coaches</span><p>{" · ".join(map(e, ev["coaches"]))}</p></div>'
         f'<div><span>Players</span><p>{" · ".join(map(e, ev["players"]))}</p></div></div></div>'
         f'<div class="bd"><div class="sh">Agenda</div>{"".join(rows)}<div class="bring"><b>BRING</b>{e(ev["bring"])}</div></div>'
-        f'<div class="ft"><span>CH3 Performance Experience</span><span><b>TEAMCH3</b> · the Floridian</span></div></div>')
+        f'<div class="ft"><span>{e(ev["title"])}</span><span><b>TEAMCH3</b> · the Floridian</span></div></div>')
 os.makedirs(os.path.join(ROOT, 'teamflo-games', '.build'), exist_ok=True)
 fn = os.path.join(HERE, '.agenda.html'); out = os.path.join(HERE, ev['file'])
 open(fn, 'w').write(f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{page}</body></html>')
