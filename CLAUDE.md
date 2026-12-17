@@ -60,7 +60,7 @@ Detailed history lives in `teamch3-circle/STATUS.md` (read it first when resumin
 ## Recent work log
 - Dec 14: custom domain live; 12 Days of Christmas challenge posted in CH3 Dubai (post 39339711).
 - Dec 16: Sean Fitzpatrick Development Session posted in Global Basecamp (post 39429637), video leads like the Dec 3 playing lesson; topics Long game, Short game, Putting.
-- Dec 17: 2027 America + Europe Pathway handouts posted in TeamFLO (post 39465186) and Coaches' Basecamp (39465193); Asia Pathway in TeamFLO (39465417) and Coaches' (39465418) and CH3 Thailand (39465527); files in `teamch3-circle/pathways/`. Ryan Crysler Training Day + Training Series agendas in `teamch3-circle/agendas/` (`python3 agenda.py [visits]`).
+- Dec 17: 2027 America + Europe Pathway handouts posted in TeamFLO (post 39465186) and Coaches' Basecamp (39465193); Asia Pathway in TeamFLO (39465417) and Coaches' (39465418) and CH3 Thailand (39465527); Europe also in CH3 Dubai (39465540); files in `teamch3-circle/pathways/`. Ryan Crysler Training Day + Training Series agendas in `teamch3-circle/agendas/` (`python3 agenda.py [visits]`).
 - Dec 17: CH3 Thailand coach Abbie O'Riordan (abigail.o@reignwoodth.com, member 103420770) added via Coaches · CH3 Thailand (167199).
 - Dec 16: CH3 Dubai Head Coach Mike Bolt (mike@ch3performancegolf.com, member 103408927) added via Coaches · CH3 Dubai (167198).
 - Dec 16: CH3 Thailand Head Coach Joe Marshall (joe.m@reignwoodth.com, member 103408899) added via Coaches · CH3 Thailand (167199).

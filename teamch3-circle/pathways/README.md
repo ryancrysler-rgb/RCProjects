@@ -10,3 +10,5 @@ Asia Pathway (asia.jpg), posted Dec 17, 2026 as its own post "2027 Pathway: Asia
 - Coaches' Basecamp: post 39465418 (cross-post)
 - CH3 Thailand: post 39465527 (cross-post), topics Tour updates + Practice plans
 PDF: https://assets-v2.circle.so/nh9n9hv37xbo34zkyycyrfupylp2 · image https://assets-v2.circle.so/nfqrwj20yj2uz23hp5j5z95byl5a
+
+Europe Pathway also posted on its own in CH3 Dubai: post 39465540 "2027 Pathway: Europe", topics Tour updates + Practice plans.
