@@ -339,3 +339,4 @@ Reusable 8.5 x 11 gift card in `gift-cards/` (template, fonts, logos, render scr
 - Dec 17: Ryan: keep all three pathways in the Jan 1 carousel; add a Middle East Pathway if more info drops before Dec 31 (reminder updated).
 - Dec 17: Training Day agenda made for player Brian Connelly (agendas/, `python3 agenda.py --player "Name"`).
 - Dec 17: Live Round Defense with TeamFLO event created as a DRAFT in Events (39469172), Jan 8 2027 9-11am ET, Circle live stream, host Ryan; awaiting Ryan's OK to publish. Website EVENTS updated and paste file rebuilt (membership-page/); Ryan to paste it into Circle and Publish.
+- Dec 17: Live Round Defense event 39469172 published (Ryan OK): https://www.teamch3.com/c/events/live-round-defense-teamflo-jan-8
