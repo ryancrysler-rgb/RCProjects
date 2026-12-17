@@ -48,7 +48,7 @@ EVENT = VISITS if 'visits' in sys.argv[1:] else EVENT
 # --player "Name": fill the Player line and add the name to the file (the blank template stays as is)
 if '--player' in sys.argv:
     _n = sys.argv[sys.argv.index('--player') + 1]
-    EVENT = dict(EVENT, players=[_n], file=EVENT['file'].replace(' - DRAFT', f' - {_n} - DRAFT'))
+    EVENT = dict(EVENT, players=[_n], file=EVENT['file'].replace(' - DRAFT', f' - {_n}'))
 
 CSS = f"""
 @font-face{{font-family:Anton;src:url({A}Anton.ttf)}}
