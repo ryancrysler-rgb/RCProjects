@@ -1,5 +1,5 @@
 # Branded one-page agenda for the CH3 Performance Experience at TeamFLO.
-# Usage: python3 agenda.py   (edit EVENT below for each date; output PDF goes in this folder)
+# Usage: python3 agenda.py [visits]   (edit EVENT or VISITS below; output PDF goes in this folder)
 import html, json, os, subprocess
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 A = '../teamflo-games/assets/'; e = html.escape
@@ -22,6 +22,28 @@ EVENT = {
     ],
     'bring': 'Your clubs, golf shoes, your questions, recent round reports and playing stats. Dress for the course.',
 }
+
+# Same programme split into three lessons on separate visits.
+# A block whose first field has no ':' is a label (e.g. 'Visit 1'); its second field is the small line under it.
+VISITS = dict(EVENT, **{
+    'file': 'Ryan Crysler Training Day Experience - Three Visits - DRAFT.pdf',
+    'sh': 'Three lessons · three visits',
+    'blocks': [
+        ('Visit 1', '1 hr 15 min', 'Presentation & Full Swing Lesson', 'TeamFLO',
+         '15 minutes on how TeamCH3 coaches the game: the Non-Negotiables and the House Rules. '
+         'Then a 60-minute full swing lesson with Ryan.'),
+        ('Visit 2', '45 min', 'Short Game Session', 'TeamFLO',
+         'A 45-minute short game session with Ryan.'),
+        ('Visit 3', '45 min', 'Putting Session', 'TeamFLO',
+         'A 45-minute putting session with Ryan.'),
+        ('After', 'each lesson', 'Practice & TeamFLO Scripted Practice', 'TeamFLO',
+         "Stay and practice on your own, or join that day's TeamFLO Scripted Practice.", 'lunch'),
+    ],
+    'bring': 'Your clubs, golf shoes, your questions, recent round reports and playing stats.',
+})
+
+import sys
+EVENT = VISITS if 'visits' in sys.argv[1:] else EVENT
 
 CSS = f"""
 @font-face{{font-family:Anton;src:url({A}Anton.ttf)}}
@@ -64,8 +86,9 @@ def dur(a, b):
 ev = EVENT; rows = []
 for blk in ev['blocks']:
     a, b, title, loc, desc = blk[:5]; cls = ' ' + blk[5] if len(blk) > 5 else ''
-    sm = f'to {ampm(b)} · {dur(a, b)}' if b else 'onward'  # end None = open-ended block
-    rows.append(f'<div class="b{cls}"><div class="t">{ampm(a)}<small>{sm}</small></div>'
+    if ':' not in a: big, sm = e(a), e(b)                      # label block, e.g. 'Visit 1' / '45 min'
+    else: big, sm = ampm(a), (f'to {ampm(b)} · {dur(a, b)}' if b else 'onward')  # end None = open-ended
+    rows.append(f'<div class="b{cls}"><div class="t">{big}<small>{sm}</small></div>'
                 f'<div><div class="n"><h2>{e(title)}</h2><span>{e(loc)}</span></div><div class="d">{e(desc)}</div></div></div>')
 dt = (f'<div class="dt"><b>{e(ev["date"])}</b> · {ampm(ev["blocks"][0][0])} – {ampm(ev["blocks"][-1][1])}</div>'
       if ev['date'] else '<div class="dt"><b>Schedule:</b> TBD</div>')
@@ -76,7 +99,7 @@ page = (f'<div class="pg"><div class="top"><div class="row"><img class="m" src="
         f'{dt}'
         f'<div class="who"><div><span>{"Coaches" if len(ev["coaches"]) > 1 else "Coach"}</span><p>{" · ".join(map(e, ev["coaches"]))}</p></div>'
         f'{pl}</div></div>'
-        f'<div class="bd"><div class="sh">Agenda</div>{"".join(rows)}<div class="bring"><b>BRING</b>{e(ev["bring"])}</div></div>'
+        f'<div class="bd"><div class="sh">{e(ev.get("sh", "Agenda"))}</div>{"".join(rows)}<div class="bring"><b>BRING</b>{e(ev["bring"])}</div></div>'
         f'<div class="ft"><span>{e(ev["title"])}</span><span><b>TEAMCH3</b> · the Floridian</span></div></div>')
 os.makedirs(os.path.join(ROOT, 'teamflo-games', '.build'), exist_ok=True)
 fn = os.path.join(HERE, '.agenda.html'); out = os.path.join(HERE, ev['file'])
