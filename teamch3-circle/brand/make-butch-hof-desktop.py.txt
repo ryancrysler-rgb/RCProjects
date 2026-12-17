@@ -1,0 +1,37 @@
+import numpy as np, sys
+from PIL import Image, ImageDraw, ImageFont
+A='/home/user/RCProjects/teamch3-circle/teamflo-games/assets/'; BR='/home/user/RCProjects/teamch3-circle/brand/'
+W,H=3840,2160; NAVY=np.array([24,74,52.]); DEEP=np.array([9,36,25.]); OR=(150,206,150); GOLD=(201,169,106)
+STATUS=sys.argv[1]  # e.g. "CLASS OF 2027 FINALIST" or "CLASS OF 2027 INDUCTEE"
+NAME=sys.argv[2]
+yy,xx=np.mgrid[0:H,0:W].astype(np.float32)
+r=np.hypot((xx-W*0.38)/(W*0.8),(yy-H*0.55)/(H*0.9)); t=np.clip(r,0,1)[...,None]**1.3
+bg=NAVY*(1-t)+DEEP*t
+rng=np.random.default_rng(27); f=np.zeros((H,W),np.float32)
+for _ in range(9):
+    cx,cy=rng.uniform(0,W),rng.uniform(0,H); s=rng.uniform(500,1300); a=rng.uniform(-1,1)
+    f+=a*np.exp(-(((xx-cx)**2+(yy-cy)**2)/(2*s*s)))
+f+=0.00012*xx+0.00006*yy
+lv=f*14; frac=np.abs(lv-np.round(lv)); gy,gx=np.gradient(lv); g=np.hypot(gx,gy)+1e-6
+line=np.clip(1.6-frac/g,0,1); major=(np.round(lv).astype(int)%5==0)
+alpha=line*np.where(major,0.2,0.085); col=np.array([170,215,180.])
+img=bg*(1-alpha[...,None])+col*alpha[...,None]
+im=Image.fromarray(img.clip(0,255).astype('uint8')).convert('RGBA'); d=ImageDraw.Draw(im)
+Fn=lambda n,s: ImageFont.truetype(A+n,s)
+x0=300
+lg=Image.open(BR+'Floridian logo white (TeamCH3 colours).png').convert('RGBA'); lh=230; lg=lg.resize((int(lg.width*lh/lg.height),lh),Image.LANCZOS)
+im.alpha_composite(lg,(x0,560))
+def spaced(x,y,s,font,fill,sp):
+    for c in s: d.text((x,y),c,font=font,fill=fill); x+=d.textlength(c,font=font)+sp
+    return x
+yb=560+lh+110
+spaced(x0,yb,'WORLD GOLF HALL OF FAME',Fn('Barlow700.ttf',62),OR,15)
+big=Fn('Anton.ttf',340); d.text((x0-8,yb+85),'BUTCH ',font=big,fill=(255,255,255)); tw=d.textlength('BUTCH ',font=big)
+d.text((x0-8+tw,yb+85),'HARMON',font=big,fill=OR)
+spaced(x0,yb+85+470,STATUS,Fn('Barlow700.ttf',76),(255,255,255),12)
+d.rectangle([x0,yb+85+470+130,x0+180,yb+85+470+138],fill=(255,255,255))
+spaced(x0,yb+85+470+190,'INDUCTION · ST ANDREWS · JULY 12, 2027',Fn('Barlow600.ttf',56),(214,232,218),8)
+out=im.convert('RGB')
+out.save(BR+f'Floridian Butch Harmon Hall of Fame {NAME} desktop 3840x2160.png',optimize=True)
+out.resize((2560,1440),Image.LANCZOS).save(BR+f'Floridian Butch Harmon Hall of Fame {NAME} desktop 2560x1440.png',optimize=True)
+out.resize((1280,720),Image.LANCZOS).save(f'prev_{NAME}.png')
