@@ -1,5 +1,5 @@
 # Branded one-page agenda for the CH3 Performance Experience at TeamFLO.
-# Usage: python3 agenda.py [visits]   (edit EVENT or VISITS below; output PDF goes in this folder)
+# Usage: python3 agenda.py [visits] [--player "Name"]   (edit EVENT or VISITS below; output PDF goes in this folder)
 import html, json, os, subprocess
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 A = '../teamflo-games/assets/'; e = html.escape
@@ -45,6 +45,10 @@ VISITS = dict(EVENT, **{
 
 import sys
 EVENT = VISITS if 'visits' in sys.argv[1:] else EVENT
+# --player "Name": fill the Player line and add the name to the file (the blank template stays as is)
+if '--player' in sys.argv:
+    _n = sys.argv[sys.argv.index('--player') + 1]
+    EVENT = dict(EVENT, players=[_n], file=EVENT['file'].replace(' - DRAFT', f' - {_n} - DRAFT'))
 
 CSS = f"""
 @font-face{{font-family:Anton;src:url({A}Anton.ttf)}}

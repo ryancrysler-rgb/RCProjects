@@ -337,3 +337,4 @@ Reusable 8.5 x 11 gift card in `gift-cards/` (template, fonts, logos, render scr
 - Dec 17: Europe Pathway posted in CH3 Dubai (post 39465540).
 - Dec 17: @teamflogolf Buffer posts scheduled (7:00am ET): "TeamFLO Returns" announcement Dec 31 (Buffer 6b2451c251188606e6f2b228, out/announce/), "Three Pathways" carousel Jan 1 (Buffer 6b2451c251188606e6f2b24c; cover + America, Europe, Asia handouts; season/instagram/make_pathways.py -> out/pathways/). Reminder trig_01QKKoxK6mAA4Q57bPkmHztM fires Dec 31 10am ET to re-check pathway info.
 - Dec 17: Ryan: keep all three pathways in the Jan 1 carousel; add a Middle East Pathway if more info drops before Dec 31 (reminder updated).
+- Dec 17: Training Day agenda made for player Brian Connelly (agendas/, `python3 agenda.py --player "Name"`).
