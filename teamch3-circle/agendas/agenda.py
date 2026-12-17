@@ -9,7 +9,7 @@ EVENT = {
     'date': None,  # None prints 'Schedule: TBD' in the header; set e.g. 'Wednesday, December 2, 2026'
     'file': 'Ryan Crysler Training Day Experience - DRAFT.pdf',
     'coaches': ['Ryan Crysler'],
-    'players': ['Sean Fitzpatrick', 'Bubba Byer'],
+    'players': [],
     'blocks': [
         ('9:00', '9:45', 'We Focus On Playing', 'Presentation',
          'How TeamCH3 coaches the game: the Non-Negotiables and the House Rules you will play by today.'),
@@ -37,6 +37,7 @@ h1{{font:400 58px/.95 Anton;text-transform:uppercase;margin:8px 0 0}}
 .who{{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}}
 .who div{{background:rgba(255,255,255,.07);border-left:4px solid #E04E39;padding:9px 12px;border-radius:3px}}
 .who span{{display:block;font:700 10.5px/1 B;letter-spacing:.24em;color:#A6B1BA;text-transform:uppercase;margin-bottom:6px}}
+.who p.blank{{border-bottom:1.5px solid rgba(255,255,255,.45)}}
 .who p{{margin:0;font:400 20px/1.15 Anton;text-transform:uppercase;letter-spacing:.01em}}
 .bd{{flex:1;padding:.3in .6in .2in;display:flex;flex-direction:column}}
 .sh{{font:700 12px/1 B;letter-spacing:.26em;color:#C9432F;text-transform:uppercase;margin-bottom:8px}}
@@ -65,11 +66,13 @@ for blk in ev['blocks']:
                 f'<div><div class="n"><h2>{e(title)}</h2><span>{e(loc)}</span></div><div class="d">{e(desc)}</div></div></div>')
 dt = (f'<div class="dt"><b>{e(ev["date"])}</b> · {ampm(ev["blocks"][0][0])} – {ampm(ev["blocks"][-1][1])}</div>'
       if ev['date'] else '<div class="dt"><b>Schedule:</b> TBD</div>')
+pl = (f'<div><span>{"Players" if len(ev["players"]) > 1 else "Player"}</span><p>{" · ".join(map(e, ev["players"]))}</p></div>'
+      if ev['players'] else '<div><span>Player</span><p class="blank">&nbsp;</p></div>')  # empty list = blank line to fill in
 page = (f'<div class="pg"><div class="top"><div class="row"><img class="m" src="{A}mark.png"><img class="f" src="{A}flor-white.png"></div>'
         f'<div class="eb">TeamCH3 · TeamFLO at the Floridian</div><h1>{e(ev["title"])}</h1>'
         f'{dt}'
-        f'<div class="who"><div><span>Coaches</span><p>{" · ".join(map(e, ev["coaches"]))}</p></div>'
-        f'<div><span>Players</span><p>{" · ".join(map(e, ev["players"]))}</p></div></div></div>'
+        f'<div class="who"><div><span>{"Coaches" if len(ev["coaches"]) > 1 else "Coach"}</span><p>{" · ".join(map(e, ev["coaches"]))}</p></div>'
+        f'{pl}</div></div>'
         f'<div class="bd"><div class="sh">Agenda</div>{"".join(rows)}<div class="bring"><b>BRING</b>{e(ev["bring"])}</div></div>'
         f'<div class="ft"><span>{e(ev["title"])}</span><span><b>TEAMCH3</b> · the Floridian</span></div></div>')
 os.makedirs(os.path.join(ROOT, 'teamflo-games', '.build'), exist_ok=True)
