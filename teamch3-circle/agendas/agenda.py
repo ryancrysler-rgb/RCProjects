@@ -6,9 +6,9 @@ A = '../teamflo-games/assets/'; e = html.escape
 
 EVENT = {
     'title': 'Ryan Crysler Training Day Experience',
-    'date': 'Wednesday, December 2, 2026',
+    'date': None,  # None prints 'Schedule: TBD' in the header; set e.g. 'Wednesday, December 2, 2026'
     'file': 'Ryan Crysler Training Day Experience - DRAFT.pdf',
-    'coaches': ['Claude Harmon III', 'Ryan Crysler'],
+    'coaches': ['Ryan Crysler'],
     'players': ['Sean Fitzpatrick', 'Bubba Byer'],
     'blocks': [
         ('9:00', '9:45', 'We Focus On Playing', 'Presentation',
@@ -16,7 +16,7 @@ EVENT = {
         ('9:45', '11:30', 'Warmup & Playing Assessment', 'On course',
          'Warm up, then Ryan Crysler takes you on the course and assesses how you play: decisions, routine, scoring and stats.'),
         ('11:30', '1:00', 'Assessment Review & Total Game Improvement', 'TeamFLO',
-         'Review your playing assessment with the coaches, then work on total game improvement: the areas that will lower your scores most.'),
+         'Review your playing assessment with Ryan, then work on total game improvement: the areas that will lower your scores most.'),
     ],
     'bring': 'Your clubs, golf shoes, your questions, recent round reports and playing stats. Dress for the course.',
 }
@@ -63,9 +63,11 @@ for blk in ev['blocks']:
     a, b, title, loc, desc = blk[:5]; cls = ' ' + blk[5] if len(blk) > 5 else ''
     rows.append(f'<div class="b{cls}"><div class="t">{ampm(a)}<small>to {ampm(b)} · {dur(a, b)}</small></div>'
                 f'<div><div class="n"><h2>{e(title)}</h2><span>{e(loc)}</span></div><div class="d">{e(desc)}</div></div></div>')
+dt = (f'<div class="dt"><b>{e(ev["date"])}</b> · {ampm(ev["blocks"][0][0])} – {ampm(ev["blocks"][-1][1])}</div>'
+      if ev['date'] else '<div class="dt"><b>Schedule:</b> TBD</div>')
 page = (f'<div class="pg"><div class="top"><div class="row"><img class="m" src="{A}mark.png"><img class="f" src="{A}flor-white.png"></div>'
         f'<div class="eb">TeamCH3 · TeamFLO at the Floridian</div><h1>{e(ev["title"])}</h1>'
-        f'<div class="dt"><b>{e(ev["date"])}</b> · {ampm(ev["blocks"][0][0])} – {ampm(ev["blocks"][-1][1])}</div>'
+        f'{dt}'
         f'<div class="who"><div><span>Coaches</span><p>{" · ".join(map(e, ev["coaches"]))}</p></div>'
         f'<div><span>Players</span><p>{" · ".join(map(e, ev["players"]))}</p></div></div></div>'
         f'<div class="bd"><div class="sh">Agenda</div>{"".join(rows)}<div class="bring"><b>BRING</b>{e(ev["bring"])}</div></div>'
