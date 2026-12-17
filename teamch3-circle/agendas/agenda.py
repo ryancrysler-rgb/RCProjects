@@ -13,9 +13,9 @@ EVENT = {
     'blocks': [
         ('9:00', '9:45', 'We Focus On Playing', 'Presentation',
          'How TeamCH3 coaches the game: the Non-Negotiables and the House Rules you will play by today.'),
-        ('9:45', '12:30', 'Warmup & Playing Assessment', 'On course',
+        ('9:45', '11:30', 'Warmup & Playing Assessment', 'On course',
          'Warm up, then Ryan Crysler takes you on the course and assesses how you play: decisions, routine, scoring and stats.'),
-        ('1:30', '4:30', 'Assessment Review & Total Game Improvement', 'TeamFLO',
+        ('11:30', '1:00', 'Assessment Review & Total Game Improvement', 'TeamFLO',
          'Review your playing assessment with the coaches, then work on total game improvement: the areas that will lower your scores most.'),
     ],
     'bring': 'Your clubs, golf shoes, your questions, recent round reports and playing stats. Dress for the course.',
