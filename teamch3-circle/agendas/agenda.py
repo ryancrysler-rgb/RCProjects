@@ -26,7 +26,8 @@ EVENT = {
 # Same programme split into three lessons on separate visits.
 # A block whose first field has no ':' is a label (e.g. 'Visit 1'); its second field is the small line under it.
 VISITS = dict(EVENT, **{
-    'file': 'Ryan Crysler Training Day Experience - Three Visits - DRAFT.pdf',
+    'title': 'Ryan Crysler Training Series',
+    'file': 'Ryan Crysler Training Series - DRAFT.pdf',
     'sh': 'Three lessons · three visits',
     'blocks': [
         ('Visit 1', '1 hr 15 min', 'Presentation & Full Swing Lesson', 'TeamFLO',
