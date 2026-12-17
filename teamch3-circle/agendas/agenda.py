@@ -17,6 +17,8 @@ EVENT = {
          'Warm up, then Ryan Crysler takes you on the course and assesses how you play: decisions, routine, scoring and stats.'),
         ('11:30', '1:00', 'Assessment Review & Total Game Improvement', 'TeamFLO',
          'Review your playing assessment with Ryan, then work on total game improvement: the areas that will lower your scores most.'),
+        ('1:00', None, 'Lunch & Afternoon Practice', 'TeamFLO',
+         "Break for lunch, then come back to practice on your own or join that day's TeamFLO practice session."),
     ],
     'bring': 'Your clubs, golf shoes, your questions, recent round reports and playing stats. Dress for the course.',
 }
@@ -41,7 +43,7 @@ h1{{font:400 58px/.95 Anton;text-transform:uppercase;margin:8px 0 0}}
 .who p{{margin:0;font:400 20px/1.15 Anton;text-transform:uppercase;letter-spacing:.01em}}
 .bd{{flex:1;padding:.3in .6in .2in;display:flex;flex-direction:column}}
 .sh{{font:700 12px/1 B;letter-spacing:.26em;color:#C9432F;text-transform:uppercase;margin-bottom:8px}}
-.b{{display:grid;grid-template-columns:1.55in 1fr;gap:16px;padding:34px 0;border-bottom:1px solid #E1E6EA}}
+.b{{display:grid;grid-template-columns:1.55in 1fr;gap:16px;padding:26px 0;border-bottom:1px solid #E1E6EA}}
 .t{{font:400 24px/1 Anton;color:#E04E39}}.t small{{display:block;font:700 11px/1.2 B;color:#7A8A98;letter-spacing:.12em;margin-top:5px}}
 .n{{display:flex;justify-content:space-between;align-items:baseline;gap:10px}}
 .n h2{{font:400 24px/1.05 Anton;text-transform:uppercase;margin:0;color:#253746}}
@@ -62,7 +64,8 @@ def dur(a, b):
 ev = EVENT; rows = []
 for blk in ev['blocks']:
     a, b, title, loc, desc = blk[:5]; cls = ' ' + blk[5] if len(blk) > 5 else ''
-    rows.append(f'<div class="b{cls}"><div class="t">{ampm(a)}<small>to {ampm(b)} · {dur(a, b)}</small></div>'
+    sm = f'to {ampm(b)} · {dur(a, b)}' if b else 'onward'  # end None = open-ended block
+    rows.append(f'<div class="b{cls}"><div class="t">{ampm(a)}<small>{sm}</small></div>'
                 f'<div><div class="n"><h2>{e(title)}</h2><span>{e(loc)}</span></div><div class="d">{e(desc)}</div></div></div>')
 dt = (f'<div class="dt"><b>{e(ev["date"])}</b> · {ampm(ev["blocks"][0][0])} – {ampm(ev["blocks"][-1][1])}</div>'
       if ev['date'] else '<div class="dt"><b>Schedule:</b> TBD</div>')
