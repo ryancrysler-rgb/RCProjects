@@ -333,3 +333,4 @@ Reusable 8.5 x 11 gift card in `gift-cards/` (template, fonts, logos, render scr
 - Dec 17: CH3 Thailand coach Abbie O'Riordan (abigail.o@reignwoodth.com, member 103420770) invited and added to Coaches · CH3 Thailand (167199). 13 spaces, no Elite. Joe's and Mike's Coach + academy tags confirmed applied.
 - Dec 17: 2027 America + Europe Pathway handouts posted in TeamFLO (39465186) and cross-posted in Coaches' Basecamp (39465193); PDF links + page images. Files in pathways/. Training Day agenda and three-visit Training Series built in agendas/ (python3 agenda.py [visits]).
 - Dec 17: 2027 Asia Pathway handout posted in TeamFLO (post 39465417) and Coaches' Basecamp (39465418); files in `pathways/`.
+- Dec 17: Asia Pathway also cross-posted in CH3 Thailand (post 39465527).

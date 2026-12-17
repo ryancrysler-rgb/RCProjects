@@ -8,4 +8,5 @@ PDFs: America https://assets-v2.circle.so/ifnax9nzq42glg68umbyuvx8y83q · Europe
 Asia Pathway (asia.jpg), posted Dec 17, 2026 as its own post "2027 Pathway: Asia", pinned, truncation off:
 - TeamFLO Basecamp: post 39465417, topics Tour updates + Practice plans
 - Coaches' Basecamp: post 39465418 (cross-post)
+- CH3 Thailand: post 39465527 (cross-post), topics Tour updates + Practice plans
 PDF: https://assets-v2.circle.so/nh9n9hv37xbo34zkyycyrfupylp2 · image https://assets-v2.circle.so/nfqrwj20yj2uz23hp5j5z95byl5a
