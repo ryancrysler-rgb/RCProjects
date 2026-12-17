@@ -71,7 +71,7 @@ Detailed history lives in `teamch3-circle/STATUS.md` (read it first when resumin
 
 ## Open items
 - Live Round Defense event published (Circle Events 39469172, Jan 8 9-11am ET). Website countdown
-  updated in `membership-page/build_paste.py` EVENTS; Ryan pastes `TeamCH3 membership page - paste into Circle.txt`.
+  updated in `membership-page/build_paste.py` EVENTS; pasted by Ryan Dec 17.
 - Buffer (@teamflogolf, 7am ET): "TeamFLO Returns" announcement scheduled Dec 31; "Three Pathways" carousel scheduled Jan 1
   (`season/instagram/make_pathways.py`). Re-check pathway info with Ryan on Dec 31 (reminder trig_01QKKoxK6mAA4Q57bPkmHztM); add a Middle East Pathway (CH3 Dubai base) if enough new info drops, draft to Ryan first.
 - Daily pin scheduled task (trig_012mVMz9fRoTRu2EQtJgJ9Tz) needs Ryan to add the Circle connector.
