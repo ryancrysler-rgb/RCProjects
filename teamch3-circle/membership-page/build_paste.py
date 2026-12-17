@@ -69,6 +69,8 @@ EVENTS = [
      'Claude and Head Coach Ryan Crysler on turning round data into decisions.', False),
     ('2026-11-19T00:00:00Z', 60, 'JUNIOR NIGHT', 'JUNIORS + PARENTS', 'Junior night with Claude',
      'Claude on the pre-round routine, with questions from juniors in every basecamp.', False),
+    ('2027-01-08T14:00:00Z', 120, 'TEAMFLO LIVE', 'LIVE ROUND DEFENSE', 'Live Round Defense with TeamFLO',
+     'TeamFLO players defend every decision of their last round to Ryan Crysler, live from the Floridian.', False),
 ]
 NO_EVENT = ('', 0, 'COMING UP', 'NEW DATES SOON', 'Next live session', 'New dates are announced in the community.', False)
 def next_event(rec=False):
