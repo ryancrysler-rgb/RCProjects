@@ -335,3 +335,4 @@ Reusable 8.5 x 11 gift card in `gift-cards/` (template, fonts, logos, render scr
 - Dec 17: 2027 Asia Pathway handout posted in TeamFLO (post 39465417) and Coaches' Basecamp (39465418); files in `pathways/`.
 - Dec 17: Asia Pathway also cross-posted in CH3 Thailand (post 39465527).
 - Dec 17: Europe Pathway posted in CH3 Dubai (post 39465540).
+- Dec 17: @teamflogolf Buffer posts scheduled (7:00am ET): "TeamFLO Returns" announcement Dec 31 (Buffer 6b2451c251188606e6f2b228, out/announce/), "Three Pathways" carousel Jan 1 (Buffer 6b2451c251188606e6f2b24c; cover + America, Europe, Asia handouts; season/instagram/make_pathways.py -> out/pathways/). Reminder trig_01QKKoxK6mAA4Q57bPkmHztM fires Dec 31 10am ET to re-check pathway info.

@@ -70,8 +70,8 @@ Detailed history lives in `teamch3-circle/STATUS.md` (read it first when resumin
   files in `teamch3-circle/ch3-dubai/newsletter/`. TeamFLO Alumni and Elite Team one-pagers built.
 
 ## Open items
-- TeamFLO "Returns Jan 5" Instagram announcement waits on Ryan picking a date
-  (`teamch3-circle/teamflo-games/season/instagram/out/announce/`). Don't post without his date.
+- Buffer (@teamflogolf, 7am ET): "TeamFLO Returns" announcement scheduled Dec 31; "Three Pathways" carousel scheduled Jan 1
+  (`season/instagram/make_pathways.py`). Re-check pathway info with Ryan on Dec 31 (reminder trig_01QKKoxK6mAA4Q57bPkmHztM).
 - Daily pin scheduled task (trig_012mVMz9fRoTRu2EQtJgJ9Tz) needs Ryan to add the Circle connector.
 - Offered, no answer yet: unpin Laurie post 39168846; TeamFLO space cover; Instagram bio line 2; cancel the
   Squarespace "Coming Soon" plan.
