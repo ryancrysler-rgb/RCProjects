@@ -1,0 +1,36 @@
+import numpy as np, sys
+from PIL import Image, ImageDraw, ImageFont
+A='/home/user/RCProjects/teamch3-circle/teamflo-games/assets/'; BR='/home/user/RCProjects/teamch3-circle/brand/'
+W,H=1290,2796; NAVY=np.array([24,74,52.]); DEEP=np.array([9,36,25.]); LG=(150,206,150); WH=(255,255,255)
+STATUS,NAME=sys.argv[1],sys.argv[2]
+yy,xx=np.mgrid[0:H,0:W].astype(np.float32)
+r=np.hypot((xx-W*0.4)/(W*1.1),(yy-H*0.6)/(H*0.85)); t=np.clip(r,0,1)[...,None]**1.3
+bg=NAVY*(1-t)+DEEP*t
+rng=np.random.default_rng(27); f=np.zeros((H,W),np.float32)
+for _ in range(8):
+    cx,cy=rng.uniform(0,W),rng.uniform(0,H); s=rng.uniform(350,900); a=rng.uniform(-1,1)
+    f+=a*np.exp(-(((xx-cx)**2+(yy-cy)**2)/(2*s*s)))
+f+=0.0002*xx+0.0001*yy
+lv=f*14; frac=np.abs(lv-np.round(lv)); gy,gx=np.gradient(lv); g=np.hypot(gx,gy)+1e-6
+line=np.clip(1.6-frac/g,0,1); major=(np.round(lv).astype(int)%5==0)
+alpha=line*np.where(major,0.2,0.085); col=np.array([170,215,180.])
+img=bg*(1-alpha[...,None])+col*alpha[...,None]
+im=Image.fromarray(img.clip(0,255).astype('uint8')).convert('RGBA'); d=ImageDraw.Draw(im)
+Fn=lambda n,s: ImageFont.truetype(A+n,s)
+def spaced(x,y,s,font,fill,sp):
+    for c in s: d.text((x,y),c,font=font,fill=fill); x+=d.textlength(c,font=font)+sp
+x0=110; avail=W-2*x0; y=1080
+lg=Image.open(BR+'Floridian logo white (TeamCH3 colours).png').convert('RGBA'); lh=150; lg=lg.resize((int(lg.width*lh/lg.height),lh),Image.LANCZOS)
+im.alpha_composite(lg,(x0,y)); y+=lh+80
+spaced(x0,y,'WORLD GOLF HALL OF FAME',Fn('Barlow700.ttf',44),LG,10); y+=100
+size=400
+while max(d.textlength(w,font=Fn('Anton.ttf',size)) for w in ('BUTCH','HARMON'))>avail: size-=4
+big=Fn('Anton.ttf',size); lh2=int(size*1.08)
+d.text((x0-4,y-int(size*0.12)),'BUTCH',font=big,fill=WH); y+=lh2
+d.text((x0-4,y-int(size*0.12)),'HARMON',font=big,fill=LG); y+=lh2+30
+spaced(x0,y,STATUS,Fn('Barlow700.ttf',50),WH,8); y+=95
+d.rectangle([x0,y,x0+150,y+8],fill=WH); y+=50
+spaced(x0,y,'INDUCTION · ST ANDREWS',Fn('Barlow600.ttf',40),(214,232,218),6); y+=58
+spaced(x0,y,'JULY 12, 2027',Fn('Barlow600.ttf',40),(214,232,218),6)
+out=im.convert('RGB'); out.save(BR+f'iphone/Floridian Butch Harmon Hall of Fame {NAME} iPhone 1290x2796.png',optimize=True)
+out.resize((430,932),Image.LANCZOS).save(f'prev_i_{NAME}.png')
