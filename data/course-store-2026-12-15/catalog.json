@@ -219,5 +219,17 @@
   "yards": 6641,
   "bunkers": 78,
   "water": 17
+ },
+ {
+  "key": "las-colinas",
+  "label": "Mission Inn Resort & Club, Las Colinas (Howey-in-the-Hills, FL)",
+  "group": "reid",
+  "status": "ready",
+  "osm": "o-28.7295_-81.7967",
+  "osmName": null,
+  "par": 72,
+  "yards": 6959,
+  "bunkers": 108,
+  "water": 49
  }
 ]
