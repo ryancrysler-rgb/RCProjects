@@ -32,6 +32,7 @@ Everything is a competition. TeamFLO players train every day on pre-designed pra
 - **Head Coach:** Ryan Crysler
 - **On-Course Tactics:** Jason Sedan
 - **LTD and Athletics:** Josh Littell
+- **On-Course Tactics and Coaching:** Matt Gallant
 - **Advisory Board:** Jason Bohan, Nico Darras, Seth Pepper, Josh Richards and James Ross
 
 ### One team, three academies
