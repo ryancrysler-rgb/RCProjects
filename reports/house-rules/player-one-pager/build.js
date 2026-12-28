@@ -7,6 +7,7 @@ const HR = require(path.join(REPO, 'automation/house-rules.js'));
 const lockSrc = fs.readFileSync(path.join(REPO, 'brand/lockup.html'), 'utf8');
 const lockCss = lockSrc.match(/\.lock\{[\s\S]*?\.lock \.desc \.s\{[^}]*\}/)[0];
 const lockHtml = lockSrc.match(/copy from here[^\n]*\n([\s\S]*?)<!-- ─── to here/)[1].replace('--lk:1.8', '--lk:1.05');
+const qr = fs.readFileSync(path.join(__dirname, 'qr.svg'), 'utf8').replace(/<\?xml[^>]*>/, '');
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/(\d+[–-]\d+(?: (?:yards|feet))?)/g, '<span style="white-space:nowrap">$1</span>');
 const nn = HR.NON_NEGOTIABLES.map((n, i) => `<div class="nn"><div class="no">${i + 1}</div><div><h3>${esc(n.name)}</h3><p>${esc(n.plain.says)}</p></div></div>`).join('');
 const ranked = HR.rankedHouseRules().map((r) => `<div class="hr"><div class="pos">${r.rank}</div><div><h4>${esc(r.name)}${(HR.HOUSE_RULES_RANKED.find((x) => x.rank === r.rank) || {}).reading ? ' <span class="rd">a reading</span>' : ''}</h4><p>${esc(r.says)}</p></div></div>`).join('');
@@ -27,7 +28,7 @@ header{background:var(--g950);color:#fff;padding:18px 34px 16px;display:flex;ali
 .lights{display:flex;gap:6px;justify-content:flex-end;margin-top:8px}
 .lights i{width:11px;height:11px;border-radius:50%;background:var(--lime);box-shadow:0 0 8px rgba(180,234,50,.7)}
 .kerb{height:6px;background:repeating-linear-gradient(90deg,var(--lime) 0 22px,#fff 22px 44px)}
-main{flex:1;padding:16px 34px 0;display:flex;flex-direction:column;gap:12px}
+main{flex:1;padding:14px 34px 0;display:flex;flex-direction:column;gap:10px}
 .purpose{font-family:var(--fd);font-style:italic;font-weight:800;font-size:15.5px;line-height:1.25;color:var(--g800);border-left:5px solid var(--lime);padding:2px 0 2px 12px}
 .purpose span{display:block;font-family:var(--fs);font-style:normal;font-weight:500;font-size:11px;color:var(--ink7);margin-top:3px}
 .sector{align-self:flex-start;display:inline-block;padding:4px 16px 5px;background:var(--g950);color:var(--lime);font-family:var(--fm);font-size:9.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;clip-path:polygon(7px 0,100% 0,calc(100% - 7px) 100%,0 100%)}
@@ -45,8 +46,13 @@ main{flex:1;padding:16px 34px 0;display:flex;flex-direction:column;gap:12px}
 .hr h4{font-family:var(--fd);font-style:italic;font-weight:900;font-size:11.8px;line-height:1.15;color:var(--g950);margin-bottom:2px}
 .hr p{font-size:9.5px;line-height:1.34;color:var(--ink7)}
 .rd{font-family:var(--fm);font-style:normal;font-weight:600;font-size:7.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--g800);border:1px solid var(--g700);padding:0 4px;vertical-align:2px}
-.order{font-size:10.2px;line-height:1.35;color:var(--ink7);border-top:1px dashed var(--ink5);padding-top:7px}
+.order{display:flex;align-items:center;justify-content:space-between;gap:18px;font-size:10.2px;line-height:1.35;color:var(--ink7);border-top:1px dashed var(--ink5);padding-top:7px}
 .order b{color:var(--g950)}
+.qr{display:flex;align-items:center;gap:9px;flex:0 0 auto}
+.qr .code{width:66px;height:66px;padding:4px;background:#fff;border:2px solid var(--g950)}
+.qr .code svg{width:100%;height:100%;display:block}
+.qr .ql{font-family:var(--fm);font-size:8px;letter-spacing:.12em;text-transform:uppercase;line-height:1.45;color:var(--ink7)}
+.qr .ql b{color:var(--g800)}
 footer{background:var(--g950);color:var(--g200);padding:9px 34px;display:flex;justify-content:space-between;align-items:center;font-family:var(--fm);font-size:8.5px;letter-spacing:.12em;text-transform:uppercase;margin-top:12px}
 footer b{color:var(--lime);font-weight:700}
 </style></head><body><div class="sheet">
@@ -60,9 +66,9 @@ footer b{color:var(--lime);font-weight:700}
 <div class="check"><b>The Check</b><p>${esc(HR.THE_CHECK.plain.says)}</p></div>
 <div class="sector">The house rules · by rank</div>
 <div class="hrs">${ranked}</div>
-<div class="order"><b>The order of work.</b> ${esc(HR.ORDER_OF_WORK.says)}</div>
+<div class="order"><div><b>The order of work.</b> ${esc(HR.ORDER_OF_WORK.says)}</div><div class="qr"><div class="code">${qr}</div><div class="ql">Scan for<br>every rule<br><b>in full</b></div></div></div>
 </main>
-<footer><span>rcgreenlight.com/rules</span><span>Player edition · <b>${esc(HR.EDITION)}</b></span></footer>
+<footer><span>rcgreenlight.com/house-rules</span><span>Player edition · <b>${esc(HR.EDITION)}</b></span></footer>
 <div class="flag"></div>
 </div></body></html>`;
 fs.writeFileSync(path.join(__dirname, 'one-pager.html'), html);
