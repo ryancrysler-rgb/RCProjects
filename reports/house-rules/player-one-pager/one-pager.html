@@ -1,0 +1,74 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>2027 House Rules · Player edition</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..900&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--g950:#0E2018;--g900:#163024;--g800:#1B5238;--g700:#1E7048;--g400:#5BD891;--g300:#97E9BB;--g200:#C5F2D7;--g100:#E3F8EC;--lime:#B4EA32;--lime4:#CDF36A;--paper:#FBF9F3;--paper1:#F4F0E6;--paper2:#E9E2D1;--ink9:#101914;--ink7:#33433B;--ink5:#5F6E64;--fd:"Archivo",sans-serif;--fs:"Hanken Grotesk",sans-serif;--fm:"JetBrains Mono",ui-monospace,monospace}
+@page{size:8.5in 11in;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--paper);color:var(--ink9);font-family:var(--fs);-webkit-font-smoothing:antialiased}
+.lock{--lk:1;display:flex;align-items:center;gap:calc(13px * var(--lk));flex:0 0 auto}
+.lock .mark{width:calc(38px * var(--lk));height:calc(38px * var(--lk));flex:0 0 auto;color:var(--g300,#97E9BB)}
+.lock .wm{font-family:var(--fd,"Archivo",sans-serif);font-weight:800;font-size:calc(20px * var(--lk));letter-spacing:-.02em;line-height:.92;color:#fff}
+.lock .wm b{color:var(--g400,#5BD891);font-weight:800}
+.lock .desc{font-family:var(--fm,"JetBrains Mono",monospace);font-size:calc(8px * var(--lk));letter-spacing:.18em;text-transform:uppercase;color:var(--g200,#C5F2D7);margin-top:calc(6px * var(--lk));padding-top:calc(6px * var(--lk));border-top:1px solid rgba(255,255,255,.16)}
+.lock .desc .s{color:var(--lime,#B4EA32);margin:0 calc(4px * var(--lk))}
+.sheet{width:816px;height:1056px;overflow:hidden;display:flex;flex-direction:column;position:relative}
+.flag{height:10px;background:repeating-conic-gradient(var(--g950) 0 25%,#fff 0 50%) 0 0/10px 10px}
+header{background:var(--g950);color:#fff;padding:18px 34px 16px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.ttl{text-align:right}
+.ttl .k{font-family:var(--fm);font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--lime)}
+.ttl h1{font-family:var(--fd);font-style:italic;font-weight:900;font-stretch:110%;font-size:31px;letter-spacing:-.02em;line-height:1;margin-top:4px}
+.lights{display:flex;gap:6px;justify-content:flex-end;margin-top:8px}
+.lights i{width:11px;height:11px;border-radius:50%;background:var(--lime);box-shadow:0 0 8px rgba(180,234,50,.7)}
+.kerb{height:6px;background:repeating-linear-gradient(90deg,var(--lime) 0 22px,#fff 22px 44px)}
+main{flex:1;padding:16px 34px 0;display:flex;flex-direction:column;gap:12px}
+.purpose{font-family:var(--fd);font-style:italic;font-weight:800;font-size:15.5px;line-height:1.25;color:var(--g800);border-left:5px solid var(--lime);padding:2px 0 2px 12px}
+.purpose span{display:block;font-family:var(--fs);font-style:normal;font-weight:500;font-size:11px;color:var(--ink7);margin-top:3px}
+.sector{align-self:flex-start;display:inline-block;padding:4px 16px 5px;background:var(--g950);color:var(--lime);font-family:var(--fm);font-size:9.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;clip-path:polygon(7px 0,100% 0,calc(100% - 7px) 100%,0 100%)}
+.nns{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.nn{background:var(--g950);color:#fff;padding:10px 10px 11px;display:flex;flex-direction:column;gap:6px;box-shadow:inset 0 3px 0 var(--lime)}
+.nn .no{font-family:var(--fd);font-style:italic;font-weight:900;font-stretch:120%;font-size:24px;line-height:1;color:var(--lime)}
+.nn h3{font-family:var(--fd);font-style:italic;font-weight:900;font-size:12.5px;line-height:1.12;letter-spacing:-.01em;margin-bottom:5px}
+.nn p{font-size:9.6px;line-height:1.36;color:var(--g200)}
+.check{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center;background:var(--g100);border:1px dashed var(--g700);padding:8px 12px}
+.check b{font-family:var(--fd);font-style:italic;font-weight:900;font-size:14px;color:var(--g800);white-space:nowrap}
+.check p{font-size:10.4px;line-height:1.35;color:var(--ink9)}
+.hrs{display:grid;grid-template-columns:1fr 1fr;gap:7px 16px;grid-auto-flow:row}
+.hr{display:grid;grid-template-columns:30px 1fr;gap:8px;border-left:4px solid var(--lime);background:var(--paper1);padding:6px 9px 7px 6px}
+.hr .pos{font-family:var(--fd);font-style:italic;font-weight:900;font-stretch:120%;font-size:19px;line-height:1;color:var(--g700);text-align:right}
+.hr h4{font-family:var(--fd);font-style:italic;font-weight:900;font-size:11.8px;line-height:1.15;color:var(--g950);margin-bottom:2px}
+.hr p{font-size:9.5px;line-height:1.34;color:var(--ink7)}
+.rd{font-family:var(--fm);font-style:normal;font-weight:600;font-size:7.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--g800);border:1px solid var(--g700);padding:0 4px;vertical-align:2px}
+.order{font-size:10.2px;line-height:1.35;color:var(--ink7);border-top:1px dashed var(--ink5);padding-top:7px}
+.order b{color:var(--g950)}
+footer{background:var(--g950);color:var(--g200);padding:9px 34px;display:flex;justify-content:space-between;align-items:center;font-family:var(--fm);font-size:8.5px;letter-spacing:.12em;text-transform:uppercase;margin-top:12px}
+footer b{color:var(--lime);font-weight:700}
+</style></head><body><div class="sheet">
+<div class="flag"></div>
+<header><div class="lock" style="--lk:1.05">
+  <svg class="mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+    <ellipse cx="30" cy="36" rx="24" ry="18" stroke="currentColor" stroke-width="2.4" opacity=".3"></ellipse>
+    <ellipse cx="31" cy="35" rx="16.5" ry="12" stroke="currentColor" stroke-width="2.4" opacity=".55"></ellipse>
+    <ellipse cx="32" cy="34" rx="9" ry="6.5" stroke="currentColor" stroke-width="2.4"></ellipse>
+    <circle cx="32.5" cy="33.5" r="2.6" fill="currentColor"></circle>
+    <path d="M32.5 33.5 L40 9" stroke="#EAF3DF" stroke-width="2.6" stroke-linecap="round"></path>
+    <path d="M40 9 L54 13.5 L41.6 18.6 Z" fill="#B4EA32"></path>
+  </svg>
+  <div>
+    <div class="wm">RCGreen<b>light</b></div>
+    <div class="desc">Every number ends with a choice</div>
+  </div>
+</div>
+<div class="ttl"><div class="k">Player edition</div><h1>2027 House Rules</h1><div class="lights"><i></i><i></i><i></i><i></i><i></i></div></div></header>
+<div class="kerb"></div>
+<main>
+<div class="purpose">The house rules exist to raise the floor: to make your worst round of the week better.<span>A winner’s worst day is a par day.</span></div>
+<div class="sector">The five non-negotiables · in order</div>
+<div class="nns"><div class="nn"><div class="no">1</div><div><h3>Lay back and you hit the fairway</h3><p>If you leave the driver in the bag to play safe, the safer club has to find the fairway. Every time.</p></div></div><div class="nn"><div class="no">2</div><div><h3>Wedges always find the green</h3><p>Any shot with a wedge finishes on the green: full swing, pitch, chip or bunker shot. The green is the minimum; inside 6 feet is the target.</p></div></div><div class="nn"><div class="no">3</div><div><h3>Never leave <span style="white-space:nowrap">40–74 yards</span></h3><p>Don’t plan a shot that leaves <span style="white-space:nowrap">40–74 yards</span>. Leave a distance you hit greens from, full wedge or three-quarter.</p></div></div><div class="nn"><div class="no">4</div><div><h3>Carry by 15, or lay back by 15</h3><p>Clear every hazard by at least 15 yards, or stop at least 15 yards short of it. Never play to the edge.</p></div></div><div class="nn"><div class="no">5</div><div><h3>Choose to play stress free</h3><p>Play the shot you know works, not the one that might. When two options are close, take the one you can commit to.</p></div></div></div>
+<div class="check"><b>The Check</b><p>Every lay-up and tee shot is planned to leave the distance you score best from, read from your own numbers.</p></div>
+<div class="sector">The house rules · by rank</div>
+<div class="hrs"><div class="hr"><div class="pos">1</div><div><h4>Inside 6 feet is sacred</h4><p>Make every putt from 6 feet and in. 100%, every round. One miss is noted.</p></div></div><div class="hr"><div class="pos">2</div><div><h4>Every par 5 on the green in three, with the go line</h4><p>Every par 5 is on the green in three or fewer. Going for it in two is your call if either is true: you hit 40% of greens from that distance, or the likely miss finishes within 40 yards of the green. If both are true, the go is the plan. On a par 4 of 360 yards or less, if your tee club finishes inside 40 yards, going is the plan, unless water or out of bounds is in play.</p></div></div><div class="hr"><div class="pos">3</div><div><h4>Approach inside 40 feet</h4><p>Plan every approach to finish inside 40 feet. For most golfers, inside 40 feet is a great shot.</p></div></div><div class="hr"><div class="pos">4</div><div><h4>Beyond 24 feet, the target is the leave</h4><p>From 24 feet and out, putt to a distance, not the hole. Finish within a tenth of the putt: from 30 feet, inside 3.</p></div></div><div class="hr"><div class="pos">5</div><div><h4>Take the bogey before the double</h4><p>When a hole goes wrong, the job is a bogey at worst. From a bad lie (waste area, native grass, cart path, a bunker off the tee), take the club that gets you back to a normal lie, never a driver or fairway wood; then the middle of the green and two putts.</p></div></div><div class="hr"><div class="pos">6</div><div><h4>Short game finishes inside 6 feet</h4><p>Every chip and pitch aims at a 6-foot circle. The green is the minimum; inside 6 feet is the target.</p></div></div><div class="hr"><div class="pos">7</div><div><h4>Birdie conversion</h4><p>Birdies (eagles count) divided by greens hit in regulation. Elite is 35%; a winning week is 41%.</p></div></div><div class="hr"><div class="pos">8</div><div><h4>Long par 4s: bogey is the enemy <span class="rd">a reading</span></h4><p>On a par 4 of 400 yards or more, bogey is the enemy. Take the tee club that finds a good drive, not the longest one; play the approach to finish inside 40 feet, on the long side / open side; a par is a good score.</p></div></div><div class="hr"><div class="pos">9</div><div><h4>The reset hole</h4><p>After a bogey or a double, the next hole is about righting the ship: your normal club, fully committed, then the middle of the green. A par is the job.</p></div></div><div class="hr"><div class="pos">10</div><div><h4>A par-5 lay-up stays in the fairway, as close as it allows</h4><p>From the fairway on a par 5, the lay-up has to stay in the fairway, and leave the third shot as close as the fairway allows. Two dead zones: <span style="white-space:nowrap">40–74 yards</span> and 121 yards or more.</p></div></div><div class="hr"><div class="pos">11</div><div><h4>Miss on the long side / open side</h4><p>Your safe miss is the long side or the open side of the green. Never short-side yourself. When the pin is at the front, the long side is past it: play at least 5 yards past, wedges included.</p></div></div></div>
+<div class="order"><b>The order of work.</b> We fix a game in one order: the five non-negotiables first, in their order, then the house rules by rank. Whatever is kept is left alone.</div>
+</main>
+<footer><span>rcgreenlight.com/rules</span><span>Player edition · <b>2027 House Rules</b></span></footer>
+<div class="flag"></div>
+</div></body></html>
