@@ -58,6 +58,7 @@ Detailed history lives in `teamch3-circle/STATUS.md` (read it first when resumin
   not set yet) and posting to the coaches.
 
 ## Recent work log
+- Dec 29: full TeamFLO season (84 daily posts) cross-posted to Junior Basecamp (Days 1-4 live, 5-84 scheduled 6am ET). Edits to a TeamFLO season post must be repeated on its Junior copy; ids in `teamch3-circle/teamflo-games/season/publish/results_circle_junior.jsonl`.
 - Dec 17: TeamFLO coaches Jason Sedan (jason@oncourse.golf, 103469208), Matt Gallant (mdgallant18@gmail.com, 103469209), Josh Littell (josh@jlrehabfitness.com, 103469211) added via Coaches · TeamFLO (167200).
 - Dec 14: custom domain live; 12 Days of Christmas challenge posted in CH3 Dubai (post 39339711).
 - Dec 16: Sean Fitzpatrick Development Session posted in Global Basecamp (post 39429637), video leads like the Dec 3 playing lesson; topics Long game, Short game, Putting.
