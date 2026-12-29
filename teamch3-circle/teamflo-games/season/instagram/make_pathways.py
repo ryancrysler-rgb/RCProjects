@@ -47,7 +47,7 @@ Asia: train in Thailand with CH3 and win a 2028 card.
 
 Every pathway starts the same way: TeamFLO, January 5.
 
-Swipe for the full handouts. Tour dates are from each tour and some are still from 2026, so confirm before you enter.
+Swipe for the full handouts, plus the new 2027 Asian Development Tour schedule. Tour dates are from each tour and some are still from 2026, so confirm before you enter.
 
 TeamFLO at the Butch Harmon Floridian · Train with us: TeamCH3.com
 
