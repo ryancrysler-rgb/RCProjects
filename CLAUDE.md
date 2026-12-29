@@ -12,7 +12,8 @@ Detailed history lives in `teamch3-circle/STATUS.md` (read it first when resumin
 ## Standing rules (from Ryan)
 - **Show Ryan drafts before posting anything new**, unless he explicitly says "post this".
 - Every new Circle post: `is_pinned: true` and `is_truncation_disabled: true`. Never unpin older posts unless asked.
-  Exception (approved): daily TeamFLO season session posts pin today, unpin yesterday.
+  Exception (approved): daily TeamFLO season session posts pin today, unpin yesterday, in TeamFLO and Junior Basecamp.
+  Week 1 (Days 1-4) stays pinned in Junior Basecamp until Jan 12, then one session at a time.
 - Copy: Basecamp naming; juniors are 13 to 19 and adults can't access junior spaces; welcome posts signed "Claude";
   no phone-app mentions; no swing videos; **no prices in public copy** (beta, no paywalls). Prices are fine on
   private handouts such as the one-pagers.
@@ -76,7 +77,7 @@ Detailed history lives in `teamch3-circle/STATUS.md` (read it first when resumin
   updated in `membership-page/build_paste.py` EVENTS; pasted by Ryan Dec 17.
 - Buffer (@teamflogolf, 7am ET): "TeamFLO Returns" announcement scheduled Dec 31; "Three Pathways" carousel scheduled Jan 1
   (`season/instagram/make_pathways.py`). Re-check pathway info with Ryan on Dec 31 (reminder trig_01QKKoxK6mAA4Q57bPkmHztM); add a Middle East Pathway (CH3 Dubai base) if enough new info drops, draft to Ryan first.
-- Daily pin scheduled task (trig_012mVMz9fRoTRu2EQtJgJ9Tz) needs Ryan to add the Circle connector.
+- Daily pin scheduled task (trig_012mVMz9fRoTRu2EQtJgJ9Tz) covers TeamFLO + Junior Basecamp from Jan 12; still has no Circle connector, needed before Jan 12.
 - Offered, no answer yet: unpin Laurie post 39168846; TeamFLO space cover; Instagram bio line 2; cancel the
   Squarespace "Coming Soon" plan.
 - More TeamFLO one-pagers may follow (Ryan to give details per programme).
