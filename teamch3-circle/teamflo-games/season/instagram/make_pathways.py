@@ -28,6 +28,9 @@ subprocess.run(['node', '-e', js], check=True)
 
 # Handout slides: full page at 300 dpi, scaled to 1350 tall, centred on navy.
 for i, (name, _) in enumerate(PATHS, 2):
+    own = os.path.join(PDFS, f'{name.lower()}-instagram.png')  # slide designed in the handout artifact, if there is one
+    if os.path.exists(own):
+        Image.open(own).convert('RGB').save(os.path.join(OUT, f'0{i} {name} Pathway.png')); continue
     pdf = os.path.join(PDFS, f'TeamFLO {name} Pathway Handout 2027.pdf'); tmp = os.path.join(OUT, f'.{name}')
     subprocess.run(['pdftoppm', '-r', '300', '-png', '-singlefile', pdf, tmp], check=True)
     im = Image.open(tmp + '.png').convert('RGB'); im = im.resize((round(im.width * 1350 / im.height), 1350), Image.LANCZOS)
