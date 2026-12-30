@@ -365,3 +365,4 @@ Reusable 8.5 x 11 gift card in `gift-cards/` (template, fonts, logos, render scr
 - Dec 30: one-page comparison "Son of a Butch vs The Nest" built in son-of-a-butch/ (build.py; internal, not posted).
 - Dec 30: website redesigned around the seven basecamps, podcast moved up; prices now Junior $29, Premier $49, Pod $9, Elite $999, all founding rates. Circle lock pages (Events, Premier Sessions) and access group notes updated. Cam Smith taken off the website only, graphics archived. Ryan to paste the new page.
 - Dec 30: founding members keep their rate for as long as they stay (Ryan). Added to the pricing intro and FAQ on the page.
+- Dec 30: 8 draft paywalls created in Circle with the website prices (ids in CLAUDE.md). Not published; need Stripe, then Ryan's approval and a test sign-up.

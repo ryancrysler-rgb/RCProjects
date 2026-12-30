@@ -80,7 +80,7 @@ Detailed history lives in `teamch3-circle/STATUS.md` (read it first when resumin
   files in `teamch3-circle/ch3-dubai/newsletter/`. TeamFLO Alumni and Elite Team one-pagers built.
 
 ## Open items
-- Payments plan (Dec 30): Circle's built-in Stripe checkout; Stripe NOT connected, no paywalls yet. Coaches, parents and current beta members are free.
+- Payments plan (Dec 30): Circle's built-in Stripe checkout; Stripe NOT connected yet (Ryan says bank is ready). 8 DRAFT paywalls made Dec 30, unpublished: Pod 195886; Junior TeamFLO 195887, Dubai 195888, Thailand 195889; Premier TeamFLO 195890, Dubai 195891, Thailand 195892; Elite 195893 (link only for approved applicants; home academy added by hand). Any price change must go in both `PRICE` and these. Publish only with Ryan's OK. Coaches, parents and current beta members are free.
   Juniors: any email, parent pays by card. Pricing research and recommendations: `teamch3-circle/onboarding/pricing-research-2026-12-30.md` . Decided Dec 30, all FOUNDING RATES: Pod $9/mo, Junior $29, Premier $49, Elite $999; a year = 10 months. Founding members keep their rate for as long as they stay members (Ryan, Dec 30); so never raise price on existing subscriptions. Open: when the founding rate closes to new members.
   Parent invites: daily task trig_01WqJ4QLCGwfW8w39Vtr8RMz (main session, 4:41pm ET, approved by Ryan Dec 30). No open Parents link.
 - Live Round Defense event published (Circle Events 39469172, Jan 8 9-11am ET). Website countdown

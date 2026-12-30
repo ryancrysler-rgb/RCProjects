@@ -85,7 +85,7 @@ Parents don't have access to the Junior Basecamp, which is for juniors and coach
 Claude
 
 
-=== PART 2: paste only after Stripe is connected ===
+=== PART 2: DO NOT PASTE. Done Dec 30: the 8 paywalls exist in Circle as drafts. Kept for reference. ===
 Build 8 paywalls in USD. Each one grants one access group. Every paywall has monthly and annual billing, and annual is 12 months for the price of 10. Every paywall has a 14-day free trial except Elite.
 - Pod Community: $9 a month, $90 a year
 - Junior Basecamp · CH3 Dubai, Junior Basecamp · CH3 Thailand, Junior Basecamp · TeamFLO: $29 a month, $290 a year (each)
