@@ -115,7 +115,7 @@ d) After that
 
  Parents of juniors
  There is no open Parents link any more: each parent is invited by email, so only a junior's own parent gets in.
- Since December 30 step 2 is automatic: Claude checks once a day (4:41pm Eastern) and invites new parents.
+ Step 2 is still done on request. A daily automatic check is planned but not active (December 30).
  The parent needs a different email from the one on the junior's account.
   1. The junior adds a parent or guardian's email at sign-up or in Edit profile.
   2. Tell Claude "invite the parents". Claude reads the new juniors' parent emails, invites each parent into the

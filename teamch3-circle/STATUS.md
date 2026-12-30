@@ -359,4 +359,4 @@ Reusable 8.5 x 11 gift card in `gift-cards/` (template, fonts, logos, render scr
 - Dec 29 CORRECTION: Circle keeps one pinned post per space. Junior Basecamp has only Day 1 (39741985) pinned; Days 2-4 and Ring of Fire are unpinned. TeamFLO's pin is the Asia Pathway post 39465417; Global's is 39429637.
 - Dec 29: daily pin now runs in the main session as trig_011PKv6hVaBzvLoe1PFfAWuv; the two versions without Circle access are turned off, not deleted. First pin Jan 12 replaces Day 1 (Junior) and the Asia Pathway (TeamFLO).
 - Dec 29: Ryan chose to start the daily pin on Jan 5 (Day 1) instead of Jan 12. trig_011PKv6hVaBzvLoe1PFfAWuv updated; on Jan 5 it replaces the Asia Pathway pin in TeamFLO.
-- Dec 30: pricing research saved in onboarding/pricing-research-2026-12-30.md. Automatic free parent invites set up as a daily scheduled task (4:41pm ET, main session). No real juniors yet, so not proven on a real parent.
+- Dec 30: pricing research saved in onboarding/pricing-research-2026-12-30.md. Automatic free parent invites designed but NOT active: creating the daily task was blocked. No real juniors yet, so nobody is waiting.
