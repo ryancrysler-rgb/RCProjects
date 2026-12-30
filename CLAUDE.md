@@ -82,6 +82,7 @@ Detailed history lives in `teamch3-circle/STATUS.md` (read it first when resumin
 
 ## Elite membership terms (Ryan, Dec 30)
 - $999/mo Elite (Circle, 8 members; not the $2,500 TeamFLO Elite Team): 2 video conferences a month, 2 in-person day visits a year in Florida (on their own or coordinated with other Elite Basecamp members), binding 12-month obligation. No juniors in Elite (18+). Draft agreement: `teamch3-circle/elite-agreement/build.js`. Paywall 195893 has self-cancel off. Needs a signed agreement; early-exit, renewal and travel-cost terms not decided.
+- Only Elite signs an agreement. Pod, Junior and Premier go by Circle's membership policies (Ryan, Dec 30).
 - Premier Sessions: TeamFLO Round Defense Session 1 is lesson 5146549, PUBLISHED Dec 30; add the recording after Jan 8. Intro lesson 4766716 renamed "Welcome to Premier Sessions" and reworded Dec 30; refresh its "First up" line after Jan 8.
 
 ## Open items
