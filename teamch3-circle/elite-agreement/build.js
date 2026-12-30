@@ -123,7 +123,7 @@ const notes=[
  B('**Online checkout.** The federal Restore Online Shoppers’ Confidence Act (ROSCA) and state subscription laws may apply to recurring card charges. Please review the checkout wording with this agreement.'),
  B('**Claude and the Floridian.** Is there a written agreement that lets TeamCH3 promise Claude’s time and use the Floridian? Does insurance cover the visits?'),
  H('Before taking a payment'),
- B('**Change the Elite checkout in Circle.** The draft checkout is an ongoing subscription, so it would keep charging after month 12. It should take exactly 12 monthly payments, or one yearly payment.'),
+ B('**Finish the Elite checkout in Circle.** The monthly plan now takes exactly 12 payments of US$999. The yearly plan is still a renewing subscription and should become a single payment of US$9,990 to match the agreement.'),
  B('**Sign first, pay second.** Send the Elite checkout link only after both sides have signed.'),
  B('**Match the wording.** The website and checkout say “binding 12-month commitment”. Add the 3-day cancellation right and the medical exit once the attorney approves them.'),
  H('Sources'),
