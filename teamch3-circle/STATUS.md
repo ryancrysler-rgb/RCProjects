@@ -361,3 +361,4 @@ Reusable 8.5 x 11 gift card in `gift-cards/` (template, fonts, logos, render scr
 - Dec 29: Ryan chose to start the daily pin on Jan 5 (Day 1) instead of Jan 12. trig_011PKv6hVaBzvLoe1PFfAWuv updated; on Jan 5 it replaces the Asia Pathway pin in TeamFLO.
 - Dec 30: pricing research saved in onboarding/pricing-research-2026-12-30.md. Automatic free parent invites designed but NOT active: creating the daily task was blocked. No real juniors yet, so nobody is waiting.
 - Dec 30 (later): Ryan approved the daily parent invite task; active as trig_01WqJ4QLCGwfW8w39Vtr8RMz, first run Dec 30 4:41pm ET. Not yet proven on a real parent.
+- Dec 30: Pod Community lowered to $9/mo, $90/yr (Ryan). Page rebuilt (Ryan still needs to paste it), Circle AI brief, Ask CH3 setup and the Circle access group note updated. Ideas not agreed: monthly members-only Q&A episode, two-day early event sign-up.

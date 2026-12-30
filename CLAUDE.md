@@ -75,7 +75,7 @@ Detailed history lives in `teamch3-circle/STATUS.md` (read it first when resumin
 
 ## Open items
 - Payments plan (Dec 30): Circle's built-in Stripe checkout; Stripe NOT connected, no paywalls yet. Coaches, parents and current beta members are free.
-  Juniors: any email, parent pays by card. Pricing research and recommendations: `teamch3-circle/onboarding/pricing-research-2026-12-30.md` (Ryan to decide).
+  Juniors: any email, parent pays by card. Pricing research and recommendations: `teamch3-circle/onboarding/pricing-research-2026-12-30.md` . Decided: Pod $9/mo, $90/yr (Dec 30); Junior $69, Elite $999; open: Premier $79 founding rate.
   Parent invites: daily task trig_01WqJ4QLCGwfW8w39Vtr8RMz (main session, 4:41pm ET, approved by Ryan Dec 30). No open Parents link.
 - Live Round Defense event published (Circle Events 39469172, Jan 8 9-11am ET). Website countdown
   updated in `membership-page/build_paste.py` EVENTS; pasted by Ryan Dec 17.
