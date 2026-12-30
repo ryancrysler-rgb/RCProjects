@@ -180,7 +180,7 @@ if BETA:
         ('2 weeks free, then from $9/month. Renews automatically. Cancel any time before day 14 and pay nothing.',
          'Now in beta with the CH3 academies: membership is by invitation. At launch, 2 weeks free, then founding rates from $9/month.'),
         ('Every membership except Elite starts with 2 weeks free. Cancel before day 14 and pay nothing.',
-         'TeamCH3 is in beta with the CH3 academies, so membership is by invitation for now. At launch, every price below is a founding rate, and every membership except Elite starts with 2 weeks free.'),
+         'TeamCH3 is in beta with the CH3 academies, so membership is by invitation for now. Every price below is a founding rate: join at it and you keep it for as long as you stay a member. Every membership except Elite starts with 2 weeks free.'),
         ('Then $9/month. Cancel any time.', 'In beta, by invitation. Founding rate at launch: $9/month.'),
         ('Your 2 weeks start now.', 'Your basecamp is waiting.'),
         ('ALL TIERS · 2 WEEKS FREE', 'ALL TIERS · NOW IN BETA'),
@@ -554,6 +554,9 @@ FAQ = [
     ('What does it cost?',
      'At launch, Pod Community is %s a month, Junior %s, Premier %s and Elite %s. These are founding rates. Pay for the year and you get 12 months for the price of 10. ' % tuple(usd(PRICE[k]) for k in ('pod', 'junior', 'premier', 'elite')) +
      'Every membership except Elite starts with 2 weeks free.'),
+    ('What is a founding rate?',
+     'It’s our launch price. Join at the founding rate and you keep that price for as long as you stay a member, even if the price goes up for new members later. '
+     'If you cancel and come back, you join at the price on that day.'),
     ('What’s the difference between Premier and Elite?',
      'Premier is the full basecamp: your home academy, the live webinars, Basecamp Spotlights, Premier Sessions and everything global. '
      'Elite adds private coaching with Claude Harmon III and Ryan Crysler, the Elite Basecamp for exclusive conferences with the 8 members, '

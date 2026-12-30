@@ -91,6 +91,7 @@ Build 8 paywalls in USD. Each one grants one access group. Every paywall has mon
 - Junior Basecamp · CH3 Dubai, Junior Basecamp · CH3 Thailand, Junior Basecamp · TeamFLO: $29 a month, $290 a year (each)
 - Premier · CH3 Dubai, Premier · CH3 Thailand, Premier · TeamFLO: $49 a month, $490 a year (each)
 - Elite: $999 a month, $9,990 a year. No trial and not public (application only).
+All prices are founding rates: members keep their price for as long as they stay. For a later price rise, make new prices for new members only; never change an existing member's price.
 When a member cancels, remove the access group. Then send me the 8 checkout links.
 
 
