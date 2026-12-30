@@ -72,7 +72,7 @@ Claude
 EMAIL D
 Subject: Welcome to TeamCH3 Elite
 Welcome to TeamCH3 Elite. You're one of eight.
-Your membership includes private coaching with Ryan and me, with 2 video conferences a month and 2 in-person day visits a year in Florida, on your own or with a group. You also get the Elite Basecamp for exclusive conferences with the other Elite members, and RC Greenlight Data Services on your rounds. You also have everything in Premier: your home basecamp, Events, Premier Sessions, the Global Basecamp, the Son Of A Butch Podcast and Live Recordings.
+Your membership includes private coaching with Ryan and me, with 2 video conferences a month and 2 in-person day visits a year in Florida, on your own or with other Elite members. You also get the Elite Basecamp for exclusive conferences with the other Elite members, and RC Greenlight Data Services on your rounds. You also have everything in Premier: your home basecamp, Events, Premier Sessions, the Global Basecamp, the Son Of A Butch Podcast and Live Recordings.
 Start by saying hello in the Elite Basecamp and telling us what you're working towards this season.
 Claude
 
@@ -90,7 +90,7 @@ Build 8 paywalls in USD. Each one grants one access group. Every paywall has mon
 - Pod Community: $9 a month, $90 a year
 - Junior Basecamp · CH3 Dubai, Junior Basecamp · CH3 Thailand, Junior Basecamp · TeamFLO: $29 a month, $290 a year (each)
 - Premier · CH3 Dubai, Premier · CH3 Thailand, Premier · TeamFLO: $49 a month, $490 a year (each)
-- Elite: $999 a month, $9,990 a year. No trial and not public (application only). Binding 12-month commitment; members can't cancel it themselves.
+- Elite: $999 a month, $9,990 a year. No trial and not public (application only). Adults 18+ only. Binding 12-month commitment; members can't cancel it themselves.
 All prices are founding rates: members keep their price for as long as they stay. For a later price rise, make new prices for new members only; never change an existing member's price.
 When a member cancels, remove the access group. Then send me the 8 checkout links.
 
@@ -142,7 +142,7 @@ The member tags already exist: Junior, CH3 Dubai, CH3 Thailand, TeamFLO, Elite, 
 - Welcome · Elite: add Elite
 - Welcome · Pod Community: add Son of a Butch
 2. In the email of "Welcome · Elite", replace the sentence "The Elite Basecamp is a private chat with Ryan and me. Use it for anything: your swing, your schedule, a round you want to talk through." with:
-Your membership includes private coaching with Ryan and me, with 2 video conferences a month and 2 in-person day visits a year in Florida, on your own or with a group. You also get the Elite Basecamp for exclusive conferences with the other Elite members, and RC Greenlight Data Services on your rounds.
+Your membership includes private coaching with Ryan and me, with 2 video conferences a month and 2 in-person day visits a year in Florida, on your own or with other Elite members. You also get the Elite Basecamp for exclusive conferences with the other Elite members, and RC Greenlight Data Services on your rounds.
 Change nothing else. Then list exactly what you changed.
 
 === PART 6: Premier emails, no swing videos (paste now) ===

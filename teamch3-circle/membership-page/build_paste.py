@@ -160,7 +160,7 @@ EDITS += [
     ('OF 8<br>SPOTS LEFT', 'SEATS<br>IN TOTAL'),
     # Elite: private coaching, not just a chat (Ryan, Oct 28)
     ('Direct access to Claude Harmon III and Ryan Crysler, Head Coach of TeamFLO and RC Greenlight. Applications are reviewed by the coaching team.',
-     'Private coaching with Claude Harmon III and Ryan Crysler: 2 video conferences a month and 2 in-person days a year in Florida, on your own or with a group. The Elite Basecamp for exclusive conferences with the 8 members. RC Greenlight Data Services on your rounds. Plus the Son of a Butch Podcast and your home academy basecamp. Elite is a 12-month commitment. Applications are reviewed by the coaching team.'),
+     'Private coaching with Claude Harmon III and Ryan Crysler: 2 video conferences a month and 2 in-person days a year in Florida, on your own or with other Elite members. The Elite Basecamp for exclusive conferences with the 8 members. RC Greenlight Data Services on your rounds. Plus the Son of a Butch Podcast and your home academy basecamp. For adults 18 and over. Elite is a 12-month commitment. Applications are reviewed by the coaching team.'),
     # SEO: the H1 says what this is, in words people search for
     ('<span style="color:#E04E39">Every week.</span></h1>',
      '<span style="color:#E04E39">Every week.</span><span class="ch3-h1-sub" style="display:block;margin-top:22px;font:600 20px/1.3 \'Barlow Condensed\';'
@@ -560,8 +560,8 @@ FAQ = [
     ('What’s the difference between Premier and Elite?',
      'Premier is the full basecamp: your home academy, the live webinars, Basecamp Spotlights, Premier Sessions and everything global. '
      'Elite adds private coaching with Claude Harmon III and Ryan Crysler, the Elite Basecamp for exclusive conferences with the 8 members, '
-     'and RC Greenlight Data Services. You get 2 video conferences a month and 2 in-person day visits a year in Florida, on your own or with a group. '
-     'It’s by application, with no free trial, and it’s a binding 12-month commitment.'),
+     'and RC Greenlight Data Services. You get 2 video conferences a month and 2 in-person day visits a year in Florida, on your own or with other Elite members. '
+     'It’s for adults 18 and over, by application, with no free trial, and it’s a binding 12-month commitment.'),
     ('What do juniors get, and how are they kept safe?',
      'Juniors aged 13 to 19 get everything in Premier plus the Junior Basecamp, a juniors-only feed with the CH3 coaches from every academy. '
      'Adult members can’t see or join the junior spaces, members can’t send private messages, and a parent or guardian joins the Parents space free.'),
@@ -606,7 +606,7 @@ BASECAMPS = [
      ['Juniors from Dubai, Thailand and TeamFLO in one place', 'The daily TeamFLO season session and junior nights with Claude', 'Juniors only. Parents get their own space, free'],
      'JUNIOR', 'junior', 'nv'),
     ('EB', 'EIGHT MEMBERS · BY APPLICATION', 'Elite Basecamp', 'With Claude Harmon III + Ryan Crysler', 'session-cam', '50% 44%', None,
-     ['Private coaching with Claude and Ryan: 2 video conferences a month', '2 in-person days a year in Florida, on your own or with a group', 'Exclusive conferences with the 8 members, plus RC Greenlight Data Services'],
+     ['Private coaching with Claude and Ryan: 2 video conferences a month', '2 in-person days a year in Florida, on your own or with other Elite members', 'Exclusive conferences with the 8 members, plus RC Greenlight Data Services'],
      'ELITE', 'elite', 'dk'),
 ]
 def bc_card(b):
