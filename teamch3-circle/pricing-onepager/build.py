@@ -4,19 +4,19 @@ A, B = '../teamflo-games/assets', '../brand'
 T = [
  dict(name='Junior', who='Ages 13 to 19', price='$29', yr='$290 a year', img='Junior Basecamp group.jpg', pos='50% 40%',
   get='The Junior Basecamp, a home basecamp and everything in Premier. Parents join free.',
-  rows=[('Caleb Christensen junior coaching*', 'Online, with 4 video lessons a month', '$99'), ('HomeCourt', 'Youth training app, no coach', '$8')],
-  find='Priced well under personal online coaching, and above a training app. A family gets real coaches for $29.',
-  watch='The $99 plan includes personal video lessons. Ours doesn’t, so sell the coaches, the community and the daily sessions.'),
+  rows=[('George Gankas junior plans', '1 to 3 video lessons a week', '$39–$99'), ('Caleb Christensen junior coaching*', 'Online, with 4 video lessons a month', '$99'), ('HomeCourt', 'Youth training app, no coach', '$8')],
+  find='$10 below Gankas’s cheapest junior plan, and well above a training app with no coach.',
+  watch='Both coaches include personal video lessons. We don’t, so sell the coaches, the community and the daily sessions.'),
  dict(name='Premier', who='Adult players', price='$49', yr='$490 a year', img='CH3 Dubai team.jpg', pos='50% 70%',
   get='A home basecamp with its coaches, live webinars, Basecamp Spotlights and Premier Sessions as they open.',
-  rows=[('Skillest, one coach’s plans', 'One-to-one online lessons', '$79–$149'), ('Online tennis groups*', 'Group coaching communities', '$19–$96'),
-        ('Mighty Networks average', 'Paid communities of all kinds', '$48')],
-  find='Right at the average for a paid community, and well below one-to-one lessons.',
-  watch='Premier Sessions has no lessons yet. Fill it early so members see the value before their 2 free weeks end.'),
+  rows=[('Athletic Motion Golf', 'Community, feedback, live call', '$97'), ('George Gankas', 'Forum, live Q&amp;A, swing feedback', '$49'),
+        ('Golf Starter Club', 'Community, lessons, live Q&amp;A', '$35')],
+  find='The same price as Gankas, a Top 100 teacher, and near the $48 average for paid communities of all kinds.',
+  watch='Gankas gives weekly swing feedback and we don’t. Premier Sessions is also still empty, so fill it early.'),
  dict(name='Elite', who='8 members, by application', price='$999', yr='$9,990 a year', img='Claude range-side (CH3 cap).jpg', pos='30% 25%',
   get='Private coaching with Claude and Ryan, the Elite Basecamp and RC Greenlight Data Services.',
-  rows=[('CTS Platinum', 'Top-level endurance coaching', '$1,295+'), ('CTS Ultimate', 'High-touch endurance coaching', '$735'), ('Tread Athletics*', 'Remote baseball pitching', 'About $625')],
-  find='Inside the range that athletes in other sports pay for close personal coaching.',
+  rows=[('CTS Platinum', 'Top-level endurance coaching', '$1,295+'), ('Shawn Clement, top plan', 'One hour a week online, one-to-one', '$1,000'), ('CTS Ultimate', 'High-touch endurance coaching', '$735')],
+  find='In line with top one-to-one plans in golf and in other sports.',
   watch='At this price people expect set coaching time. Decide how many calls a month each member gets.'),
 ]
 css = f"""
@@ -58,6 +58,6 @@ open('pricing.html', 'w').write(f'''<!doctype html><html lang="en"><head><meta c
 <h2>Across all <span>three</span></h2><div class="k">
 <div><b>Room to rise</b>Founding members keep their rate for as long as they stay. Later price rises apply to new members only.</div>
 <div><b>A year costs 10 months</b>Members who pay yearly save two months, and we get the cash up front.</div>
-<div><b>No Harmon benchmark</b>We found no published price for a Harmon-branded online program to compare with.</div></div>
-<div class="src">Checked December 30, 2026, in US dollars, rounded. HomeCourt, Mighty Networks, CTS and Skillest (coach Neil Marr) were read on the seller’s own page. *Christensen and tennis prices come from search listings; the Tread figure is one customer’s quote reported by another site. Confirm these before quoting them.</div>
+<div><b>Easier to join</b>We offer 2 free weeks on Junior and Premier. Gankas asks for 12 months, with no refund once it starts.</div></div>
+<div class="src">Checked December 30, 2026, in US dollars, rounded, on each seller’s own page. Gankas’s site has a 2018 footer, so his prices may be old. *Christensen’s price comes from a search listing. Confirm both before quoting them. Top 100: GOLF Magazine’s 2024–25 list, which also names Shaun Webb (Athletic Motion Golf), Brech Spradley (Golf Starter Club) and Claude Harmon III.</div>
 </div><div class="ft"><span>Internal · Not for public use</span><span><b>TEAMCH3</b> · www.teamch3.com</span></div></div></body></html>''')
