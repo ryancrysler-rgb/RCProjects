@@ -46,6 +46,7 @@ Detailed history lives in `teamch3-circle/STATUS.md` (read it first when resumin
   Render: `python3 build.py && node render.js "TeamFLO <Name> one-pager.pdf" <name>.html`.
 - Son of a Butch vs The Nest one-pager (internal): `teamch3-circle/son-of-a-butch/build.py`.
 - Junior / Premier / Elite price comparison one-pager (internal): `teamch3-circle/pricing-onepager/build.py`.
+- Elite agreement one-pagers (summary + attorney notes): `teamch3-circle/elite-agreement/onepagers.py`, render with `sh onepagers.sh`. Keep in step with `build.js` (the full agreement).
 - 12 Days of Christmas card: `teamch3-circle/ch3-dubai/12-days/build.py`.
 
 ## TeamFLO programmes (one-pagers, Dec 15 2026; not posted anywhere)
