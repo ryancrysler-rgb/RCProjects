@@ -44,6 +44,7 @@ Detailed history lives in `teamch3-circle/STATUS.md` (read it first when resumin
 - **TeamFLO one-pagers:** `teamch3-circle/teamflo-onepagers/build.py` + `render.js` (US Letter). One dict per programme;
   shared sections: facility (`FACILITY`), Clippd + RC Greenlight (`DATA`), TeamFLO digital community (`FEATURES`).
   Render: `python3 build.py && node render.js "TeamFLO <Name> one-pager.pdf" <name>.html`.
+- Son of a Butch vs The Nest one-pager (internal): `teamch3-circle/son-of-a-butch/build.py`.
 - 12 Days of Christmas card: `teamch3-circle/ch3-dubai/12-days/build.py`.
 
 ## TeamFLO programmes (one-pagers, Dec 15 2026; not posted anywhere)
