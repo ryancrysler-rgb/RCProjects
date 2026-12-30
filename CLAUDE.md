@@ -80,6 +80,10 @@ Detailed history lives in `teamch3-circle/STATUS.md` (read it first when resumin
 - Dec 15: CH3 Dubai Nov/Dec 2026 newsletter posted in CH3 Dubai (post 39388475, PDF + 7 page images),
   files in `teamch3-circle/ch3-dubai/newsletter/`. TeamFLO Alumni and Elite Team one-pagers built.
 
+## Elite membership terms (Ryan, Dec 30)
+- $999/mo Elite (Circle, 8 members; not the $2,500 TeamFLO Elite Team): 2 video conferences a month, 2 in-person day visits a year in Florida (group or individual), binding 12-month obligation. Paywall 195893 has self-cancel off. Needs a signed agreement; early-exit, renewal and travel-cost terms not decided.
+- Premier Sessions: TeamFLO Round Defense Session 1 is DRAFT lesson 5146549; publish on Ryan's OK, add the recording after Jan 8.
+
 ## Open items
 - Payments plan (Dec 30): Circle's built-in Stripe checkout; Stripe NOT connected yet (Ryan says bank is ready). 8 DRAFT paywalls made Dec 30, unpublished: Pod 195886; Junior TeamFLO 195887, Dubai 195888, Thailand 195889; Premier TeamFLO 195890, Dubai 195891, Thailand 195892; Elite 195893 (link only for approved applicants; home academy added by hand). Any price change must go in both `PRICE` and these. Publish only with Ryan's OK. Coaches, parents and current beta members are free.
   Juniors: any email, parent pays by card. Pricing research and recommendations: `teamch3-circle/onboarding/pricing-research-2026-12-30.md` . Decided Dec 30, all FOUNDING RATES: Pod $9/mo, Junior $29, Premier $49, Elite $999; a year = 10 months. Founding members keep their rate for as long as they stay members (Ryan, Dec 30); so never raise price on existing subscriptions. Open: when the founding rate closes to new members.

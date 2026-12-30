@@ -12,12 +12,12 @@ T = [
   rows=[('Athletic Motion Golf', 'Community, feedback, live call', '$97'), ('George Gankas', 'Forum, live Q&amp;A, swing feedback', '$49'),
         ('Golf Starter Club', 'Community, lessons, live Q&amp;A', '$35')],
   find='The same price as Gankas, a Top 100 teacher, and near the $48 average for paid communities of all kinds.',
-  watch='Gankas gives weekly swing feedback and we don’t. Premier Sessions is also still empty, so fill it early.'),
+  watch='Gankas gives weekly swing feedback and we don’t. Premier Sessions opens January 8, so keep adding to it.'),
  dict(name='Elite', who='8 members, by application', price='$999', yr='$9,990 a year', img='Claude range-side (CH3 cap).jpg', pos='30% 25%',
-  get='Private coaching with Claude and Ryan, the Elite Basecamp and RC Greenlight Data Services.',
+  get='Coaching with Claude and Ryan: 2 video calls a month and 2 days a year in Florida.',
   rows=[('CTS Platinum', 'Top-level endurance coaching', '$1,295+'), ('Shawn Clement, top plan', 'One hour a week, one-to-one', '$1,000'), ('CTS Ultimate', 'High-touch endurance coaching', '$735')],
   find='In line with top one-to-one plans in golf and in other sports.',
-  watch='At this price people expect set coaching time. Decide how many calls a month each member gets.'),
+  watch='It’s a binding 12 months, so get a signed agreement before anyone pays.'),
 ]
 css = f"""
 @font-face{{font-family:Anton;src:url({A}/Anton.ttf)}}@font-face{{font-family:B;font-weight:600;src:url({A}/Barlow600.ttf)}}@font-face{{font-family:B;font-weight:700;src:url({A}/Barlow700.ttf)}}
@@ -58,6 +58,6 @@ open('pricing.html', 'w').write(f'''<!doctype html><html lang="en"><head><meta c
 <h2>Across all <span>three</span></h2><div class="k">
 <div><b>Room to rise</b>Founding members keep their rate for as long as they stay. Later price rises apply to new members only.</div>
 <div><b>A year costs 10 months</b>Members who pay yearly save two months, and we get the cash up front.</div>
-<div><b>Easier to join</b>We offer 2 free weeks on Junior and Premier. Gankas asks for 12 months, with no refund once it starts.</div></div>
+<div><b>Easier to join</b>Junior and Premier get 2 free weeks and can cancel. Gankas asks everyone for 12 months.</div></div>
 <div class="src">Checked December 30, 2026, in US dollars, rounded, on each seller’s own page. Gankas’s site has a 2018 footer, so his prices may be old. *Christensen’s price comes from a search listing. Confirm both before quoting them. Top 100: GOLF Magazine’s 2024–25 list, which also names Shaun Webb (Athletic Motion Golf), Brech Spradley (Golf Starter Club) and Claude Harmon III.</div>
 </div><div class="ft"><span>Internal · Not for public use</span><span><b>TEAMCH3</b> · www.teamch3.com</span></div></div></body></html>''')
