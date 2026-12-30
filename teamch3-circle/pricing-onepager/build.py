@@ -15,7 +15,7 @@ T = [
   watch='Gankas gives weekly swing feedback and we don’t. Premier Sessions is also still empty, so fill it early.'),
  dict(name='Elite', who='8 members, by application', price='$999', yr='$9,990 a year', img='Claude range-side (CH3 cap).jpg', pos='30% 25%',
   get='Private coaching with Claude and Ryan, the Elite Basecamp and RC Greenlight Data Services.',
-  rows=[('CTS Platinum', 'Top-level endurance coaching', '$1,295+'), ('Shawn Clement, top plan', 'One hour a week online, one-to-one', '$1,000'), ('CTS Ultimate', 'High-touch endurance coaching', '$735')],
+  rows=[('CTS Platinum', 'Top-level endurance coaching', '$1,295+'), ('Shawn Clement, top plan', 'One hour a week, one-to-one', '$1,000'), ('CTS Ultimate', 'High-touch endurance coaching', '$735')],
   find='In line with top one-to-one plans in golf and in other sports.',
   watch='At this price people expect set coaching time. Decide how many calls a month each member gets.'),
 ]
