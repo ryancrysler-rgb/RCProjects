@@ -16,4 +16,4 @@ Tread figure is a third-party report of one customer quote. No price found for a
 ## Decisions from Ryan (Dec 30)
 - Juniors: any email can be used, a parent pays by card. Circle allows one account per email, so the junior and parent need different emails.
 - Parents: free. Coaches at every academy: free. Beta members (mostly coaches) stay free for now.
-- Parent invites: planned as a daily task that reads each junior's parent email and invites that parent only. NOT active yet; by hand until then.
+- Parent invites: a daily task (4:41pm ET) reads each junior's parent email and invites that parent only. Active since Dec 30.
