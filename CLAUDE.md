@@ -82,7 +82,7 @@ Detailed history lives in `teamch3-circle/STATUS.md` (read it first when resumin
 
 ## Elite membership terms (Ryan, Dec 30)
 - $999/mo Elite (Circle, 8 members; not the $2,500 TeamFLO Elite Team): 2 video conferences a month, 2 in-person day visits a year in Florida (group or individual), binding 12-month obligation. Paywall 195893 has self-cancel off. Needs a signed agreement; early-exit, renewal and travel-cost terms not decided.
-- Premier Sessions: TeamFLO Round Defense Session 1 is lesson 5146549, PUBLISHED Dec 30; add the recording after Jan 8. The older "coming soon" lesson 4766716 still says "Post a swing" (fix offered).
+- Premier Sessions: TeamFLO Round Defense Session 1 is lesson 5146549, PUBLISHED Dec 30; add the recording after Jan 8. Intro lesson 4766716 renamed "Welcome to Premier Sessions" and reworded Dec 30; refresh its "First up" line after Jan 8.
 
 ## Open items
 - Payments plan (Dec 30): Circle's built-in Stripe checkout; Stripe NOT connected yet (Ryan says bank is ready). 8 DRAFT paywalls made Dec 30, unpublished: Pod 195886; Junior TeamFLO 195887, Dubai 195888, Thailand 195889; Premier TeamFLO 195890, Dubai 195891, Thailand 195892; Elite 195893 (link only for approved applicants; home academy added by hand). Any price change must go in both `PRICE` and these. Publish only with Ryan's OK. Coaches, parents and current beta members are free.
