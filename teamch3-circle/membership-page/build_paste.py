@@ -32,7 +32,7 @@ IMG = {  # design asset uuid -> Circle-hosted copy
     'fa46084f-77e4-47ae-a937-5dc68a3f796b': CDN + '0ystuo9hiylgxum4vl9qbfyy0t07',  # CH3 Dubai logo
     '00cae2d0-8c2a-4858-93aa-a3c112368ba0': CDN + 'ivgpm0bzd85mu5xrqougzj7v5s67',  # CH3 Thailand logo
     'b539c284-f97e-47c0-84cd-5835b49df570': CDN + 'l8a3ec8pkhpblfiksomztbdim55k',  # Son of a Butch studio
-    'c7b5244b-de71-4c97-92ac-40d0afaf1a74': CDN + '3hy9hkputoabzbwq6hcweyd3sw24',  # a Premier · CH3 Dubai test member's Feed (live Circle view, Oct 27)
+    'c7b5244b-de71-4c97-92ac-40d0afaf1a74': CDN + 'dx0lop7rqurxrajnn1500vqksopf',  # a member's Feed (Oct 27 view, refreshed Dec 30: newest episode + next event)
 }
 LOGIN = 'https://ch3.circle.so/sign_in'
 
@@ -55,23 +55,20 @@ def invite_url(key=None):
         body = ('Hi TeamCH3,\n\nI would like an invite to TeamCH3.\n\nName:\nHome city:\nMembership: %s\n'
                 'Junior (13 to 19) or adult:\n' % what)
     return 'mailto:%s?subject=%s&body=%s' % (INVITE_EMAIL, quote(subj), quote(body))
+# ---- prices (Ryan, Dec 30 2026): every price is a founding rate. A year is 12 months for the price of 10. ----
+PRICE = {'pod': 9, 'junior': 29, 'premier': 49, 'elite': 999}
+def usd(n): return '${:,}'.format(n)
+def yearly(key): return 'or %s/year · 2 months free' % usd(PRICE[key] * 10)
 def join_url(key=None):
     return invite_url(key) if BETA or key == 'elite' else CHECKOUT[key or 'premier']
 
 # ---- the live calendar (UTC), copied from the Circle events; the countdowns run off it. Refresh before each paste. ----
 # (start, minutes, kind, short title for the strip, card title, card line, is a live podcast recording)
 EVENTS = [
-    ('2026-11-05T00:00:00Z', 60, 'BASECAMP SPOTLIGHT', 'INSIDE CH3 THAILAND', 'Inside CH3 Thailand',
-     'Claude and Head Coach Joe Marshall on course strategy and how the squad trains.', False),
-    ('2026-11-05T17:00:00Z', 120, 'LIVE RECORDING', 'CLAUDE + CAM SMITH', 'Son of a Butch Live',
-     'Claude with Cameron Smith and Ryan Crysler, recorded live for members.', True),
-    ('2026-11-12T00:00:00Z', 60, 'BASECAMP SPOTLIGHT', 'INSIDE TEAMFLO', 'Inside TeamFLO',
-     'Claude and Head Coach Ryan Crysler on turning round data into decisions.', False),
-    ('2026-11-19T00:00:00Z', 60, 'JUNIOR NIGHT', 'JUNIORS + PARENTS', 'Junior night with Claude',
-     'Claude on the pre-round routine, with questions from juniors in every basecamp.', False),
     ('2027-01-08T14:00:00Z', 120, 'TEAMFLO LIVE', 'LIVE ROUND DEFENSE', 'Live Round Defense with TeamFLO',
      'TeamFLO players defend their last tournament or challenge round in front of TeamCH3 coaches and players from every basecamp.', False),
 ]
+LATEST_EPISODE = 'What Winners Don’t Do: Jon Rahm + Blades Brown'  # newest episode in the podcast basecamp; refresh before each paste
 NO_EVENT = ('', 0, 'COMING UP', 'NEW DATES SOON', 'Next live session', 'New dates are announced in the community.', False)
 def next_event(rec=False):
     from datetime import datetime, timezone, timedelta
@@ -101,7 +98,7 @@ EDITS = [
     ('PREMIER + ELITE MEMBERS', 'JUNIOR, PREMIER + ELITE'),
     ('Stories from the coaches, swing videos with the Foresight numbers on screen, and the conversation. Switch between the Global Basecamp and your home basecamp in one tap.',
      'Featured posts from Claude and the coaches, the live calendar and the conversation. Switch between the Global Basecamp and your home basecamp in one click.'),
-    ('teamch3.com/basecamp', 'ch3.circle.so/feed'),
+    ('teamch3.com/basecamp', 'www.teamch3.com/feed'),
     ('Coach stories', 'Featured from the coaches'),
     ('Claude, Ryan and your academy coaches. Live sessions ring orange.', 'The best posts from Claude, Ryan and every academy, at the top of the Global Basecamp.'),
     ('Data on the swing', 'Your data, coached'),
@@ -109,7 +106,7 @@ EDITS = [
     ('Every membership starts with 4 weeks of full access. Choose where you land after that.',
      'Every membership except Elite starts with 2 weeks free. Cancel before day 14 and pay nothing.'),
     ('Prices in USD, billed monthly. Not at a CH3 academy? You’re welcomed into the closest home basecamp: North America → TeamFLO, Europe → CH3 Dubai, Asia → CH3 Thailand. Elite is limited and by application.',
-     'Prices in USD, billed monthly, or pay for the year and get 12 months for the price of 10. Your home basecamp is the academy closest to where you live: the Americas → TeamFLO, Europe, the Middle East and Africa → CH3 Dubai, Asia and the Pacific → CH3 Thailand. Elite is limited, by application, with no free trial.'),
+     'Founding rates in USD, billed monthly, or pay for the year and get 12 months for the price of 10. Your home basecamp is the academy closest to where you live: the Americas → TeamFLO, Europe, the Middle East and Africa → CH3 Dubai, Asia and the Pacific → CH3 Thailand. Elite is limited, by application, with no free trial.'),
     ('alt="TeamCH3 Global Basecamp feed"', 'alt="A TeamCH3 member\'s feed in Circle, with the Global, CH3 Dubai and Son Of A Butch basecamps"'),
     # After the Pod is now exclusive access to live podcast recordings with CH3 and special guests
     ('|</span> AFTER THE POD', '|</span> LIVE RECORDING'),
@@ -132,7 +129,7 @@ EDITS = [
     (' The full course archive.', ''),
     # hero line: play better golf first, then Claude live (Ryan, Oct 27)
     ('Claude Harmon III on tour and at home. Exclusive access to live Son of a Butch recordings with special guests. The coaches from Dubai, Thailand and TeamFLO. One membership.',
-     'Play better golf with Claude and the CH3 coaches from Dubai, Thailand and TeamFLO, wherever you live. Then go live with Claude: Son of a Butch recordings and his updates from tour. One membership.'),
+     'Train with the CH3 coaches from Dubai, Thailand and TeamFLO, wherever you live. Go live with Claude in the Son of a Butch Basecamp. Follow him on tour in the Global Basecamp.'),
     ('<a href="#grid" style="color:#A6B1BA">Course archive</a>', '<a href="#grid" style="color:#A6B1BA">Premier Sessions</a>'),
     # No TeamCH3 phone app: TeamCH3 is on the web
     ("Now it's on your phone.", "Now it's yours."),
@@ -169,13 +166,22 @@ EDITS += [
      '<span style="color:#E04E39">Every week.</span><span class="ch3-h1-sub" style="display:block;margin-top:22px;font:600 20px/1.3 \'Barlow Condensed\';'
      'letter-spacing:.1em;color:#A6B1BA">Online golf coaching from Claude Harmon III and the CH3 academies in Dubai, Thailand and Florida</span></h1>'),
 ]
+EDITS += [
+    # the podcast is a basecamp too, and it sits near the top of the page (Ryan, Dec 30)
+    ('FOR THE SON OF A BUTCH COMMUNITY', 'INSIDE THE SON OF A BUTCH BASECAMP'),
+    ("Heard it on the pod?<br><span style=\"color:#111A22\">Let's talk about how it applies to you.</span>",
+     'The podcast has<br><span style="color:#111A22">its own basecamp.</span>'),
+    ('Pull up a chair in the studio. Every member gets exclusive access to live Son of a Butch recordings with CH3 and special guests.',
+     'Heard it on the pod? Come and talk about how it applies to your game. The Son of a Butch Basecamp is open to every member, or join it on its own with the Pod Community.'),
+    ('Episode title goes here', LATEST_EPISODE),
+]
 if BETA:
     EDITS += [
         ('2 weeks free, then from $9/month. Renews automatically. Cancel any time before day 14 and pay nothing.',
-         'Now in beta with the CH3 academies: membership is by invitation. At launch, 2 weeks free, then from $9/month.'),
+         'Now in beta with the CH3 academies: membership is by invitation. At launch, 2 weeks free, then founding rates from $9/month.'),
         ('Every membership except Elite starts with 2 weeks free. Cancel before day 14 and pay nothing.',
-         'TeamCH3 is in beta with the CH3 academies, so membership is by invitation for now. At launch, every membership except Elite starts with 2 weeks free.'),
-        ('Then $9/month. Cancel any time.', 'In beta, by invitation. From $9/month at launch.'),
+         'TeamCH3 is in beta with the CH3 academies, so membership is by invitation for now. At launch, every price below is a founding rate, and every membership except Elite starts with 2 weeks free.'),
+        ('Then $9/month. Cancel any time.', 'In beta, by invitation. Founding rate at launch: $9/month.'),
         ('Your 2 weeks start now.', 'Your basecamp is waiting.'),
         ('ALL TIERS · 2 WEEKS FREE', 'ALL TIERS · NOW IN BETA'),
     ]
@@ -244,20 +250,16 @@ def bars():
         bg = '#E04E39' if i == 0 else 'rgba(224,78,57,%s)' % round(0.75 - i * 0.2, 2)
         out.append('<span class="ch3-bar" style="display:block;height:7px;width:%dpx;background:%s;transform-origin:left;animation-delay:%ss"></span>' % (w, bg, round(i * 0.12, 2)))
     return raw(''.join(out))
-TICKER_ITEMS = ['LIVE PODCAST RECORDINGS · CH3 + SPECIAL GUESTS', 'NEW: CAM SMITH RANGE SESSION ON FORESIGHT', 'WEEKLY LIVE WEBINARS WITH THE CH3 COACHES',
+TICKER_ITEMS = ['SON OF A BUTCH BASECAMP · 150+ EPISODES', 'LIVE PODCAST RECORDINGS · CH3 + SPECIAL GUESTS', 'TEAMFLO SEASON OPENS JANUARY 5', 'LIVE WEBINARS WITH THE CH3 COACHES',
                 'ON TOUR WITH CLAUDE · BEHIND THE ROPES', 'CH3 DUBAI · CH3 THAILAND · TEAMFLO', 'NOW IN BETA · REQUEST AN INVITE' if BETA else 'START 2 WEEKS FREE']
 def ticker():
     items = ''.join('<span style="display:inline-flex;align-items:center;gap:28px;padding-right:28px;font:600 17px/1 \'Barlow Condensed\';letter-spacing:.14em;white-space:nowrap">%s<span style="width:8px;height:8px;background:#253746;display:inline-block;transform:rotate(45deg)"></span></span>' % H.escape(s) for s in TICKER_ITEMS * 2)
     return raw('<div class="ch3-marquee" style="display:flex;width:max-content">%s</div>' % items)
 
 ELITE_LEFT = 8  # no Elite members yet
-FEATS = ['Son of a Butch community', 'Live podcast recordings', 'Global feed + Claude’s tour updates', 'Live webinars + Premier Sessions', 'Academy home basecamp',
-         'Basecamp Spotlights', 'Global Junior Basecamp', 'Private coaching with Claude + Ryan',
-         'Elite Basecamp: conferences with the 8 members', 'RC Greenlight Data Services']
-def tier(pos, flag, name, pitch, price, note, cta, yes, primary, key):
-    return {'pos': pos, 'flag': flag, 'name': name, 'pitch': pitch, 'price': price, 'note': note, 'cta': cta,
-            'primary': primary, 'secondary': not primary, 'key': key,
-            'feats': [{'t': f, 'yes': bool(y), 'no': not y} for f, y in zip(FEATS, yes)]}
+def tier(pos, flag, name, pitch, key, note, cta, primary, feats):
+    return {'pos': pos, 'flag': flag, 'name': name, 'pitch': pitch, 'price': usd(PRICE[key]), 'note': note, 'cta': cta, 'annual': yearly(key),
+            'primary': primary, 'secondary': not primary, 'key': key, 'feats': [{'t': f, 'yes': True, 'no': False} for f in feats]}
 
 _ev = next_event() or NO_EVENT
 _rec = next_event(rec=True)
@@ -299,32 +301,29 @@ ctx = {
     'shots': [{'n': str(i + 1), 'club': s[0], 'carry': '%dY' % s[6], 'off': ('R' if s[7] > 0 else 'L' if s[7] < 0 else '') + str(abs(s[7])),
                'active': False, 'inactive': True} for i, s in enumerate(SHOTS)],
     'podPerks': [
-        {'n': '1', 't': 'Live recordings.', 'd': 'Watch CH3 and the guest record the episode, before it drops.'},
-        {'n': '2', 't': 'Episode threads.', 'd': 'Talk it through with the rest of the community.'},
-        {'n': '3', 't': 'The global feed.', 'd': 'What Claude, the coaches and the academies are posting, in one place.'},
-        {'n': '4', 't': 'Ask the next guest.', 'd': 'Submit questions before we record.'},
+        {'n': '1', 't': 'Every episode first.', 'd': '150+ episodes in one feed, and members get the new ones first.'},
+        {'n': '2', 't': 'Live recordings.', 'd': 'Watch Claude and his guests record the show, before it drops.'},
+        {'n': '3', 't': 'Ask Claude and the guest.', 'd': 'Post your question. The most-liked ones go to the top of the list.'},
+        {'n': '4', 't': 'The Global Basecamp too.', 'd': 'Claude’s updates from tour, and posts from the coaches at every academy.'},
     ],
     'regions': [],  # rebuilt below as a CSS-only picker
     'eliteLeft': str(ELITE_LEFT),
     'seatBar': raw(''.join('<span style="flex:1;height:10px;background:%s"></span>' % ('rgba(255,255,255,.3)' if i < 8 - ELITE_LEFT else '#fff') for i in range(8))),
     'tiers': [
-        tier('SB', '2 WEEKS FREE', 'Pod Community', 'Watch and hear every Son of a Butch episode first, and join the live recordings.', '$9',
-             'Free for 2 weeks, then $9/month.', 'START FREE', [1, 1, 1, 0, 0, 0, 0, 0, 0, 0], False, 'pod'),
-        tier('JB', 'JUNIORS', 'Junior Basecamp', 'Everything in Premier, plus the Global Junior Basecamp: juniors from every CH3 academy in one place.', '$69',
-             'Ages 13–19. Premier access at a junior price.', 'JOIN THE JUNIOR BASECAMP', [1, 1, 1, 1, 1, 1, 1, 0, 0, 0], False, 'junior'),
-        tier('PS', 'MOST POPULAR', 'Premier', 'The full basecamp. Your home basecamp, or the one closest to you, plus everything global.', '$99',
-             'Includes your academy’s home basecamp.', 'GO PREMIER', [1, 1, 1, 1, 1, 1, 0, 0, 0, 0], True, 'premier'),
-        tier('EB', 'LIMITED · BY APPLICATION', 'Elite', 'Private coaching with Claude Harmon III and Ryan Crysler, plus RC Greenlight Data Services. Eight members, by application.', '$999',
-             'Limited to 8 members.', 'APPLY FOR ELITE', [1, 1, 1, 1, 1, 1, 0, 1, 1, 1], False, 'elite'),
+        tier('SB', 'FOUNDING RATE', 'Pod Community', 'For listeners. The podcast basecamp, live recordings and Claude’s tour updates.', 'pod',
+             'Founding rate. First 2 weeks free.', 'START FREE', False,
+             ['Son of a Butch Basecamp', 'Global Basecamp', 'Live podcast recordings', '150+ episodes in one feed']),
+        tier('JB', 'FOUNDING RATE', 'Junior', 'For players aged 13 to 19. Everything in Premier, plus a basecamp just for juniors.', 'junior',
+             'Founding rate. First 2 weeks free.', 'JOIN THE JUNIOR BASECAMP', False,
+             ['Junior Basecamp', 'Everything in Premier', 'Junior nights with Claude', 'Parents join free']),
+        tier('PS', 'FOUNDING RATE', 'Premier', 'For players who want coaching. Your home basecamp and its coaches, plus everything in Pod.', 'premier',
+             'Founding rate. First 2 weeks free.', 'GO PREMIER', True,
+             ['Your home basecamp', 'Everything in Pod Community', 'Live webinars + Basecamp Spotlights', 'Premier Sessions as they open']),
+        tier('EB', 'FOUNDING RATE', 'Elite', 'For players who want private coaching with Claude Harmon III and Ryan Crysler. By application.', 'elite',
+             'Founding rate. Limited to 8 members.', 'APPLY FOR ELITE', False,
+             ['Elite Basecamp, 8 members', 'Everything in Premier', 'Private coaching with Claude + Ryan', 'RC Greenlight Data Services']),
     ],
 }
-
-# three cards side by side (Pod, Premier, Elite); the Junior Basecamp gets its own bar under them
-JUNIOR_TIER = [tr for tr in ctx['tiers'] if tr['key'] == 'junior'][0]
-ctx['tiers'] = [tr for tr in ctx['tiers'] if tr['key'] != 'junior']
-ANNUAL = {'pod': 'or $90/year · 2 months free', 'premier': 'or $990/year · 2 months free', 'elite': 'or $9,990/year · 2 months free'}
-for tr in ctx['tiers']:
-    tr['annual'] = ANNUAL[tr['key']]
 
 # ---- template renderer ----
 EXPR = re.compile(r'\{\{\s*([\w.]+)\s*\}\}')
@@ -472,7 +471,7 @@ def cta_html(key=None, label=None, extra=''):
 # every "join" button: one wording, and in beta a pre-filled invite email (Elite: an application)
 JOIN_TEXT = {'START 2 WEEKS FREE': None, 'SAVE MY SEAT — FREE': None, 'GET IN THE FEED — 2 WEEKS FREE': None,
              'UNLOCK THE FULL SESSION — PREMIER': 'premier', 'JOIN THE POD COMMUNITY — 2 WEEKS FREE': 'pod',
-             'START FREE': 'pod', 'GO PREMIER': 'premier'}
+             'START FREE': 'pod', 'GO PREMIER': 'premier', 'JOIN THE JUNIOR BASECAMP': 'junior'}
 joined = 0
 for a in page.find_all('a'):
     label = a.get_text(strip=True)
@@ -482,11 +481,6 @@ for a in page.find_all('a'):
     elif label == 'APPLY FOR ELITE':
         a['href'] = join_url('elite'); add_class(a, 'ch3-join'); joined += 1
 assert joined >= 11, joined
-# the Junior Basecamp banner in the academies section is one big link
-jb = [a for a in page.find_all('a') if 'JOIN THE JUNIOR BASECAMP' in a.get_text(' ', strip=True)]
-assert len(jb) == 1
-jb[0]['href'] = join_url('junior')
-
 # sections by name
 site_sections = {s.get('id'): s for s in page.find_all('section') if s.get('id')}
 hero = [s for s in page.find_all('section') if s.find('h1')][0]; hero['id'] = 'top'
@@ -510,7 +504,7 @@ coaches = node(
         % (code, H.escape(name), H.escape(role)) for code, name, role in COACHES))
 
 # how it works, in three steps
-STEPS = [('01', 'Pick your academy', 'Your home basecamp is the CH3 academy closest to where you live: TeamFLO for the Americas, '
+STEPS = [('01', 'Pick your basecamps', 'Here for the podcast? Start with the Pod Community. Want coaching? Your home basecamp is the CH3 academy closest to where you live: TeamFLO for the Americas, '
           'CH3 Dubai for Europe, the Middle East and Africa, CH3 Thailand for Asia and the Pacific.'),
          ('02', 'Request your invite', 'TeamCH3 is in beta with the CH3 academies. Tell us your name, home city and membership, '
           'and we’ll send your invite.') if BETA else
@@ -532,21 +526,23 @@ how = node(
                 '<div style="font:400 18px/1.4 \'Barlow Condensed\';color:#536676;margin-top:12px">%s</div></div>'
                 % (n, H.escape(t), H.escape(d)) for n, t, d in STEPS),
         cta_html(),
-        'No email app? Write to %s.' % INVITE_EMAIL if BETA else '2 weeks free, then from $9/month. Cancel any time before day 14.'))
+        'No email app? Write to %s.' % INVITE_EMAIL if BETA else '2 weeks free, then founding rates from $9/month. Cancel any time before day 14.'))
 
-# Junior Basecamp: its own bar under the three membership cards
+# which basecamps come with which membership
+MATRIX = [('Global Basecamp', 1, 1, 1, 1), ('Son of a Butch Basecamp', 1, 1, 1, 1), ('Home basecamp: Dubai, Thailand or TeamFLO', 0, 1, 1, 1),
+          ('Junior Basecamp', 0, 1, 0, 0), ('Elite Basecamp', 0, 0, 0, 1)]
 grid = find_style('div', 'grid-template-columns:repeat(auto-fit,minmax(270px,1fr))')
 grid.insert_after(node(
-    '<div class="ch3-junior-bar" style="margin-top:3px;background:#C9432F;color:#fff;display:grid;grid-template-columns:minmax(0,1fr) auto;'
-    'gap:24px;align-items:center;padding:26px 28px">'
-    '<div><div style="font:600 13px/1 \'Barlow Condensed\';letter-spacing:.14em;color:#FFD9D1">JUNIORS 13–19 · PARENTS JOIN FREE</div>'
-    '<div style="font:400 34px/1 Anton,sans-serif;text-transform:uppercase;margin-top:10px">Junior Basecamp · $69/month</div>'
-    '<div style="font:400 18px/1.35 \'Barlow Condensed\';margin-top:8px;max-width:720px">Everything in Premier, plus the juniors-only '
-    'Junior Basecamp with the CH3 coaches from every academy. Or $690/year, 2 months free.</div></div>'
-    '%s</div>' % cta_html('junior', extra=';background:#253746;white-space:nowrap')))
+    '<div class="ch3-matrix" style="margin-top:40px"><table><caption>Which basecamps do you get?</caption>'
+    '<thead><tr><th scope="col">Basecamp</th><th scope="col">Pod</th><th scope="col">Junior</th><th scope="col">Premier</th><th scope="col">Elite</th></tr></thead><tbody>%s</tbody></table></div>'
+    % ''.join('<tr><th scope="row">%s</th>%s</tr>' % (H.escape(row[0]), ''.join(
+        '<td>%s</td>' % ('<span class="y" role="img" aria-label="Included">✓</span>' if v else '<span class="n" role="img" aria-label="Not included">–</span>') for v in row[1:])) for row in MATRIX)))
 
 # FAQ (the same questions go into the page's structured data for search)
 FAQ = [
+    ('Is the podcast a basecamp too?',
+     'Yes. Son of a Butch has its own basecamp, with 150+ episodes in one feed, live recordings with Claude and his guests, and a place to post your questions. '
+     'It comes with every membership. The Pod Community is the way to join it on its own, together with the Global Basecamp.'),
     ('Do I need to live near a CH3 academy?',
      'No. TeamCH3 is online. You join the home basecamp closest to where you live (TeamFLO for the Americas, CH3 Dubai for Europe, '
      'the Middle East and Africa, CH3 Thailand for Asia and the Pacific) and train with its coaches from wherever you are.'),
@@ -556,7 +552,7 @@ FAQ = [
     ('How does the free trial work?',
      'Every membership except Elite starts with 2 weeks free. Cancel before day 14 and you pay nothing. After that it renews monthly, or yearly if you chose annual.'),
     ('What does it cost?',
-     'Pod Community is $9 a month, Junior Basecamp $69, Premier $99 and Elite $999. Pay for the year and you get 12 months for the price of 10. '
+     'At launch, Pod Community is %s a month, Junior %s, Premier %s and Elite %s. These are founding rates. Pay for the year and you get 12 months for the price of 10. ' % tuple(usd(PRICE[k]) for k in ('pod', 'junior', 'premier', 'elite')) +
      'Every membership except Elite starts with 2 weeks free.'),
     ('What’s the difference between Premier and Elite?',
      'Premier is the full basecamp: your home academy, the live webinars, Basecamp Spotlights, Premier Sessions and everything global. '
@@ -583,9 +579,55 @@ faq = node(
         INVITE_EMAIL, cta_html(),
         ''.join('<details class="ch3-faq"><summary>%s</summary><p>%s</p></details>' % (H.escape(q), H.escape(a)) for q, a in FAQ)))
 
-# the order: golf first, then Claude, then the decision
-order = [hero, coaches, how, site_sections['grid'], site_sections['session'], site_sections['basecamp'],
-         site_sections['feed-preview'], site_sections['pod'], site_sections['tiers'], faq, final, footer]
+# ---- the basecamps: every basecamp, what's in it, and which membership opens it (Ryan, Dec 30) ----
+BASECAMPS = [
+    # code, eyebrow, name, who runs it, photo slot key or image, perks, who gets in, membership key, look
+    ('SB', 'OPEN TO EVERY MEMBER', 'Son of a Butch Basecamp', 'With Claude Harmon III + guests', CDN + 'l8a3ec8pkhpblfiksomztbdim55k', '50% 30%', 'Claude Harmon III at the podcast microphone',
+     ['150+ podcast episodes in one feed, new ones first', 'Live recordings with Claude and special guests', 'Post your questions for the next show'],
+     'EVERY MEMBERSHIP', 'pod', 'or'),
+    ('GB', 'OPEN TO EVERY MEMBER', 'Global Basecamp', 'With Claude and every CH3 coach', CDN + 'd85q2vrd3kilwhzo17w9x39764zx', '22% 22%', 'Claude Harmon III range-side at a tour event, in a CH3 cap',
+     ['Claude’s updates and round reports from tour', 'Playing lessons and development sessions with Claude', 'Members and coaches from all three academies'],
+     'EVERY MEMBERSHIP', 'pod', 'nv'),
+    ('FL', 'HOME BASECAMP · THE AMERICAS', 'TeamFLO', 'Head Coach Ryan Crysler', 'acad-teamflo', '50% 44%', None,
+     ['The daily 2027 practice session, Tuesday to Friday from January 5', 'Live Round Defense: players explain every decision', 'The 2027 America, Europe and Asia pathway guides'],
+     'JUNIOR, PREMIER + ELITE', 'premier', 'wh'),
+    ('DU', 'HOME BASECAMP · EUROPE, MIDDLE EAST + AFRICA', 'CH3 Dubai', 'Head Coach Mike Bolt', 'acad-dubai', '50% 72%', None,
+     ['The academy newsletter: what the squad is working on', 'Practice challenges from the coaches', 'The 2027 Europe pathway guide'],
+     'JUNIOR, PREMIER + ELITE', 'premier', 'wh'),
+    ('TH', 'HOME BASECAMP · ASIA + PACIFIC', 'CH3 Thailand', 'Head Coach Joe Marshall', 'acad-thailand', '50% 45%', None,
+     ['Course strategy with Joe and the Thailand coaches', 'A look at how the squad trains', 'The 2027 Asia pathway guide'],
+     'JUNIOR, PREMIER + ELITE', 'premier', 'wh'),
+    ('JB', 'PLAYERS AGED 13 TO 19', 'Junior Basecamp', 'With the coaches from every academy', 'junior-paddock', '50% 50%', None,
+     ['Juniors from Dubai, Thailand and TeamFLO in one place', 'The daily TeamFLO season session and junior nights with Claude', 'Juniors only. Parents get their own space, free'],
+     'JUNIOR', 'junior', 'nv'),
+    ('EB', 'EIGHT MEMBERS · BY APPLICATION', 'Elite Basecamp', 'With Claude Harmon III + Ryan Crysler', 'session-cam', '50% 44%', None,
+     ['Private coaching with Claude and Ryan', 'Exclusive conferences with the 8 members', 'RC Greenlight Data Services on your rounds'],
+     'ELITE', 'elite', 'dk'),
+]
+def bc_card(b):
+    code, eyebrow, name, who, img, pos, alt, perks, access, key, look = b
+    if img in SLOT_IMG: img, alt = SLOT_IMG[img][0], SLOT_IMG[img][1]
+    photo = '<div class="bc-ph"><img src="%s" alt="%s" loading="lazy" style="object-position:%s"></div>' % (img, H.escape(alt), pos) if img else ''
+    return ('<article class="bc bc-%s bc-%s">%s<div class="bc-in"><div class="bc-eb"><span>%s</span>%s</div><h3>%s</h3><div class="bc-who">%s</div>'
+            '<ul>%s</ul><div class="bc-ft"><span>%s</span><a href="#tiers" aria-label="%s">%s</a></div></div></article>') % (
+        look, code.lower(), photo, code, H.escape(eyebrow), H.escape(name), H.escape(who), ''.join('<li>%s</li>' % H.escape(x) for x in perks),
+        H.escape(access), H.escape('See memberships that include ' + name),
+        'APPLY →' if key == 'elite' else 'JUNIOR %s · PREMIER %s →' % (usd(PRICE['junior']), usd(PRICE['premier'])) if key == 'premier'
+        else '%s%s/MONTH →' % ('FROM ' if key == 'pod' else '', usd(PRICE[key])))
+region_box = page.find('div', class_='ch3-region-box').extract()
+basecamps = node(
+    '<section id="basecamp" class="ch3-sec" style="background:#F2F4F6;color:#253746;padding:110px 40px"><div style="max-width:1280px;margin:0 auto">'
+    '<div style="font:600 15px/1 \'Barlow Condensed\';letter-spacing:.18em;color:#C9432F">THE BASECAMPS · WHAT YOU GET IN EACH ONE</div>'
+    '<h2 style="margin:14px 0 0;font:400 clamp(48px,6vw,84px)/.92 Anton,sans-serif;text-transform:uppercase">Seven basecamps.<br><span style="color:#E04E39">One team.</span></h2>'
+    '<p style="margin:20px 0 0;font:400 21px/1.35 \'Barlow Condensed\';max-width:700px;color:#384B5B">Every member gets the Son of a Butch podcast basecamp and the Global Basecamp. '
+    'Junior, Premier and Elite add a home basecamp with its own coaches. Juniors and Elite members get one more of their own.</p>'
+    '<div class="bc-grid">%s</div><div class="bc-region"></div></div></section>' % ''.join(bc_card(b) for b in BASECAMPS))
+basecamps.find('div', class_='bc-region').append(region_box)
+
+# the order: who, which basecamps, the podcast basecamp, a look inside, how, the decision
+# left out: 'grid' (merged into the basecamp cards) and 'session' (sample numbers, no real session behind it yet)
+order = [hero, coaches, basecamps, site_sections['pod'], site_sections['feed-preview'], how, site_sections['tiers'], faq, final, footer]
+for k in ('grid', 'session', 'basecamp'): site_sections[k].extract()
 for el in order:
     if el.parent is not None: el.extract()
 for el in order:
@@ -595,7 +637,8 @@ for el in order:
 nav = find_style('nav', 'display:flex;gap:26px')
 links = {a['href']: a for a in nav.find_all('a')}
 nav.clear()
-for href in ('#grid', '#session', '#basecamp', '#pod', '#tiers'):
+links['#basecamp'].string = 'THE BASECAMPS'
+for href in ('#basecamp', '#pod', '#tiers'):
     nav.append(links[href])
 faq_link = node(str(links['#tiers']).replace('#tiers', '#faq').replace('MEMBERSHIP', 'FAQ'))
 nav.append(faq_link)
@@ -606,9 +649,15 @@ premier.insert_after(node('<a href="#tiers" style="color:#A6B1BA">Junior Basecam
 log_in.insert_before(node('<a href="#faq" style="color:#A6B1BA">FAQ</a>'))
 log_in.insert_before(node('<a href="%s" style="color:#A6B1BA">%s</a>' % (H.escape(join_url()), 'Request an invite' if BETA else 'Start 2 weeks free')))
 
+# links to sections that moved into the basecamps section
+for a in page.find_all('a', href=True):
+    if a['href'] in ('#grid', '#session'): a['href'] = '#basecamp'
+    if a.get_text(strip=True) == 'WATCH THE RANGE SESSION': a.string = 'EXPLORE THE BASECAMPS'
+    if a.get_text(strip=True) == 'Live recordings': a['href'] = '#pod'
+
 # structured data for search: who we are, and the FAQ
 LD = json.dumps({'@context': 'https://schema.org', '@graph': [
-    {'@type': 'Organization', 'name': 'TeamCH3', 'url': 'https://ch3.circle.so/', 'logo': CDN + 'rrxvgyqulo15uln4o8y0t7bqi3f5',
+    {'@type': 'Organization', 'name': 'TeamCH3', 'url': 'https://www.teamch3.com/', 'logo': CDN + 'rrxvgyqulo15uln4o8y0t7bqi3f5',
      'description': 'Online golf coaching from Claude Harmon III and the CH3 academies in Dubai, Thailand and Florida.'},
     {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in FAQ]},
 ]}, ensure_ascii=False)
@@ -623,7 +672,44 @@ SALES_CSS = r'''
 #ch3-site .ch3-faq summary:focus-visible{outline:2px solid #E04E39;outline-offset:4px}
 #ch3-site .ch3-faq p{margin:0 0 22px;font:400 19px/1.45 'Barlow Condensed';color:#536676;max-width:720px}
 #ch3-site a.ch3-cta:hover{background:#C9432F!important;color:#fff!important}
-#ch3-site .ch3-junior-bar a.ch3-cta:hover{background:#111A22!important}
+#ch3-site .bc-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:48px}
+#ch3-site .bc{grid-column:span 2;display:flex;flex-direction:column;border-radius:8px;overflow:hidden;background:#fff;color:#253746;box-shadow:0 1px 0 #CDD4DA}
+#ch3-site .bc-sb,#ch3-site .bc-gb,#ch3-site .bc-jb,#ch3-site .bc-eb{grid-column:span 3}
+#ch3-site .bc-or{background:#C9432F;color:#fff}#ch3-site .bc-nv{background:#253746;color:#fff}#ch3-site .bc-dk{background:#111A22;color:#fff}
+#ch3-site .bc-ph{height:210px;overflow:hidden}#ch3-site .bc-sb .bc-ph,#ch3-site .bc-gb .bc-ph{height:260px}
+#ch3-site .bc-ph img{display:block;width:100%;height:100%;object-fit:cover}
+#ch3-site .bc-in{display:flex;flex-direction:column;flex:1;padding:24px 26px 0}
+#ch3-site .bc .bc-eb{display:flex;align-items:center;gap:10px;font:600 13px/1.2 'Barlow Condensed';letter-spacing:.12em;color:#536676}
+#ch3-site .bc .bc-eb span{font:400 18px/1 Anton,sans-serif;letter-spacing:0;color:#C9432F}
+#ch3-site .bc-or .bc-eb,#ch3-site .bc-or .bc-eb span{color:#fff}
+#ch3-site .bc-nv .bc-eb,#ch3-site .bc-dk .bc-eb{color:#CDD4DA}#ch3-site .bc-nv .bc-eb span,#ch3-site .bc-dk .bc-eb span{color:#F47C67}
+#ch3-site .bc h3{margin:12px 0 0;font:400 42px/1 Anton,sans-serif;text-transform:uppercase;color:inherit}
+#ch3-site .bc-who{margin-top:8px;font:600 18px/1.3 'Barlow Condensed'}
+#ch3-site .bc ul{list-style:none;margin:18px 0 24px;padding:0;display:flex;flex-direction:column;gap:10px}
+#ch3-site .bc li{position:relative;margin:0;padding:0 0 0 26px;font:400 19px/1.3 'Barlow Condensed'}
+#ch3-site .bc li::before{content:"✓";position:absolute;left:0;top:0;font:700 17px/1.45 'Barlow Condensed';color:#C9432F}
+#ch3-site .bc-or li::before{color:#fff}#ch3-site .bc-nv li::before,#ch3-site .bc-dk li::before{color:#F47C67}
+#ch3-site .bc-ft{margin:auto -26px 0;padding:17px 26px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-top:1px solid #CDD4DA;font:600 14px/1.2 'Barlow Condensed';letter-spacing:.1em}
+#ch3-site .bc-or .bc-ft{border-color:rgba(255,255,255,.35)}#ch3-site .bc-nv .bc-ft,#ch3-site .bc-dk .bc-ft{border-color:#384B5B}
+#ch3-site .bc-or .bc-ft a{color:#fff}#ch3-site .bc-nv .bc-ft a,#ch3-site .bc-dk .bc-ft a{color:#F47C67}
+#ch3-site .bc-ft a:hover{text-decoration:underline}
+#ch3-site .bc-region{margin-top:16px}
+#ch3-site .ch3-matrix table{width:100%;border-collapse:collapse;background:#1E2D3A;color:#fff;table-layout:fixed;margin:0;border:0}
+#ch3-site .ch3-matrix caption{caption-side:top;text-align:left;padding:0 0 16px;font:400 32px/1 Anton,sans-serif;text-transform:uppercase;color:#fff}
+#ch3-site .ch3-matrix th,#ch3-site .ch3-matrix td{padding:15px 12px;text-align:center;border:0;border-bottom:1px solid #384B5B;font:600 18px/1.25 'Barlow Condensed';color:#fff;background:transparent}
+#ch3-site .ch3-matrix thead th{font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:#CDD4DA}
+#ch3-site .ch3-matrix th:first-child{text-align:left;padding-left:24px;width:40%}
+#ch3-site .ch3-matrix .y{color:#F47C67;font-weight:700;font-size:22px}#ch3-site .ch3-matrix .n{color:#A6B1BA}
+@media (max-width:980px){
+#ch3-site .bc-grid{grid-template-columns:minmax(0,1fr)}
+#ch3-site .bc,#ch3-site .bc-sb,#ch3-site .bc-gb,#ch3-site .bc-jb,#ch3-site .bc-eb{grid-column:auto}
+}
+@media (max-width:520px){
+#ch3-site .bc h3{font-size:36px}
+#ch3-site .ch3-matrix th,#ch3-site .ch3-matrix td{padding:13px 3px;font-size:16px}
+#ch3-site .ch3-matrix thead th{font-size:12px;letter-spacing:.04em}
+#ch3-site .ch3-matrix th:first-child{padding-left:12px;width:38%}
+}
 @media (max-width:1100px){
 #ch3-site .ch3-coach-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
 }
@@ -633,7 +719,6 @@ SALES_CSS = r'''
 #ch3-site #faq{padding:72px 16px!important}
 #ch3-site .ch3-how-grid,#ch3-site .ch3-faq-grid{grid-template-columns:minmax(0,1fr)!important;gap:28px!important}
 #ch3-site .ch3-how-grid{gap:3px!important}
-#ch3-site .ch3-junior-bar{grid-template-columns:minmax(0,1fr)!important}
 #ch3-site .ch3-h1-sub{font-size:17px!important}
 }
 @media (max-width:520px){
@@ -655,17 +740,10 @@ hook('div', 'padding:96px 40px 150px', 'ch3-hero-grid')
 hook('section', 'padding:110px 40px', 'ch3-sec')
 hook('section', 'padding:120px 40px', 'ch3-sec')
 hook('div', 'grid-template-columns:repeat(auto-fit,minmax(380px,1fr))', 'ch3-pod-grid')
-hook('div', 'grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr))', 'ch3-session-grid')
-hook('div', 'grid-template-columns:repeat(5,minmax(0,1fr));gap:2px', 'ch3-readouts')
-hook('div', 'position:relative;min-height:560px', 'ch3-video')
-hook('div', 'grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))', 'ch3-academies')
 hook('div', 'grid-template-columns:minmax(0,1fr) 260px', 'ch3-feed-grid')
 hook('div', 'grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)', 'ch3-elite')
 hook('div', 'grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr))', 'ch3-footer-grid')
 hook('div', 'grid-template-columns:repeat(4,minmax(0,1fr));gap:2px', 'ch3-count')
-for a in page.find_all('a'):
-    if 'min-height:420px' in a.get('style', ''): add_class(a, 'ch3-offer')
-hook('div', 'position:relative;min-height:300px;margin:22px 22px 22px 0', 'ch3-junior-photo')
 hook('footer', 'padding:56px 40px 40px', 'ch3-foot')
 
 # ---- pinned bars: nav + live strip in one wrapper, CSS sticky with a script fallback for builder hosts ----
@@ -786,20 +864,6 @@ q('[data-ch3-until]').forEach(function(e){if(Date.now()>Date.parse(e.getAttribut
   if(d.clockTz)ban.querySelectorAll('[data-tz]').forEach(function(e){e.setAttribute('data-tz',d.clockTz)});
  }).catch(function(){})})();
 tick();setInterval(tick,1000);
-var S=SHOTS_JSON,cur=CUR_JSON,sub=0,playing=true;
-function pos(sh){var rel=sh[0]==='DRIVER'?sh[6]-291:sh[0]==='WEDGE'?sh[6]-95:sh[6]-Number(sh[1])-2;return[(50+sh[7]*4.5)+'%',(50-rel*9)+'%']}
-function set(k,t){q('[data-ch3="'+k+'"]').forEach(function(e){e.textContent=t})}
-function show(i){cur=i;sub=0;var sh=S[i];
- set('shot-num',i+1);set('club',sh[0]);set('target',sh[1]);set('cue',sh[8]);
- set('ro-cs',sh[2].toFixed(1));set('ro-bs',sh[3].toFixed(1));set('ro-la',sh[4].toFixed(1));set('ro-sp',sh[5].toLocaleString('en-US'));set('ro-carry',sh[6]);
- q('.ch3-shot').forEach(function(b,j){b.classList.toggle('is-active',j===i)});
- var box=root.querySelector('[data-ch3="dots"]');if(box){var h='';for(var j=0;j<=i;j++){var L=j===i,xy=pos(S[j]);h+='<span data-ch3-dot="'+j+'" style="position:absolute;left:'+xy[0]+';top:'+xy[1]+';width:'+(L?16:10)+'px;height:'+(L?16:10)+'px;border-radius:8px;background:'+(L?'#E04E39':'#fff')+';opacity:'+(L?1:.55)+';border:'+(L?'2px solid #fff':'none')+';transform:translate(-50%,-50%)"></span>'}box.innerHTML=h}
- bar();}
-function bar(){var b=root.querySelector('[data-ch3="progress"]');if(b)b.style.width=((sub+1)/6*100)+'%'}
-q('.ch3-shot').forEach(function(b){b.addEventListener('click',function(){show(Number(b.getAttribute('data-ch3-shot')))})});
-var pb=root.querySelector('[data-ch3="play"]');if(pb)pb.addEventListener('click',function(){playing=!playing;set('play-label',playing?'PAUSE':'PLAY')});
-var still=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;if(still){playing=false;set('play-label','PLAY')}
-setInterval(function(){if(!playing)return;sub++;if(sub>=6){show((cur+1)%S.length)}else bar()},500);
 var bars=root.querySelector('.ch3-bars'),mark=root.querySelector('.ch3-bars-mark');
 if(bars&&mark){
  var frame=null,pdoc=null;
@@ -817,7 +881,7 @@ if(bars&&mark){
  place();
 }
 })();
-'''.replace('EVENTS_JSON', json.dumps([list(e) for e in EVENTS])).replace('SHOTS_JSON', json.dumps([list(s) for s in SHOTS])).replace('CUR_JSON', str(CUR)).replace('FEED_URL', json.dumps(FEED))
+'''.replace('EVENTS_JSON', json.dumps([list(e) for e in EVENTS])).replace('FEED_URL', json.dumps(FEED))
 
 head = ('<!-- TeamCH3 membership page · for Circle\'s website builder · built Oct 15 2026 from "TeamCH3_Membership_Site_1.html".\n'
         'Paste everything into one custom HTML / code block. Images are hosted on Circle (assets-v2.circle.so).\n'

@@ -60,6 +60,11 @@ Detailed history lives in `teamch3-circle/STATUS.md` (read it first when resumin
   Son Of A Butch Podcast + live recordings, live events, Premier Sessions, Ask CH3 (AI coach; its member link is
   not set yet) and posting to the coaches.
 
+## Main website (membership page)
+- `teamch3-circle/membership-page/build_paste.py`; prices in `PRICE`, basecamp cards in `BASECAMPS`, `EVENTS` + `LATEST_EPISODE` to refresh before each paste. Ryan pastes the .txt into Circle.
+- Redesigned Dec 30: seven basecamps with perks first (the podcast is a basecamp too), then the podcast section, feed, how it works, membership, FAQ.
+- No Cam Smith on the main website for now (Ryan). Graphics saved in `membership-page/saved-sections/cam-smith-range-session/`. Cam posts inside Circle stay.
+
 ## Recent work log
 - Dec 29: full TeamFLO season (84 daily posts) cross-posted to Junior Basecamp (Days 1-4 live, 5-84 scheduled 6am ET). Edits to a TeamFLO season post must be repeated on its Junior copy; ids in `teamch3-circle/teamflo-games/season/publish/results_circle_junior.jsonl`.
 - Dec 17: TeamFLO coaches Jason Sedan (jason@oncourse.golf, 103469208), Matt Gallant (mdgallant18@gmail.com, 103469209), Josh Littell (josh@jlrehabfitness.com, 103469211) added via Coaches · TeamFLO (167200).
@@ -76,7 +81,7 @@ Detailed history lives in `teamch3-circle/STATUS.md` (read it first when resumin
 
 ## Open items
 - Payments plan (Dec 30): Circle's built-in Stripe checkout; Stripe NOT connected, no paywalls yet. Coaches, parents and current beta members are free.
-  Juniors: any email, parent pays by card. Pricing research and recommendations: `teamch3-circle/onboarding/pricing-research-2026-12-30.md` . Decided: Pod $9/mo, $90/yr (Dec 30); Junior $69, Elite $999; open: Premier $79 founding rate.
+  Juniors: any email, parent pays by card. Pricing research and recommendations: `teamch3-circle/onboarding/pricing-research-2026-12-30.md` . Decided Dec 30, all FOUNDING RATES: Pod $9/mo, Junior $29, Premier $49, Elite $999; a year = 10 months. Open: do founding members keep their rate for good, and when does it end?
   Parent invites: daily task trig_01WqJ4QLCGwfW8w39Vtr8RMz (main session, 4:41pm ET, approved by Ryan Dec 30). No open Parents link.
 - Live Round Defense event published (Circle Events 39469172, Jan 8 9-11am ET). Website countdown
   updated in `membership-page/build_paste.py` EVENTS; pasted by Ryan Dec 17.

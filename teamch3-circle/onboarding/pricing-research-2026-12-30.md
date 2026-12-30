@@ -1,6 +1,6 @@
 # TeamCH3 pricing research (Dec 30, 2026)
 
-Internal. **Decided Dec 30: Pod is $9/mo, $90/yr.** Junior, Premier and Elite stay as planned; the Premier founding rate is still open.
+Internal. **Decided Dec 30: Pod is $9/mo, $90/yr.** **Then, same day: Junior $29/mo ($290/yr), Premier $49/mo ($490/yr), Elite stays $999/mo ($9,990/yr). Every price is a founding rate.** The table below is the earlier recommendation.
 
 | Tier | Planned | Comparable | Recommendation |
 |---|---|---|---|
