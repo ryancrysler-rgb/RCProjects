@@ -74,6 +74,9 @@ Detailed history lives in `teamch3-circle/STATUS.md` (read it first when resumin
   files in `teamch3-circle/ch3-dubai/newsletter/`. TeamFLO Alumni and Elite Team one-pagers built.
 
 ## Open items
+- Payments plan (Dec 30): Circle's built-in Stripe checkout; Stripe NOT connected, no paywalls yet. Coaches, parents and current beta members are free.
+  Juniors: any email, parent pays by card. Pricing research and recommendations: `teamch3-circle/onboarding/pricing-research-2026-12-30.md` (Ryan to decide).
+  Parent invites run daily from the main session (scheduled task "Invite parents of new juniors (free)"); no open Parents link.
 - Live Round Defense event published (Circle Events 39469172, Jan 8 9-11am ET). Website countdown
   updated in `membership-page/build_paste.py` EVENTS; pasted by Ryan Dec 17.
 - Buffer (@teamflogolf, 7am ET): "TeamFLO Returns" announcement scheduled Dec 31; "Three Pathways" carousel scheduled Jan 1
