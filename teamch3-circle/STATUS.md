@@ -375,3 +375,5 @@ Reusable 8.5 x 11 gift card in `gift-cards/` (template, fonts, logos, render scr
 ## Dec 31: Video Library built in Circle (hidden)
 - Space 3004101, 30 video posts, all checked (title, video, thumbnail, date). Waiting on Ryan: look at it, then choose which memberships get access.
 - About 160 podcast episodes have no video in Circle, so they are not in it.
+- Opened Dec 31 to all memberships and coaches and Parents (12 access groups).
+- Podcast in the same style (Ryan asked Dec 31): DRAFT, waiting for his OK. Plan: podcast space 2904208 to cards view, 160 wide thumbnails (`video-library/podcast/thumbs/<post id>.jpg`) as cover images, Omny player embedded in place of the square picture. Nothing changed in the live episodes yet.

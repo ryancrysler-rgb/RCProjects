@@ -1,0 +1,4 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1280,height:720}});
+const [css,l]=require('./podh.json');await p.setContent('<meta charset=utf-8><style>'+css+'</style><div id=x></div>');let mn=200;
+for(const [v,h] of l){const s=await p.evaluate(async h=>{x.innerHTML=h;await document.fonts.ready;await document.fonts.load('400 100px Anton');await document.fonts.load('700 30px B');const t=document.querySelector('h1'),c=document.querySelector('.c');let s=104;t.style.fontSize=s+'px';while(s>40&&(t.scrollWidth>t.clientWidth||t.offsetHeight>450)){s-=4;t.style.fontSize=s+'px'}return s},h);
+if(s<64)console.log('small',v,s);mn=Math.min(mn,s);await p.screenshot({path:`pthumbs/${v}.jpg`,type:'jpeg',quality:86})}console.log('min font',mn);await b.close()})()
