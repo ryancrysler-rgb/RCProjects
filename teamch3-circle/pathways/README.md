@@ -24,3 +24,5 @@ Middle East Pathway (middle-east.jpg), posted Dec 31, 2026 as "2027 Pathway: Mid
 PDF: https://assets-v2.circle.so/4ncm6dr8urdg63il32yqva8rbn30 · image https://assets-v2.circle.so/ull1cgpr8r6yrhorq7zch98s7vet
 Source, cover and Instagram slide in `middle-east/`. Q-School is shown as just "October" (Ryan) until the tour sets dates. Dubai final Apr 1-3 is from the tour site; Dec 14-15 news said Mar 31-Apr 2.
 Dec 31 wording (Ryan): "Train with Mike Bolt and the CH3 Dubai team"; no line sending players to Mike about housing or rates. Buffer slide 6 asset 6b36732735c3e8495656e9ac.
+
+Dec 31 update (Asia, Ryan): "Train with Joe Marshall and the CH3 Thailand team"; the line sending players to Joe about housing and rates is gone. New Circle files: PDF https://assets-v2.circle.so/rjpx64ub3p5hupu0x5sj6sdpdg7p · image https://assets-v2.circle.so/9nlusneex4wfl3mvtv2qxf52lcma, in posts 39465417, 39465418 and 39465527. Buffer slide 4 asset 6b3675b3a48f01aa3e23890f. Source now in `asia/` (needs the brand fonts in `asia/f/` to render); Ryan's artifact still has the old wording.
