@@ -67,6 +67,11 @@ Detailed history lives in `teamch3-circle/STATUS.md` (read it first when resumin
 - Redesigned Dec 30: seven basecamps with perks first (the podcast is a basecamp too), then the podcast section, feed, how it works, membership, FAQ.
 - No Cam Smith on the main website for now (Ryan). Graphics saved in `membership-page/saved-sections/cam-smith-range-session/`. Cam posts inside Circle stay.
 
+## Video Library (Circle space 3004101, built Dec 31)
+- YouTube-style cards space in the Global Basecamp group, 30 videos copied from TeamFLO, Global and the podcast (originals stay put). HIDDEN: in no access group until Ryan says which memberships get it.
+- Playlist topics: TeamFLO sessions 638259, Cam Smith 638260, Sean Fitzpatrick 638261, Ralph Baxley 638262, Podcast episodes 638263, plus the skill topics. Pinned label "Featured" = O'Holleran full session.
+- New video: 1280x720 thumbnail as `cover_image`, embed first then text, original `published_at`, `skip_notifications` true, a playlist topic + skill topics; don't pin (it would replace Featured). Post ids in `teamch3-circle/video-library/posts.json`; thumbnail maker `mk.py` + `r.js` there.
+
 ## Recent work log
 - Dec 30: Seamus O'Holleran full session cross-posted from TeamFLO (39775416) to Global Basecamp (39775804), pinned.
 - Dec 29: full TeamFLO season (84 daily posts) cross-posted to Junior Basecamp (Days 1-4 live, 5-84 scheduled 6am ET). Edits to a TeamFLO season post must be repeated on its Junior copy; ids in `teamch3-circle/teamflo-games/season/publish/results_circle_junior.jsonl`.

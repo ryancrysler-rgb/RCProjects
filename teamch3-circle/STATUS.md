@@ -371,3 +371,7 @@ Reusable 8.5 x 11 gift card in `gift-cards/` (template, fonts, logos, render scr
 - Dec 30: Round Defense Session 1 published in Premier Sessions (5146549).
 - Dec 30: Elite agreement drafted for attorney review (elite-agreement/). No juniors in Elite; visits are solo or coordinated with other Elite members. Elite checkout must become exactly 12 payments before publishing.
 - Dec 30: Seamus O'Holleran full session (TeamFLO post 39775416) cross-posted word for word to Global Basecamp (39775804), pinned; it replaced the Sean Fitzpatrick Development Session pin.
+
+## Dec 31: Video Library built in Circle (hidden)
+- Space 3004101, 30 video posts, all checked (title, video, thumbnail, date). Waiting on Ryan: look at it, then choose which memberships get access.
+- About 160 podcast episodes have no video in Circle, so they are not in it.
