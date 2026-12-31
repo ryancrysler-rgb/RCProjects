@@ -71,6 +71,7 @@ Detailed history lives in `teamch3-circle/STATUS.md` (read it first when resumin
 - YouTube-style cards space in the Global Basecamp group, 30 videos copied from TeamFLO, Global and the podcast (originals stay put). OPEN since Dec 31 to all memberships and coaches (Ryan): in access groups (Pod, Junior x3, Premier x3, Elite, Coaches x3) plus Parents = 12; Claude Harmon added by hand. Any new access group needs it added.
 - Playlist topics: TeamFLO sessions 638259, Cam Smith 638260, Sean Fitzpatrick 638261, Ralph Baxley 638262, Podcast episodes 638263, plus the skill topics. Nothing pinned (Ryan, Dec 31).
 - New video: 1280x720 thumbnail as `cover_image`, embed first then text, original `published_at`, `skip_notifications` true, a playlist topic + skill topics; don't pin. Post ids in `teamch3-circle/video-library/posts.json`; thumbnail maker `mk.py` + `r.js` there.
+- Podcast space 2904208 uses the same cards look (Dec 31). New episode: 1280x720 cover from `video-library/podcast/podmk.py` + `podr.js`, Omny embed first (create_embed on the omny.fm episode URL), then text; pin it as "Latest episode".
 
 ## Recent work log
 - Dec 30: Seamus O'Holleran full session cross-posted from TeamFLO (39775416) to Global Basecamp (39775804), pinned.
