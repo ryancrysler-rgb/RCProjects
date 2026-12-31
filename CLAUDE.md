@@ -99,7 +99,7 @@ Detailed history lives in `teamch3-circle/STATUS.md` (read it first when resumin
   Parent invites: daily task trig_01WqJ4QLCGwfW8w39Vtr8RMz (main session, 4:41pm ET, approved by Ryan Dec 30). No open Parents link.
 - Live Round Defense event published (Circle Events 39469172, Jan 8 9-11am ET). Website countdown
   updated in `membership-page/build_paste.py` EVENTS; pasted by Ryan Dec 17.
-- Buffer (@teamflogolf, 7am ET): "TeamFLO Returns" announcement scheduled Dec 31; "Three Pathways" carousel scheduled Jan 1
+- Buffer (@teamflogolf, 7am ET): "TeamFLO Returns" announcement scheduled Dec 31; "Four Pathways" carousel (Middle East added Dec 31) scheduled Jan 1
   (`season/instagram/make_pathways.py`). Re-check pathway info with Ryan on Dec 31 (reminder trig_01QKKoxK6mAA4Q57bPkmHztM); add a Middle East Pathway (CH3 Dubai base) if enough new info drops, draft to Ryan first.
 - Daily pin scheduled task is trig_011PKv6hVaBzvLoe1PFfAWuv (runs in the main session, which has Circle; Tue-Fri 6:10am ET, acts from Jan 5,
   TeamFLO + Junior Basecamp). Old ones trig_012mVMz9fRoTRu2EQtJgJ9Tz and trig_01KJhcWrCYyNk56VY6hrqMmV are off (no Circle access).
