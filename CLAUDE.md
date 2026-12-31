@@ -69,8 +69,8 @@ Detailed history lives in `teamch3-circle/STATUS.md` (read it first when resumin
 
 ## Video Library (Circle space 3004101, built Dec 31)
 - YouTube-style cards space in the Global Basecamp group, 30 videos copied from TeamFLO, Global and the podcast (originals stay put). HIDDEN: in no access group until Ryan says which memberships get it.
-- Playlist topics: TeamFLO sessions 638259, Cam Smith 638260, Sean Fitzpatrick 638261, Ralph Baxley 638262, Podcast episodes 638263, plus the skill topics. Pinned label "Featured" = O'Holleran full session.
-- New video: 1280x720 thumbnail as `cover_image`, embed first then text, original `published_at`, `skip_notifications` true, a playlist topic + skill topics; don't pin (it would replace Featured). Post ids in `teamch3-circle/video-library/posts.json`; thumbnail maker `mk.py` + `r.js` there.
+- Playlist topics: TeamFLO sessions 638259, Cam Smith 638260, Sean Fitzpatrick 638261, Ralph Baxley 638262, Podcast episodes 638263, plus the skill topics. Nothing pinned (Ryan, Dec 31).
+- New video: 1280x720 thumbnail as `cover_image`, embed first then text, original `published_at`, `skip_notifications` true, a playlist topic + skill topics; don't pin. Post ids in `teamch3-circle/video-library/posts.json`; thumbnail maker `mk.py` + `r.js` there.
 
 ## Recent work log
 - Dec 30: Seamus O'Holleran full session cross-posted from TeamFLO (39775416) to Global Basecamp (39775804), pinned.
