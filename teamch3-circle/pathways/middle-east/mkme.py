@@ -6,11 +6,11 @@ st=[('Top 10','at Q-School got into every event'),('26','players entered the 202
 i=s.index('<div style="display: flex; align-items: center; gap: 12px">');j=s.index('<div style="display: flex; flex-direction: column">\n<h2',i)
 blk=lambda a,b:f'<div style="display: flex; align-items: center; gap: 12px"><div style="font-family: Anton, sans-serif; font-size: 34px; line-height: 1; color: #C9432F; white-space: nowrap">{a}</div><div style="font-size: 14px; line-height: 1.25">{b}</div></div>\n'
 s=s[:i]+''.join(blk(*x) for x in st)+'</div>\n'+s[j:]
-rows=[('Jan 5 – May 28','TeamFLO','21 weeks, 84 sessions. Ask Mike Bolt early about space, housing and rates in Dubai.'),
+rows=[('Jan 5 – May 28','TeamFLO','Build the game: 21 weeks, 84 sessions.'),
 ('Feb 19 – Apr 3','Option: finish the MENA season','Tangier Feb 19–21, Al Ain Mar 23–25 and Mar 27–29, Dubai Apr 1–3. Entries close Feb 1 for Tangier and Feb 28 for the UAE. No status? Ask the tour about a spot first.'),
 ('June – Sept','Compete at home','Play every week you can. Q-School entries were open by early September in 2026.'),
 ('October','MENA Tour Q-School, St. Augustine, Florida','54 holes, at Slammer &amp; Squire in 2026. Places 11 to 20 got some starts. PGA Tour First Stage came a week later, so both can fit.'),
-('Nov – Dec','Base at CH3 Dubai','Train with Mike Bolt. This season opened with three events in Egypt.'),
+('Nov – Dec','Base at CH3 Dubai','Train with Mike Bolt and the CH3 Dubai team. This season opened with three events in Egypt.'),
 ('Early 2028','UAE finish','Leading players also get into the two HotelPlanner Tour events in the UAE.')]
 i=s.index('<div style="display: grid; grid-template-columns: 150px');j=s.index('<div style="display: grid; grid-template-columns: repeat(2',i)
 one=s[i:s.index('<div style="display: grid; grid-template-columns: 150px',i+10)]
