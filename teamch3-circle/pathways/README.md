@@ -18,3 +18,8 @@ Dec 17 update: added "Final Stage: $4,500." to the America handout (same line as
 
 Dec 28 update (Asia): 2027 ADT schedule (5 of 10 events run July 6 – Aug 28, Taiwan and Indonesia), from Ryan's artifact "TeamFLO 2027 pathway handouts" (slug 6f9f6238-2097-4c3c-995d-20ab732105a0, version 1798507879-bf1f). New Circle files: PDF https://assets-v2.circle.so/yf65cy0b8ho7j4p4d6auh59he0p4 · image https://assets-v2.circle.so/xgt91iqw2b7jjh4wcp2hwn7x9lcs, swapped into posts 39465417, 39465418 and 39465527. Buffer Jan 1 carousel slide 4 replaced with asia-instagram.png (asset 6b330df96955cd12553288a5).
 Europe in that artifact matches the posted handout. America in that artifact lacks the "Final Stage: $4,500." line; the posted PDF here is the newer one, so don't export America from the artifact until it is fixed.
+
+Middle East Pathway (middle-east.jpg), posted Dec 31, 2026 as "2027 Pathway: Middle East", pinned, truncation off:
+- TeamFLO Basecamp 39794965 · Coaches' Basecamp 39794967 · CH3 Dubai 39794968
+PDF: https://assets-v2.circle.so/3je8clbzd1kyy8gv0cjrzmu7h1b6 · image https://assets-v2.circle.so/eo68caatn7j8sryxmdmhvak5imrx
+Source, cover and Instagram slide in `middle-east/`. Q-School is shown as just "October" (Ryan) until the tour sets dates. Dubai final Apr 1-3 is from the tour site; Dec 14-15 news said Mar 31-Apr 2.

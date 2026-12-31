@@ -74,6 +74,7 @@ Detailed history lives in `teamch3-circle/STATUS.md` (read it first when resumin
 - Podcast space 2904208 uses the same cards look (Dec 31). New episode: 1280x720 cover from `video-library/podcast/podmk.py` + `podr.js`, Omny embed first (create_embed on the omny.fm episode URL), then text; do NOT pin it (Ryan, Dec 31: no featured posts there).
 
 ## Recent work log
+- Dec 31: Middle East Pathway posted in TeamFLO (39794965), Coaches' (39794967) and CH3 Dubai (39794968); on the Jan 1 Instagram carousel.
 - Dec 30: Seamus O'Holleran full session cross-posted from TeamFLO (39775416) to Global Basecamp (39775804), pinned.
 - Dec 29: full TeamFLO season (84 daily posts) cross-posted to Junior Basecamp (Days 1-4 live, 5-84 scheduled 6am ET). Edits to a TeamFLO season post must be repeated on its Junior copy; ids in `teamch3-circle/teamflo-games/season/publish/results_circle_junior.jsonl`.
 - Dec 17: TeamFLO coaches Jason Sedan (jason@oncourse.golf, 103469208), Matt Gallant (mdgallant18@gmail.com, 103469209), Josh Littell (josh@jlrehabfitness.com, 103469211) added via Coaches · TeamFLO (167200).
