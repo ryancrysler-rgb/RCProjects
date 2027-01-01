@@ -38,3 +38,5 @@ Tuition expected to be $10,000/month, ages 17-19, TeamFLO only. Own rent or a re
 About $90 per program hour at 25.5 hours a week. DeJohn private lessons: $250/hour, $200 juniors (search summary).
 
 Ryan, Jan 1: Sunday and Monday off, so the week is Tue-Sat (5 days). Proposed 26 hours: Tue 5, Wed 6, Thu 5, Fri 5, Sat 5 = about $89 an hour at $10,000/month. Monday is the main ICL day.
+
+Ryan, Jan 1: season is October to May, 8 months = $80,000 (replaces the 10-month totals). With ICL $98,200; plus half a 2 BR for 8 months $106,800; plus a whole 2 BR for 8 months $115,400 ($124,000 on a 12-month lease). IMG boarding with fees $113,200. Four players = $320,000 a season.
