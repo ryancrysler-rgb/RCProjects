@@ -36,3 +36,5 @@ AAP: at least one day off a week. Common rule: weekly hours no more than the pla
 Tuition expected to be $10,000/month, ages 17-19, TeamFLO only. Own rent or a relative; ICL recommended, not included.
 10 months = $100,000. With ICL $118,200; plus half a 2 BR $131,100; plus a whole 2 BR $144,000. IMG boarding with school, housing, meals and new-student fees = $113,200. Saddlebrook post-grad golf only = $45,180 (2025-26).
 About $90 per program hour at 25.5 hours a week. DeJohn private lessons: $250/hour, $200 juniors (search summary).
+
+Ryan, Jan 1: Sunday and Monday off, so the week is Tue-Sat (5 days). Proposed 26 hours: Tue 5, Wed 6, Thu 5, Fri 5, Sat 5 = about $89 an hour at $10,000/month. Monday is the main ICL day.
