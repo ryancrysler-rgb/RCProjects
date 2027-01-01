@@ -8,3 +8,5 @@ Both sheets list the TeamFLO facility (FACILITY in build.py: private coaching ar
 Each programme is a dict in build.py (ALUMNI so far); add more the same way.
 
 - **Alumni** (Dec 15, 2026): limited to 4 players, $2,000/month, practice Tue–Fri, rounds with members when possible, Wednesday TeamFLO Challenge Day (course challenge, Harmon Course + Championship Course, tee times 10am–12pm). Opening Day Jan 5, 2027. TeamFLO digital community included. Contains a price, so it is a handout, not public Circle copy.
+
+- **Collegiate** (Jan 1, 2027): full-time College Golf Preparatory Program, ages 17-19, October to May (8 months), Tue-Sat, $10,000/month, TeamFLO training only. Ryan set the name, price, ages, season and days. The weekly detail, Saturday format and the three college golf plan items are Claude's proposals, to be confirmed by Ryan. No player cap is stated. Contains a price: handout only.

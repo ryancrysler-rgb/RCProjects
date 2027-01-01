@@ -61,7 +61,7 @@ h2{{font:400 25px/1 Anton;text-transform:uppercase;margin:0.13in 0 7px;color:#25
 """
     stats = ''.join(f'<div><div class="v">{e(v)}</div><div class="l">{e(l)}</div></div>' for v, l in p['stats'])
     wk = ''.join(f'<div class="{c}"><b>{e(d)}</b>{t}</div>' for d, t, c in p['week'])
-    fa = ''.join(f'<div class="{"w" if "<b>" in x else ""}">{x if "<b>" in x else e(x)}</div>' for x in FACILITY)
+    fa = ''.join(f'<div class="{"w" if "<b>" in x else ""}">{x if "<b>" in x else e(x)}</div>' for x in p.get('facility', FACILITY))
     dc = ''.join(f'<div><b>{e(h)}</b>{e(t)}</div>' for h, t in FEATURES)
     notes = ''.join(f'<div><span class="lab">{e(h)}</span>{e(t)}</div>' for h, t in p['notes'] + [DATA])
     return f'''<!doctype html><html><head><meta charset="utf-8"><style>{css}</style></head><body><div class="pg">
@@ -70,13 +70,13 @@ h2{{font:400 25px/1 Anton;text-transform:uppercase;margin:0.13in 0 7px;color:#25
 <div class="top"><div class="ph">{f'<span>{e(p["caption"])}</span>' if p.get('caption') else ''}</div><div>
 <div class="eb">{e(p['eyebrow'])}</div><h1>{p['title']}</h1><div class="rule"></div>
 <div class="intro">{p['intro']}</div>
-<div class="od"><div class="d">JAN 5</div><div class="t"><b>Opening Day · 2027</b>{e(p['opening'])}</div></div>
+<div class="od"><div class="d">{p.get('when','JAN 5')}</div><div class="t"><b>{p.get('when_label','Opening Day · 2027')}</b>{e(p['opening'])}</div></div>
 </div></div>
 <div class="stats" style="--n:{len(p['stats'])}">{stats}</div>
-<h2>The <span>week</span></h2><div class="wk">{wk}</div>
+<h2>The <span>week</span></h2><div class="wk"{p.get('wk_style','')}>{wk}</div>
 <div class="notes">{notes}</div>
 <h2>The TeamFLO <span>facility</span></h2><div class="fa">{fa}</div>
-<h2>TeamFLO digital community · <span>included</span></h2><div class="dc">{dc}</div>
+{p.get('extra') or f'<h2>TeamFLO digital community · <span>included</span></h2><div class="dc">{dc}</div>'}
 <div class="ct"><div><b>Ryan Crysler</b>, TeamFLO Head Coach · rcrysler@floridian.cc</div><div class="r">{e(p['cta'])}</div></div>
 </div><div class="ft"><span>TeamFLO · The Floridian</span><span><b>TEAMCH3</b> · {e(p['footer'])}</span></div></div></body></html>'''
 
@@ -114,6 +114,37 @@ ELITE = dict(
     footer='Elite Team',
 )
 
+def cards(title, items, cols=3):
+    return (f'<h2>{title}</h2><div class="dc" style="grid-template-columns:repeat({cols},1fr)">'
+            + ''.join(f'<div><b>{e(h)}</b>{t}</div>' for h, t in items) + '</div>')
+
+COLLEGIATE = dict(
+    eyebrow='College Golf Preparatory Program',
+    title='TeamFLO <span>Collegiate</span>',
+    intro='<b>Full-time golf training for players ages 17 to 19</b> who want to play college golf. Train, compete and prepare with the TeamFLO coaches at The Floridian.',
+    when='OCT – MAY', when_label='The season', opening='Eight months, five days a week. Sunday and Monday off.',
+    stats=[('17–19', 'Ages'), ('Tue–Sat', 'Training days'), ('8 months', 'October to May'), ('$10,000', 'Per month')],
+    facility=FACILITY[:6] + ['<b>Simulators</b> · hundreds of courses', '<b>Harmon Short Course</b> · proving ground'],
+    wk_style=' style="grid-template-columns:1fr 1.35fr 1fr 1fr 1.1fr;gap:8px"',
+    week=[('Tuesday', 'HIGT practice<br>Short game<br>Gym', ''),
+          ('Wednesday', '<i>TeamFLO Challenge Day</i><br>Harmon Course and Championship Course. Tee times 10am–12pm.', 'hi'),
+          ('Thursday', 'HIGT practice<br>Wedges and putting<br>Gym', ''),
+          ('Friday', '<i>Round Defense</i><br>HIGT practice<br>On-course tactics', 'hi'),
+          ('Saturday', 'Tournament or coached qualifying round', '')],
+    notes=[('HIGT', 'High Intensity Golf Training: scripted practice with a purpose.'),
+           ('School', 'Full-time online school fits around training. We recommend ICL Academy.')],
+    extra=cards('The college golf <span>plan</span>', [
+            ('Target schools', 'A list that fits your scores, grades and goals.'),
+            ('Tournament schedule', 'Events that build your record.'),
+            ('Coach outreach', 'A golf résumé and help reaching coaches.')])
+        + cards('What tuition <span>covers</span>', [
+            ('Included', 'TeamFLO coaching and facility, Clippd and RC Greenlight, the college golf plan and the TeamFLO digital community.'),
+            ('Arranged by the family', 'Housing (with a relative or a rental nearby), meals, school tuition, transportation, tournament entry and travel.')], 2),
+    cta='Ask about a place for next season.',
+    footer='Collegiate',
+)
+
 if __name__ == '__main__':
+    open('collegiate.html', 'w').write(page(COLLEGIATE))
     open('alumni.html', 'w').write(page(ALUMNI))
     open('elite.html', 'w').write(page(ELITE))
