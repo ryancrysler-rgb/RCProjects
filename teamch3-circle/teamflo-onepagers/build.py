@@ -119,11 +119,11 @@ def cards(title, items, cols=3):
             + ''.join(f'<div><b>{e(h)}</b>{t}</div>' for h, t in items) + '</div>')
 
 COLLEGIATE = dict(
-    eyebrow='College Golf Preparatory Program',
+    eyebrow='College Golf Prep Program · Limited to 6 players',
     title='TeamFLO <span>Collegiate</span>',
     intro='<b>Full-time golf training for players ages 17 to 19</b> who want to play college golf. Train, compete and prepare with the TeamFLO coaches at The Floridian.',
     when='OCT – MAY', when_label='The season', opening='Eight months, five days a week. Sunday and Monday off.',
-    stats=[('17–19', 'Ages'), ('Tue–Sat', 'Training days'), ('8 months', 'October to May'), ('$10,000', 'Per month')],
+    stats=[('6', 'Players maximum'), ('17–19', 'Ages'), ('Tue–Sat', 'Training days'), ('Oct–May', '8 months'), ('$10,000', 'Per month')],
     facility=FACILITY[:6] + ['<b>Simulators</b> · hundreds of courses', '<b>Harmon Short Course</b> · proving ground'],
     wk_style=' style="grid-template-columns:1fr 1.35fr 1fr 1fr 1.1fr;gap:8px"',
     week=[('Tuesday', 'HIGT practice<br>Short game<br>Gym', ''),
