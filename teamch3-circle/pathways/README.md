@@ -30,3 +30,4 @@ Dec 31 update (Asia, Ryan): "Train with Joe Marshall and the CH3 Thailand team";
 China Pathway (china.jpg), posted Jan 1, 2027 as "2027 Pathway: China" in CH3 Thailand (39816455), TeamFLO (39818298) and Coaches' Basecamp (39818300), each pinned (replaced the Asia pin in Thailand and the Middle East pins in the other two), truncation off, topics Tour updates + Practice plans.
 PDF: https://assets-v2.circle.so/83dbhtpw13tilzpw8sc4z5l3neno · image https://assets-v2.circle.so/tt8qreakgf791w9nup7th1v88xz7 · schedule image https://assets-v2.circle.so/s1qyzu7io1h3onk5m5lvdz2momlp
 Instagram (Buffer 6b37bea45491fab35030d9cd): two slides, scheduled Jan 2, 7am ET. Source in `china/` (`python3 mkchina.py && node r.js`, needs the brand fonts in `china/f/`). Research and sources: `china-pathway-research.md`.
+Instagram Story (Buffer 6b37d6fbbb0f54f22d863748): `china/03 China Pathway Story.png`, 1080x1920, scheduled Jan 2, 7:30am ET. Source `china/mkstory.py`.
