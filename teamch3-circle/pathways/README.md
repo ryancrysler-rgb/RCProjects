@@ -27,6 +27,6 @@ Dec 31 wording (Ryan): "Train with Mike Bolt and the CH3 Dubai team"; no line se
 
 Dec 31 update (Asia, Ryan): "Train with Joe Marshall and the CH3 Thailand team"; the line sending players to Joe about housing and rates is gone. New Circle files: PDF https://assets-v2.circle.so/rjpx64ub3p5hupu0x5sj6sdpdg7p · image https://assets-v2.circle.so/9nlusneex4wfl3mvtv2qxf52lcma, in posts 39465417, 39465418 and 39465527. Buffer slide 4 asset 6b3675b3a48f01aa3e23890f. Source now in `asia/` (needs the brand fonts in `asia/f/` to render); Ryan's artifact still has the old wording.
 
-China Pathway (china.jpg), posted Jan 1, 2027 as "2027 Pathway: China" in CH3 Thailand only (39816455), pinned (replaced the Asia pin there), truncation off, topics Tour updates + Practice plans.
+China Pathway (china.jpg), posted Jan 1, 2027 as "2027 Pathway: China" in CH3 Thailand (39816455), TeamFLO (39818298) and Coaches' Basecamp (39818300), each pinned (replaced the Asia pin in Thailand and the Middle East pins in the other two), truncation off, topics Tour updates + Practice plans.
 PDF: https://assets-v2.circle.so/83dbhtpw13tilzpw8sc4z5l3neno · image https://assets-v2.circle.so/tt8qreakgf791w9nup7th1v88xz7 · schedule image https://assets-v2.circle.so/s1qyzu7io1h3onk5m5lvdz2momlp
 Instagram (Buffer 6b37bea45491fab35030d9cd): two slides, scheduled Jan 2, 7am ET. Source in `china/` (`python3 mkchina.py && node r.js`, needs the brand fonts in `china/f/`). Research and sources: `china-pathway-research.md`.
