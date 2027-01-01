@@ -53,7 +53,7 @@ Detailed history lives in `teamch3-circle/STATUS.md` (read it first when resumin
 - **Alumni:** limited to 4 players, $2,000/month, practice Tue–Fri, rounds with Floridian members when possible.
 - **Elite Team:** limited to 4 players, $2,500/month, HIGT (High Intensity Golf Training) Scripted Practice Tue–Fri, Round Defense on Fridays,
   interaction with the CH3 Elite Team in Dubai (30+ players) and in Thailand (13+ players).
-- **Collegiate** (named by Ryan Jan 1, 2027): College Golf Preparatory Program, limited to 6 players, ages 17-19, October to May, Tue-Sat, $10,000/month, training only (family arranges housing and school; ICL recommended). One-pager built; college recruiting help and Saturday format to be confirmed.
+- **Collegiate** (named by Ryan Jan 1, 2027): College Golf Preparatory Program, limited to 6 players, ages 17-19, October to May, Tue-Sat, $10,000/month, training only (family arranges housing and school; Mason Veranda and ICL Academy named as preferred partners, per Ryan). One-pager built; college recruiting help and Saturday format to be confirmed.
 - Alumni and Elite: **Wednesday TeamFLO Challenge Day** = course challenge on the Harmon Course and the Championship Course,
   tee times 10am–12pm. Both include the TeamFLO digital community, Clippd data and RC Greenlight.
 - **Facility:** private coaching area with brand new chipping and putting greens; two swing studios; putting studio;

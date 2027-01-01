@@ -63,7 +63,7 @@ h2{{font:400 25px/1 Anton;text-transform:uppercase;margin:0.13in 0 7px;color:#25
     wk = ''.join(f'<div class="{c}"><b>{e(d)}</b>{t}</div>' for d, t, c in p['week'])
     fa = ''.join(f'<div class="{"w" if "<b>" in x else ""}">{x if "<b>" in x else e(x)}</div>' for x in p.get('facility', FACILITY))
     dc = ''.join(f'<div><b>{e(h)}</b>{e(t)}</div>' for h, t in FEATURES)
-    notes = ''.join(f'<div><span class="lab">{e(h)}</span>{e(t)}</div>' for h, t in p['notes'] + [DATA])
+    notes = ''.join(f'<div><span class="lab">{e(h)}</span>{e(t)}</div>' for h, t in p['notes'] + p.get('data', [DATA]))
     return f'''<!doctype html><html><head><meta charset="utf-8"><style>{css}</style></head><body><div class="pg">
 <div class="hd"><img class="m" src="{A}/mark.png"><img class="f" src="{A}/flor-white.png"></div>
 <div class="in">
@@ -132,14 +132,16 @@ COLLEGIATE = dict(
           ('Friday', '<i>Round Defense</i><br>HIGT practice<br>On-course tactics', 'hi'),
           ('Saturday', 'Tournament or coached qualifying round', '')],
     notes=[('HIGT', 'High Intensity Golf Training: scripted practice with a purpose.'),
-           ('School', 'Full-time online school fits around training. We recommend ICL Academy.')],
+           ('Preferred housing partner', 'Mason Veranda: apartments nearby in Port St. Lucie.'),
+           ('Preferred school partner', 'ICL Academy: full-time online school that fits around training.')],
+    data=[],
     extra=cards('The college golf <span>plan</span>', [
             ('Target schools', 'A list that fits your scores, grades and goals.'),
             ('Tournament schedule', 'Events that build your record.'),
             ('Coach outreach', 'A golf résumé and help reaching coaches.')])
         + cards('What tuition <span>covers</span>', [
             ('Included', 'TeamFLO coaching and facility, Clippd and RC Greenlight, the college golf plan and the TeamFLO digital community.'),
-            ('Arranged by the family', 'Housing (with a relative or a rental nearby), meals, school tuition, transportation, tournament entry and travel.')], 2),
+            ('Arranged by the family', 'Housing (a relative or Mason Veranda), meals, ICL or other school tuition, transportation, tournament entry and travel.')], 2),
     cta='Ask about a place for next season.',
     footer='Collegiate',
 )
