@@ -31,3 +31,8 @@ Fla. Stat. 409.175: staffed 24-hour care of children in a facility for that purp
 
 ## Training load
 AAP: at least one day off a week. Common rule: weekly hours no more than the player's age; general ceiling 16-20 hours vigorous activity.
+
+## Update, Jan 1 (Ryan): replaces the price idea and supervised housing above
+Tuition expected to be $10,000/month, ages 17-19, TeamFLO only. Own rent or a relative; ICL recommended, not included.
+10 months = $100,000. With ICL $118,200; plus half a 2 BR $131,100; plus a whole 2 BR $144,000. IMG boarding with school, housing, meals and new-student fees = $113,200. Saddlebrook post-grad golf only = $45,180 (2025-26).
+About $90 per program hour at 25.5 hours a week. DeJohn private lessons: $250/hour, $200 juniors (search summary).
