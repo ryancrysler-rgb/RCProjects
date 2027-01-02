@@ -1,0 +1,117 @@
+# title | first day | last day (inclusive) | location | note | F=women
+Korn Ferry: Bahamas Golf Classic|01-17|01-20|Ocean Club Golf Course, Paradise Island, Bahamas|
+Korn Ferry: Bahamas Great Abaco Classic|01-24|01-27|The Abaco Club, Great Abaco, Bahamas|
+Korn Ferry: VISA Open|02-11|02-14|Country Club de Bogota, Colombia|Open qualifier Jan 4, Weston, FL.
+Korn Ferry: Panama Championship|02-18|02-21|Club de Golf de Panama, Panama City, Panama|Open qualifier Jan 6, Coral Springs / Miami Lakes, FL.
+Korn Ferry: VISA Argentina Open|02-25|02-28|Jockey Club, Buenos Aires, Argentina|Open qualifier Jan 11, Weston, FL.
+Korn Ferry: Abierto de Chile|03-04|03-07|Prince of Wales Country Club, Santiago, Chile|Open qualifier Jan 13, West Palm Beach / Miami Lakes, FL.
+Korn Ferry: LECOM Suncoast Classic|04-01|04-04|Lakewood National Golf Club, Lakewood Ranch, FL|KFQ North Florida PGA
+Korn Ferry: Tulum Championship|04-15|04-18|PGA Riviera Maya, Tulum, Mexico|Open qualifier Apr 5, Jacksonville / Fleming Island, FL.
+Korn Ferry: Club Car Championship|04-22|04-25|The Landings (Deer Creek), Savannah, GA|KFQ Georgia PGA
+Korn Ferry: BMW Charity Pro-Am|05-13|05-16|Thornblade Club + CC of Spartanburg, Greer, SC|No open qualifier listed.
+Korn Ferry: Colonial Life Charity Classic|05-20|05-23|The Woodcreek Club, Elgin, SC|KFQ Carolinas PGA
+Korn Ferry: UNC Health Championship|06-03|06-06|Raleigh Country Club, Raleigh, NC|KFQ Carolinas PGA
+Korn Ferry: Visit Knoxville Open|06-10|06-13|Holston Hills Country Club, Knoxville, TN|KFQ Tennessee PGA
+Korn Ferry: Memorial Health Championship|06-17|06-20|Panther Creek Country Club, Springfield, IL|KFQ Gateway PGA
+Korn Ferry: OccuNet Classic|06-24|06-27|Tascosa Golf Club, Amarillo, TX|KFQ Northern Texas PGA
+Korn Ferry: The Blue Championship|07-15|07-18|TPC Colorado, Berthoud, CO|KFQ Colorado PGA
+Korn Ferry: Evans Scholars Invitational|07-22|07-25|Chicago area, IL (sources disagree: The Glen Club or Stonebridge CC)|KFQ Illinois PGA
+Korn Ferry: Utah Championship|07-29|08-01|Ogden Golf & Country Club, Ogden, UT|KFQ Utah PGA
+Korn Ferry: Pinnacle Bank Championship|08-05|08-08|The Club at Indian Creek, Omaha, NE|KFQ Nebraska PGA
+Korn Ferry: Albertsons Boise Open|08-12|08-15|Hillcrest Country Club, Boise, ID|KFQ Rocky Mountain PGA
+Korn Ferry: AdventHealth Championship|08-19|08-22|Blue Hills Country Club, Kansas City, MO|Regular-season finale. No open qualifier listed.
+Korn Ferry Finals: Simmons Bank Open|09-09|09-12|Vanderbilt Legends Club, Franklin, TN|Finals event.
+Korn Ferry Finals: Nationwide Children's Hospital Championship|09-23|09-26|Ohio State University Golf Club (Scarlet), Columbus, OH|Finals event.
+Korn Ferry Finals: Compliance Solutions Championship|09-30|10-03|The Patriot Golf Club, Owasso, OK|Finals event.
+Korn Ferry Finals: Korn Ferry Tour Championship|10-07|10-10|The Federal Club, Glen Allen, VA|Finals event.
+PGA Tour: The Sentry|01-25|01-30|Torrey Pines, La Jolla, CA|PGQ 4 Southern California PGA
+PGA Tour: Puerto Rico Open (week)|02-15|02-21|Grand Reserve, Rio Grande, Puerto Rico|4 spots. Pre-qualifying Feb 10, Monday qualifier Feb 15, Wellington, FL.
+PGA Tour: Texas Children's Houston Open (week)|03-22|03-28|Memorial Park, Houston, TX|PGQ 2 Southern Texas PGA
+PGA Tour: Valero Texas Open (week)|03-29|04-04|TPC San Antonio (Oaks), San Antonio, TX|PGQ 2 Southern Texas PGA
+PGA Tour: CJ Cup Byron Nelson (week)|04-26|05-02|TPC Craig Ranch, McKinney, TX|PGQ 4 Northern Texas PGA
+PGA Tour: Valspar Championship (week)|05-03|05-09|Innisbrook (Copperhead), Palm Harbor, FL|PGQ 4 North Florida PGA
+PGA Tour: Myrtle Beach Classic (week)|05-10|05-16|Dunes Golf & Beach Club, Myrtle Beach, SC|PGQ 4 Carolinas PGA
+PGA Tour: RBC Canadian Open (week)|06-07|06-13|TPC Toronto at Osprey Valley (North), Canada|PGQ 4 Golf Canada
+PGA Tour: John Deere Classic (week)|06-28|07-04|TPC Deere Run, Silvis, IL|PGQ 4 Iowa PGA
+PGA Tour: ISCO Championship (week)|07-05|07-11|Hurstbourne Country Club, Louisville, KY|PGQ 4 Kentucky PGA
+PGA Tour: Corales Puntacana Championship (week)|07-12|07-18|Corales Golf Course, Puntacana, Dominican Republic|4 spots. Pre-qualifying Jun 15, Monday qualifier Jun 21, South Florida.
+PGA Tour: 3M Open (week)|07-19|07-25|TPC Twin Cities, Blaine, MN|PGQ 4 Minnesota PGA
+PGA Tour: Sompo Championship (week)|07-26|08-01|Silverado (North), Napa, CA|PGQ 4 Northern California PGA
+PGA Tour: GO by Raymond James (week)|08-02|08-08|Sedgefield Country Club, Greensboro, NC|PGQ 4 Carolinas PGA
+PGA Tour: Biltmore Championship Asheville (week)|09-27|10-03|The Cliffs at Walnut Cove, Arden, NC|PGQ 4 Carolinas PGA
+PGA Tour: Bank of Utah Championship (week)|10-04|10-10|Black Desert Resort, Ivins, UT|PGQ 4 Utah PGA
+PGA Tour: World Wide Technology Championship (week)|11-01|11-07|El Cardonal at Diamante, Los Cabos, Mexico|PGQ 4 Southern California PGA
+PGA Tour: Butterfield Bermuda Championship (week)|11-08|11-14|Port Royal Golf Course, Southampton, Bermuda|4 spots. Open qualifier Oct 25, North Florida PGA.
+PGA Tour: RSM Classic (week)|11-15|11-21|Sea Island Golf Club, St. Simons Island, GA|PGQ 4 Georgia PGA
+PGA Tour Americas: Brazil Open|04-22|04-25|Sao Paulo Golf Club, Brazil|AM
+PGA Tour Americas: Abierto del Centro|04-29|05-02|Argentina|AM
+PGA Tour Americas: Mexico Championship|05-13|05-16|Mexico|AM
+PGA Tour Americas: Peru Open|05-20|05-23|Peru|AM
+PGA Tour Americas: Kia Open|06-03|06-06|Ecuador|AM
+PGA Tour Americas: Inter Rapidisimo Championship|06-10|06-13|Colombia|AM
+PGA Tour Americas: Wichita Open|06-24|06-27|Wichita, KS|AM
+PGA Tour Americas: Ottawa Open|07-08|07-11|Ottawa, Canada|AM
+PGA Tour Americas: Explore NB Open|07-15|07-18|New Brunswick, Canada|AM
+PGA Tour Americas: Osprey Valley Open|07-22|07-25|Ontario, Canada|AM
+PGA Tour Americas: Manitoba Open|08-19|08-22|Manitoba, Canada|AM
+PGA Tour Americas: CRMC Championship|08-26|08-29|United States|AM
+PGA Tour Americas: Digital Commerce Group Open|09-09|09-12|Canada|AM
+PGA Tour Americas: ATB Classic|09-16|09-19|Alberta, Canada|AM
+PGA Tour Americas: Tour Championship|10-14|10-17|PGA Ocean's 4, Dominican Republic|AM
+Epson: Atlantic Beach Classic|03-04|03-06|Atlantic Beach Country Club, Atlantic Beach, FL||F
+Epson: Constellation Classic|03-11|03-13|Suntree Country Club, Melbourne, FL||F
+Epson: IOA Golf Classic|03-19|03-21|Alaqua Country Club, Longwood, FL||F
+Epson: Orlando Health Championship|03-25|03-27|Grasslands Golf & CC, Lakeland, FL||F
+Epson: Carlisle Championship|04-15|04-18|McDowell Mountain Golf Club, Scottsdale, AZ||F
+Epson: IOA Championship|04-23|04-25|Morongo Golf Club, Beaumont, CA||F
+Epson: Reliance Matrix Championship|04-29|05-01|Spanish Trail Country Club, Las Vegas, NV||F
+Epson: Evansville Championship|05-20|05-22|Evansville Country Club, Evansville, IN||F
+Epson: FireKeepers Casino Hotel Championship|06-11|06-13|The Medalist Golf Club, Marshall, MI||F
+Epson: Grand Traverse Championship|06-18|06-20|The Bear, Grand Traverse Resort, Acme, MI||F
+Epson: Island Resort Championship|06-25|06-27|Sweetgrass Golf Club, Harris, MI||F
+Epson: Zehnder's Championship|07-01|07-03|The Fortress, Frankenmuth, MI||F
+Epson: Hartford HealthCare Women's Championship|07-15|07-18|Golf Club of Avon, Avon, CT||F
+Epson: Greater Toledo Classic|07-23|07-25|Highland Meadows Golf Club, Sylvania, OH||F
+Epson: Four Winds Invitational|07-30|08-01|South Bend Country Club, South Bend, IN||F
+Epson: Smoky Mountain Championship|08-19|08-21|Green Meadow Country Club, Alcoa, TN||F
+Epson: Wildhorse Ladies Golf Classic|08-27|08-29|Wildhorse Golf Course, Pendleton, OR||F
+Epson: Dream First Bank Charity Classic|09-09|09-11|Buffalo Dunes Golf Course, Garden City, KS||F
+Epson: Murphy USA El Dorado Shootout|09-17|09-19|Mystic Creek Golf Club, El Dorado, AR||F
+Epson: Tour Championship|09-30|10-03|Indian Wells Golf Resort (Players), Indian Wells, CA||F
+ADT: Bangladesh Open|01-14|01-17|Kurmitola Golf Club, Dhaka, Bangladesh|Asian Development Tour.
+ADT + PGTI: Clover Greens|02-16|02-19|Clover Greens Golf & CC, India|Entries close Jan 25 (one source says a day later).
+ADT + PGTI: Zion Hills|02-23|02-26|Zion Hills Golf County, Kolar, India|Entries close Feb 1 (one source says a day later).
+ADT: Ambassador ADT Open|07-06|07-09|Taiwan (venue to be confirmed)|Asian Development Tour.
+ADT: HCT ADT Open|07-13|07-16|Hsin Feng Golf Country Club, Taiwan|Asian Development Tour.
+ADT: Ever Glory ADT Open|08-12|08-15|Taiwan (venue to be confirmed)|Asian Development Tour.
+ADT: Indonesia Pro-Am|08-18|08-20|Gunung Geulis Country Club, Indonesia|Asian Development Tour.
+ADT: Ciputra Golfpreneur|08-25|08-28|Damai Indah Golf (BSD), Indonesia|Asian Development Tour.
+ADT: Aramco Invitational|11-24|11-27|Rolling Hills Golf Club, Saudi Arabia|Asian Development Tour.
+MENA Tour: Tangier Open|02-19|02-21|Al Houara + Royal Country Club de Tanger, Tangier, Morocco|Entries close Feb 1.
+MENA Tour: Al Ain Championship|03-23|03-25|Al Ain Equestrian, Shooting & Golf Club, UAE|Entries close Feb 28.
+MENA Tour: Al Ain Open|03-27|03-29|Al Ain Equestrian, Shooting & Golf Club, UAE|Entries close Feb 28.
+MENA Tour: Tour Championship|03-31|04-02|Emaar South Golf Club, Dubai, UAE|Season finale.
+PGTI: Shashi Ruia Memorial|01-12|01-15|Mumbai, India|Entries closed.
+PGTI: Chhattisgarh Open|01-19|01-22|Naya Raipur, India|Entries closed. One tour notice says Jan 17-22.
+PGTI + HotelPlanner Tour: Indorama Ventures Open|03-04|03-07|Ahmedabad, India|Entries close Feb 9.
+PGTI + HotelPlanner Tour: DP World PGTI Open|03-11|03-14|Gurugram, India|Entries close Feb 16.
+DP World Tour: Hero Indian Open|03-18|03-21|DLF Golf & CC, Gurugram, India|Entries close Feb 22.
+DP World Tour: India Championship|10-14|10-17|Delhi, India (venue to be confirmed)|
+China Tour: Guangdong Open (week)|03-15|03-21|Guangzhou, China|CT
+China Tour + DP World Tour: China Classic (week)|03-22|03-28|Haikou, China|CT
+China Tour: Chongqing Open (week)|04-12|04-18|Chongqing, China|CT
+China Tour + DP World Tour: China Open (week)|04-19|04-25|Shanghai, China|CT
+China Tour: Shaoxing Open (week)|05-10|05-16|Shaoxing, China|CT
+China Tour: Nanjing Open (week)|05-17|05-23|Nanjing, China|CT
+China Tour: Fanling Classic (week)|05-31|06-06|Fanling, Hong Kong|CT
+China Tour: Beijing Open (week)|06-14|06-20|Beijing, China|CT
+China Tour: Thailand Classic at Robinswood (week)|08-23|08-29|Robinswood, Bangkok, Thailand|Played at the CH3 Thailand home base.
+China Tour: Shaanxi Open (week)|09-06|09-12|Xi'an, China|CT
+China Tour: Wuhan Open (week)|09-20|09-26|Wuhan, China|CT
+China Tour: Reignwood event (week)|09-27|10-03|Beijing, China|CT
+China Tour: Hainan Open (week)|10-04|10-10|Sanya, China|CT
+China Tour: Jiangsu Open (week)|10-11|10-17|Jiangsu, China|CT
+China Tour: Shanghai Open (week)|10-25|10-31|Shanghai, China|CT
+China Tour: Chengdu Open (week)|11-15|11-21|Chengdu, China|CT
+China Tour: Baifu Classic (week)|11-22|11-28|Chongqing, China|CT
+China Tour: Tour Championship (week)|12-06|12-12|Guangzhou, China|CT

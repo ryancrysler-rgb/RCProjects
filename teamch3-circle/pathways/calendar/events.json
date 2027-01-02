@@ -1,0 +1,930 @@
+[
+{
+"summary": "Korn Ferry: Bahamas Golf Classic",
+"startTime": "2027-01-17T00:00:00",
+"endTime": "2027-01-21T00:00:00",
+"location": "Ocean Club Golf Course, Paradise Island, Bahamas",
+"description": "2027 schedule.",
+"colorId": "9"
+},
+{
+"summary": "Korn Ferry: Bahamas Great Abaco Classic",
+"startTime": "2027-01-24T00:00:00",
+"endTime": "2027-01-28T00:00:00",
+"location": "The Abaco Club, Great Abaco, Bahamas",
+"description": "2027 schedule.",
+"colorId": "9"
+},
+{
+"summary": "Korn Ferry: VISA Open",
+"startTime": "2027-02-11T00:00:00",
+"endTime": "2027-02-15T00:00:00",
+"location": "Country Club de Bogota, Colombia",
+"description": "Open qualifier Jan 4, Weston, FL.",
+"colorId": "9"
+},
+{
+"summary": "Korn Ferry: Panama Championship",
+"startTime": "2027-02-18T00:00:00",
+"endTime": "2027-02-22T00:00:00",
+"location": "Club de Golf de Panama, Panama City, Panama",
+"description": "Open qualifier Jan 6, Coral Springs / Miami Lakes, FL.",
+"colorId": "9"
+},
+{
+"summary": "Korn Ferry: VISA Argentina Open",
+"startTime": "2027-02-25T00:00:00",
+"endTime": "2027-03-01T00:00:00",
+"location": "Jockey Club, Buenos Aires, Argentina",
+"description": "Open qualifier Jan 11, Weston, FL.",
+"colorId": "9"
+},
+{
+"summary": "Korn Ferry: Abierto de Chile",
+"startTime": "2027-03-04T00:00:00",
+"endTime": "2027-03-08T00:00:00",
+"location": "Prince of Wales Country Club, Santiago, Chile",
+"description": "Open qualifier Jan 13, West Palm Beach / Miami Lakes, FL.",
+"colorId": "9"
+},
+{
+"summary": "Korn Ferry: LECOM Suncoast Classic",
+"startTime": "2027-04-01T00:00:00",
+"endTime": "2027-04-05T00:00:00",
+"location": "Lakewood National Golf Club, Lakewood Ranch, FL",
+"description": "8 open qualifying spots, run by the North Florida PGA. Qualifier date not in the tour's list yet: https://qualifying.pgatourhq.com/open-qualifying/kft",
+"colorId": "9"
+},
+{
+"summary": "Korn Ferry: Tulum Championship",
+"startTime": "2027-04-15T00:00:00",
+"endTime": "2027-04-19T00:00:00",
+"location": "PGA Riviera Maya, Tulum, Mexico",
+"description": "Open qualifier Apr 5, Jacksonville / Fleming Island, FL.",
+"colorId": "9"
+},
+{
+"summary": "Korn Ferry: Club Car Championship",
+"startTime": "2027-04-22T00:00:00",
+"endTime": "2027-04-26T00:00:00",
+"location": "The Landings (Deer Creek), Savannah, GA",
+"description": "8 open qualifying spots, run by the Georgia PGA. Qualifier date not in the tour's list yet: https://qualifying.pgatourhq.com/open-qualifying/kft",
+"colorId": "9"
+},
+{
+"summary": "Korn Ferry: BMW Charity Pro-Am",
+"startTime": "2027-05-13T00:00:00",
+"endTime": "2027-05-17T00:00:00",
+"location": "Thornblade Club + CC of Spartanburg, Greer, SC",
+"description": "No open qualifier listed.",
+"colorId": "9"
+},
+{
+"summary": "Korn Ferry: Colonial Life Charity Classic",
+"startTime": "2027-05-20T00:00:00",
+"endTime": "2027-05-24T00:00:00",
+"location": "The Woodcreek Club, Elgin, SC",
+"description": "8 open qualifying spots, run by the Carolinas PGA. Qualifier date not in the tour's list yet: https://qualifying.pgatourhq.com/open-qualifying/kft",
+"colorId": "9"
+},
+{
+"summary": "Korn Ferry: UNC Health Championship",
+"startTime": "2027-06-03T00:00:00",
+"endTime": "2027-06-07T00:00:00",
+"location": "Raleigh Country Club, Raleigh, NC",
+"description": "8 open qualifying spots, run by the Carolinas PGA. Qualifier date not in the tour's list yet: https://qualifying.pgatourhq.com/open-qualifying/kft",
+"colorId": "9"
+},
+{
+"summary": "Korn Ferry: Visit Knoxville Open",
+"startTime": "2027-06-10T00:00:00",
+"endTime": "2027-06-14T00:00:00",
+"location": "Holston Hills Country Club, Knoxville, TN",
+"description": "8 open qualifying spots, run by the Tennessee PGA. Qualifier date not in the tour's list yet: https://qualifying.pgatourhq.com/open-qualifying/kft",
+"colorId": "9"
+},
+{
+"summary": "Korn Ferry: Memorial Health Championship",
+"startTime": "2027-06-17T00:00:00",
+"endTime": "2027-06-21T00:00:00",
+"location": "Panther Creek Country Club, Springfield, IL",
+"description": "8 open qualifying spots, run by the Gateway PGA. Qualifier date not in the tour's list yet: https://qualifying.pgatourhq.com/open-qualifying/kft",
+"colorId": "9"
+},
+{
+"summary": "Korn Ferry: OccuNet Classic",
+"startTime": "2027-06-24T00:00:00",
+"endTime": "2027-06-28T00:00:00",
+"location": "Tascosa Golf Club, Amarillo, TX",
+"description": "8 open qualifying spots, run by the Northern Texas PGA. Qualifier date not in the tour's list yet: https://qualifying.pgatourhq.com/open-qualifying/kft",
+"colorId": "9"
+},
+{
+"summary": "Korn Ferry: The Blue Championship",
+"startTime": "2027-07-15T00:00:00",
+"endTime": "2027-07-19T00:00:00",
+"location": "TPC Colorado, Berthoud, CO",
+"description": "8 open qualifying spots, run by the Colorado PGA. Qualifier date not in the tour's list yet: https://qualifying.pgatourhq.com/open-qualifying/kft",
+"colorId": "9"
+},
+{
+"summary": "Korn Ferry: Evans Scholars Invitational",
+"startTime": "2027-07-22T00:00:00",
+"endTime": "2027-07-26T00:00:00",
+"location": "Chicago area, IL (sources disagree: The Glen Club or Stonebridge CC)",
+"description": "8 open qualifying spots, run by the Illinois PGA. Qualifier date not in the tour's list yet: https://qualifying.pgatourhq.com/open-qualifying/kft",
+"colorId": "9"
+},
+{
+"summary": "Korn Ferry: Utah Championship",
+"startTime": "2027-07-29T00:00:00",
+"endTime": "2027-08-02T00:00:00",
+"location": "Ogden Golf & Country Club, Ogden, UT",
+"description": "8 open qualifying spots, run by the Utah PGA. Qualifier date not in the tour's list yet: https://qualifying.pgatourhq.com/open-qualifying/kft",
+"colorId": "9"
+},
+{
+"summary": "Korn Ferry: Pinnacle Bank Championship",
+"startTime": "2027-08-05T00:00:00",
+"endTime": "2027-08-09T00:00:00",
+"location": "The Club at Indian Creek, Omaha, NE",
+"description": "8 open qualifying spots, run by the Nebraska PGA. Qualifier date not in the tour's list yet: https://qualifying.pgatourhq.com/open-qualifying/kft",
+"colorId": "9"
+},
+{
+"summary": "Korn Ferry: Albertsons Boise Open",
+"startTime": "2027-08-12T00:00:00",
+"endTime": "2027-08-16T00:00:00",
+"location": "Hillcrest Country Club, Boise, ID",
+"description": "8 open qualifying spots, run by the Rocky Mountain PGA. Qualifier date not in the tour's list yet: https://qualifying.pgatourhq.com/open-qualifying/kft",
+"colorId": "9"
+},
+{
+"summary": "Korn Ferry: AdventHealth Championship",
+"startTime": "2027-08-19T00:00:00",
+"endTime": "2027-08-23T00:00:00",
+"location": "Blue Hills Country Club, Kansas City, MO",
+"description": "Regular-season finale. No open qualifier listed.",
+"colorId": "9"
+},
+{
+"summary": "Korn Ferry Finals: Simmons Bank Open",
+"startTime": "2027-09-09T00:00:00",
+"endTime": "2027-09-13T00:00:00",
+"location": "Vanderbilt Legends Club, Franklin, TN",
+"description": "Finals event.",
+"colorId": "9"
+},
+{
+"summary": "Korn Ferry Finals: Nationwide Children's Hospital Championship",
+"startTime": "2027-09-23T00:00:00",
+"endTime": "2027-09-27T00:00:00",
+"location": "Ohio State University Golf Club (Scarlet), Columbus, OH",
+"description": "Finals event.",
+"colorId": "9"
+},
+{
+"summary": "Korn Ferry Finals: Compliance Solutions Championship",
+"startTime": "2027-09-30T00:00:00",
+"endTime": "2027-10-04T00:00:00",
+"location": "The Patriot Golf Club, Owasso, OK",
+"description": "Finals event.",
+"colorId": "9"
+},
+{
+"summary": "Korn Ferry Finals: Korn Ferry Tour Championship",
+"startTime": "2027-10-07T00:00:00",
+"endTime": "2027-10-11T00:00:00",
+"location": "The Federal Club, Glen Allen, VA",
+"description": "Finals event.",
+"colorId": "9"
+},
+{
+"summary": "PGA Tour: The Sentry",
+"startTime": "2027-01-25T00:00:00",
+"endTime": "2027-01-31T00:00:00",
+"location": "Torrey Pines, La Jolla, CA",
+"description": "4 open qualifying spots, run by the Southern California PGA. Qualifier date not in the tour's list yet: https://qualifying.pgatourhq.com/open-qualifying/pga-tour",
+"colorId": "9"
+},
+{
+"summary": "PGA Tour: Puerto Rico Open (week)",
+"startTime": "2027-02-15T00:00:00",
+"endTime": "2027-02-22T00:00:00",
+"location": "Grand Reserve, Rio Grande, Puerto Rico",
+"description": "4 spots. Pre-qualifying Feb 10, Monday qualifier Feb 15, Wellington, FL.",
+"colorId": "9"
+},
+{
+"summary": "PGA Tour: Texas Children's Houston Open (week)",
+"startTime": "2027-03-22T00:00:00",
+"endTime": "2027-03-29T00:00:00",
+"location": "Memorial Park, Houston, TX",
+"description": "2 open qualifying spots, run by the Southern Texas PGA. Qualifier date not in the tour's list yet: https://qualifying.pgatourhq.com/open-qualifying/pga-tour",
+"colorId": "9"
+},
+{
+"summary": "PGA Tour: Valero Texas Open (week)",
+"startTime": "2027-03-29T00:00:00",
+"endTime": "2027-04-05T00:00:00",
+"location": "TPC San Antonio (Oaks), San Antonio, TX",
+"description": "2 open qualifying spots, run by the Southern Texas PGA. Qualifier date not in the tour's list yet: https://qualifying.pgatourhq.com/open-qualifying/pga-tour",
+"colorId": "9"
+},
+{
+"summary": "PGA Tour: CJ Cup Byron Nelson (week)",
+"startTime": "2027-04-26T00:00:00",
+"endTime": "2027-05-03T00:00:00",
+"location": "TPC Craig Ranch, McKinney, TX",
+"description": "4 open qualifying spots, run by the Northern Texas PGA. Qualifier date not in the tour's list yet: https://qualifying.pgatourhq.com/open-qualifying/pga-tour",
+"colorId": "9"
+},
+{
+"summary": "PGA Tour: Valspar Championship (week)",
+"startTime": "2027-05-03T00:00:00",
+"endTime": "2027-05-10T00:00:00",
+"location": "Innisbrook (Copperhead), Palm Harbor, FL",
+"description": "4 open qualifying spots, run by the North Florida PGA. Qualifier date not in the tour's list yet: https://qualifying.pgatourhq.com/open-qualifying/pga-tour",
+"colorId": "9"
+},
+{
+"summary": "PGA Tour: Myrtle Beach Classic (week)",
+"startTime": "2027-05-10T00:00:00",
+"endTime": "2027-05-17T00:00:00",
+"location": "Dunes Golf & Beach Club, Myrtle Beach, SC",
+"description": "4 open qualifying spots, run by the Carolinas PGA. Qualifier date not in the tour's list yet: https://qualifying.pgatourhq.com/open-qualifying/pga-tour",
+"colorId": "9"
+},
+{
+"summary": "PGA Tour: RBC Canadian Open (week)",
+"startTime": "2027-06-07T00:00:00",
+"endTime": "2027-06-14T00:00:00",
+"location": "TPC Toronto at Osprey Valley (North), Canada",
+"description": "4 open qualifying spots, run by Golf Canada. Qualifier date not in the tour's list yet: https://qualifying.pgatourhq.com/open-qualifying/pga-tour",
+"colorId": "9"
+},
+{
+"summary": "PGA Tour: John Deere Classic (week)",
+"startTime": "2027-06-28T00:00:00",
+"endTime": "2027-07-05T00:00:00",
+"location": "TPC Deere Run, Silvis, IL",
+"description": "4 open qualifying spots, run by the Iowa PGA. Qualifier date not in the tour's list yet: https://qualifying.pgatourhq.com/open-qualifying/pga-tour",
+"colorId": "9"
+},
+{
+"summary": "PGA Tour: ISCO Championship (week)",
+"startTime": "2027-07-05T00:00:00",
+"endTime": "2027-07-12T00:00:00",
+"location": "Hurstbourne Country Club, Louisville, KY",
+"description": "4 open qualifying spots, run by the Kentucky PGA. Qualifier date not in the tour's list yet: https://qualifying.pgatourhq.com/open-qualifying/pga-tour",
+"colorId": "9"
+},
+{
+"summary": "PGA Tour: Corales Puntacana Championship (week)",
+"startTime": "2027-07-12T00:00:00",
+"endTime": "2027-07-19T00:00:00",
+"location": "Corales Golf Course, Puntacana, Dominican Republic",
+"description": "4 spots. Pre-qualifying Jun 15, Monday qualifier Jun 21, South Florida.",
+"colorId": "9"
+},
+{
+"summary": "PGA Tour: 3M Open (week)",
+"startTime": "2027-07-19T00:00:00",
+"endTime": "2027-07-26T00:00:00",
+"location": "TPC Twin Cities, Blaine, MN",
+"description": "4 open qualifying spots, run by the Minnesota PGA. Qualifier date not in the tour's list yet: https://qualifying.pgatourhq.com/open-qualifying/pga-tour",
+"colorId": "9"
+},
+{
+"summary": "PGA Tour: Sompo Championship (week)",
+"startTime": "2027-07-26T00:00:00",
+"endTime": "2027-08-02T00:00:00",
+"location": "Silverado (North), Napa, CA",
+"description": "4 open qualifying spots, run by the Northern California PGA. Qualifier date not in the tour's list yet: https://qualifying.pgatourhq.com/open-qualifying/pga-tour",
+"colorId": "9"
+},
+{
+"summary": "PGA Tour: GO by Raymond James (week)",
+"startTime": "2027-08-02T00:00:00",
+"endTime": "2027-08-09T00:00:00",
+"location": "Sedgefield Country Club, Greensboro, NC",
+"description": "4 open qualifying spots, run by the Carolinas PGA. Qualifier date not in the tour's list yet: https://qualifying.pgatourhq.com/open-qualifying/pga-tour",
+"colorId": "9"
+},
+{
+"summary": "PGA Tour: Biltmore Championship Asheville (week)",
+"startTime": "2027-09-27T00:00:00",
+"endTime": "2027-10-04T00:00:00",
+"location": "The Cliffs at Walnut Cove, Arden, NC",
+"description": "4 open qualifying spots, run by the Carolinas PGA. Qualifier date not in the tour's list yet: https://qualifying.pgatourhq.com/open-qualifying/pga-tour",
+"colorId": "9"
+},
+{
+"summary": "PGA Tour: Bank of Utah Championship (week)",
+"startTime": "2027-10-04T00:00:00",
+"endTime": "2027-10-11T00:00:00",
+"location": "Black Desert Resort, Ivins, UT",
+"description": "4 open qualifying spots, run by the Utah PGA. Qualifier date not in the tour's list yet: https://qualifying.pgatourhq.com/open-qualifying/pga-tour",
+"colorId": "9"
+},
+{
+"summary": "PGA Tour: World Wide Technology Championship (week)",
+"startTime": "2027-11-01T00:00:00",
+"endTime": "2027-11-08T00:00:00",
+"location": "El Cardonal at Diamante, Los Cabos, Mexico",
+"description": "4 open qualifying spots, run by the Southern California PGA. Qualifier date not in the tour's list yet: https://qualifying.pgatourhq.com/open-qualifying/pga-tour",
+"colorId": "9"
+},
+{
+"summary": "PGA Tour: Butterfield Bermuda Championship (week)",
+"startTime": "2027-11-08T00:00:00",
+"endTime": "2027-11-15T00:00:00",
+"location": "Port Royal Golf Course, Southampton, Bermuda",
+"description": "4 spots. Open qualifier Oct 25, North Florida PGA.",
+"colorId": "9"
+},
+{
+"summary": "PGA Tour: RSM Classic (week)",
+"startTime": "2027-11-15T00:00:00",
+"endTime": "2027-11-22T00:00:00",
+"location": "Sea Island Golf Club, St. Simons Island, GA",
+"description": "4 open qualifying spots, run by the Georgia PGA. Qualifier date not in the tour's list yet: https://qualifying.pgatourhq.com/open-qualifying/pga-tour",
+"colorId": "9"
+},
+{
+"summary": "PGA Tour Americas: Brazil Open",
+"startTime": "2027-04-22T00:00:00",
+"endTime": "2027-04-26T00:00:00",
+"location": "Sao Paulo Golf Club, Brazil",
+"description": "2027 PGA Tour Americas schedule.",
+"colorId": "9"
+},
+{
+"summary": "PGA Tour Americas: Abierto del Centro",
+"startTime": "2027-04-29T00:00:00",
+"endTime": "2027-05-03T00:00:00",
+"location": "Argentina",
+"description": "2027 PGA Tour Americas schedule.",
+"colorId": "9"
+},
+{
+"summary": "PGA Tour Americas: Mexico Championship",
+"startTime": "2027-05-13T00:00:00",
+"endTime": "2027-05-17T00:00:00",
+"location": "Mexico",
+"description": "2027 PGA Tour Americas schedule.",
+"colorId": "9"
+},
+{
+"summary": "PGA Tour Americas: Peru Open",
+"startTime": "2027-05-20T00:00:00",
+"endTime": "2027-05-24T00:00:00",
+"location": "Peru",
+"description": "2027 PGA Tour Americas schedule.",
+"colorId": "9"
+},
+{
+"summary": "PGA Tour Americas: Kia Open",
+"startTime": "2027-06-03T00:00:00",
+"endTime": "2027-06-07T00:00:00",
+"location": "Ecuador",
+"description": "2027 PGA Tour Americas schedule.",
+"colorId": "9"
+},
+{
+"summary": "PGA Tour Americas: Inter Rapidisimo Championship",
+"startTime": "2027-06-10T00:00:00",
+"endTime": "2027-06-14T00:00:00",
+"location": "Colombia",
+"description": "2027 PGA Tour Americas schedule.",
+"colorId": "9"
+},
+{
+"summary": "PGA Tour Americas: Wichita Open",
+"startTime": "2027-06-24T00:00:00",
+"endTime": "2027-06-28T00:00:00",
+"location": "Wichita, KS",
+"description": "2027 PGA Tour Americas schedule.",
+"colorId": "9"
+},
+{
+"summary": "PGA Tour Americas: Ottawa Open",
+"startTime": "2027-07-08T00:00:00",
+"endTime": "2027-07-12T00:00:00",
+"location": "Ottawa, Canada",
+"description": "2027 PGA Tour Americas schedule.",
+"colorId": "9"
+},
+{
+"summary": "PGA Tour Americas: Explore NB Open",
+"startTime": "2027-07-15T00:00:00",
+"endTime": "2027-07-19T00:00:00",
+"location": "New Brunswick, Canada",
+"description": "2027 PGA Tour Americas schedule.",
+"colorId": "9"
+},
+{
+"summary": "PGA Tour Americas: Osprey Valley Open",
+"startTime": "2027-07-22T00:00:00",
+"endTime": "2027-07-26T00:00:00",
+"location": "Ontario, Canada",
+"description": "2027 PGA Tour Americas schedule.",
+"colorId": "9"
+},
+{
+"summary": "PGA Tour Americas: Manitoba Open",
+"startTime": "2027-08-19T00:00:00",
+"endTime": "2027-08-23T00:00:00",
+"location": "Manitoba, Canada",
+"description": "2027 PGA Tour Americas schedule.",
+"colorId": "9"
+},
+{
+"summary": "PGA Tour Americas: CRMC Championship",
+"startTime": "2027-08-26T00:00:00",
+"endTime": "2027-08-30T00:00:00",
+"location": "United States",
+"description": "2027 PGA Tour Americas schedule.",
+"colorId": "9"
+},
+{
+"summary": "PGA Tour Americas: Digital Commerce Group Open",
+"startTime": "2027-09-09T00:00:00",
+"endTime": "2027-09-13T00:00:00",
+"location": "Canada",
+"description": "2027 PGA Tour Americas schedule.",
+"colorId": "9"
+},
+{
+"summary": "PGA Tour Americas: ATB Classic",
+"startTime": "2027-09-16T00:00:00",
+"endTime": "2027-09-20T00:00:00",
+"location": "Alberta, Canada",
+"description": "2027 PGA Tour Americas schedule.",
+"colorId": "9"
+},
+{
+"summary": "PGA Tour Americas: Tour Championship",
+"startTime": "2027-10-14T00:00:00",
+"endTime": "2027-10-18T00:00:00",
+"location": "PGA Ocean's 4, Dominican Republic",
+"description": "2027 PGA Tour Americas schedule.",
+"colorId": "9"
+},
+{
+"summary": "Epson: Atlantic Beach Classic",
+"startTime": "2027-03-04T00:00:00",
+"endTime": "2027-03-07T00:00:00",
+"location": "Atlantic Beach Country Club, Atlantic Beach, FL",
+"description": "Women. Epson Tour, road to the LPGA.",
+"colorId": "3"
+},
+{
+"summary": "Epson: Constellation Classic",
+"startTime": "2027-03-11T00:00:00",
+"endTime": "2027-03-14T00:00:00",
+"location": "Suntree Country Club, Melbourne, FL",
+"description": "Women. Epson Tour, road to the LPGA.",
+"colorId": "3"
+},
+{
+"summary": "Epson: IOA Golf Classic",
+"startTime": "2027-03-19T00:00:00",
+"endTime": "2027-03-22T00:00:00",
+"location": "Alaqua Country Club, Longwood, FL",
+"description": "Women. Epson Tour, road to the LPGA.",
+"colorId": "3"
+},
+{
+"summary": "Epson: Orlando Health Championship",
+"startTime": "2027-03-25T00:00:00",
+"endTime": "2027-03-28T00:00:00",
+"location": "Grasslands Golf & CC, Lakeland, FL",
+"description": "Women. Epson Tour, road to the LPGA.",
+"colorId": "3"
+},
+{
+"summary": "Epson: Carlisle Championship",
+"startTime": "2027-04-15T00:00:00",
+"endTime": "2027-04-19T00:00:00",
+"location": "McDowell Mountain Golf Club, Scottsdale, AZ",
+"description": "Women. Epson Tour, road to the LPGA.",
+"colorId": "3"
+},
+{
+"summary": "Epson: IOA Championship",
+"startTime": "2027-04-23T00:00:00",
+"endTime": "2027-04-26T00:00:00",
+"location": "Morongo Golf Club, Beaumont, CA",
+"description": "Women. Epson Tour, road to the LPGA.",
+"colorId": "3"
+},
+{
+"summary": "Epson: Reliance Matrix Championship",
+"startTime": "2027-04-29T00:00:00",
+"endTime": "2027-05-02T00:00:00",
+"location": "Spanish Trail Country Club, Las Vegas, NV",
+"description": "Women. Epson Tour, road to the LPGA.",
+"colorId": "3"
+},
+{
+"summary": "Epson: Evansville Championship",
+"startTime": "2027-05-20T00:00:00",
+"endTime": "2027-05-23T00:00:00",
+"location": "Evansville Country Club, Evansville, IN",
+"description": "Women. Epson Tour, road to the LPGA.",
+"colorId": "3"
+},
+{
+"summary": "Epson: FireKeepers Casino Hotel Championship",
+"startTime": "2027-06-11T00:00:00",
+"endTime": "2027-06-14T00:00:00",
+"location": "The Medalist Golf Club, Marshall, MI",
+"description": "Women. Epson Tour, road to the LPGA.",
+"colorId": "3"
+},
+{
+"summary": "Epson: Grand Traverse Championship",
+"startTime": "2027-06-18T00:00:00",
+"endTime": "2027-06-21T00:00:00",
+"location": "The Bear, Grand Traverse Resort, Acme, MI",
+"description": "Women. Epson Tour, road to the LPGA.",
+"colorId": "3"
+},
+{
+"summary": "Epson: Island Resort Championship",
+"startTime": "2027-06-25T00:00:00",
+"endTime": "2027-06-28T00:00:00",
+"location": "Sweetgrass Golf Club, Harris, MI",
+"description": "Women. Epson Tour, road to the LPGA.",
+"colorId": "3"
+},
+{
+"summary": "Epson: Zehnder's Championship",
+"startTime": "2027-07-01T00:00:00",
+"endTime": "2027-07-04T00:00:00",
+"location": "The Fortress, Frankenmuth, MI",
+"description": "Women. Epson Tour, road to the LPGA.",
+"colorId": "3"
+},
+{
+"summary": "Epson: Hartford HealthCare Women's Championship",
+"startTime": "2027-07-15T00:00:00",
+"endTime": "2027-07-19T00:00:00",
+"location": "Golf Club of Avon, Avon, CT",
+"description": "Women. Epson Tour, road to the LPGA.",
+"colorId": "3"
+},
+{
+"summary": "Epson: Greater Toledo Classic",
+"startTime": "2027-07-23T00:00:00",
+"endTime": "2027-07-26T00:00:00",
+"location": "Highland Meadows Golf Club, Sylvania, OH",
+"description": "Women. Epson Tour, road to the LPGA.",
+"colorId": "3"
+},
+{
+"summary": "Epson: Four Winds Invitational",
+"startTime": "2027-07-30T00:00:00",
+"endTime": "2027-08-02T00:00:00",
+"location": "South Bend Country Club, South Bend, IN",
+"description": "Women. Epson Tour, road to the LPGA.",
+"colorId": "3"
+},
+{
+"summary": "Epson: Smoky Mountain Championship",
+"startTime": "2027-08-19T00:00:00",
+"endTime": "2027-08-22T00:00:00",
+"location": "Green Meadow Country Club, Alcoa, TN",
+"description": "Women. Epson Tour, road to the LPGA.",
+"colorId": "3"
+},
+{
+"summary": "Epson: Wildhorse Ladies Golf Classic",
+"startTime": "2027-08-27T00:00:00",
+"endTime": "2027-08-30T00:00:00",
+"location": "Wildhorse Golf Course, Pendleton, OR",
+"description": "Women. Epson Tour, road to the LPGA.",
+"colorId": "3"
+},
+{
+"summary": "Epson: Dream First Bank Charity Classic",
+"startTime": "2027-09-09T00:00:00",
+"endTime": "2027-09-12T00:00:00",
+"location": "Buffalo Dunes Golf Course, Garden City, KS",
+"description": "Women. Epson Tour, road to the LPGA.",
+"colorId": "3"
+},
+{
+"summary": "Epson: Murphy USA El Dorado Shootout",
+"startTime": "2027-09-17T00:00:00",
+"endTime": "2027-09-20T00:00:00",
+"location": "Mystic Creek Golf Club, El Dorado, AR",
+"description": "Women. Epson Tour, road to the LPGA.",
+"colorId": "3"
+},
+{
+"summary": "Epson: Tour Championship",
+"startTime": "2027-09-30T00:00:00",
+"endTime": "2027-10-04T00:00:00",
+"location": "Indian Wells Golf Resort (Players), Indian Wells, CA",
+"description": "Women. Epson Tour, road to the LPGA.",
+"colorId": "3"
+},
+{
+"summary": "ADT: Bangladesh Open",
+"startTime": "2027-01-14T00:00:00",
+"endTime": "2027-01-18T00:00:00",
+"location": "Kurmitola Golf Club, Dhaka, Bangladesh",
+"description": "Asian Development Tour.",
+"colorId": "9"
+},
+{
+"summary": "ADT + PGTI: Clover Greens",
+"startTime": "2027-02-16T00:00:00",
+"endTime": "2027-02-20T00:00:00",
+"location": "Clover Greens Golf & CC, India",
+"description": "Entries close Jan 25 (one source says a day later).",
+"colorId": "9"
+},
+{
+"summary": "ADT + PGTI: Zion Hills",
+"startTime": "2027-02-23T00:00:00",
+"endTime": "2027-02-27T00:00:00",
+"location": "Zion Hills Golf County, Kolar, India",
+"description": "Entries close Feb 1 (one source says a day later).",
+"colorId": "9"
+},
+{
+"summary": "ADT: Ambassador ADT Open",
+"startTime": "2027-07-06T00:00:00",
+"endTime": "2027-07-10T00:00:00",
+"location": "Taiwan (venue to be confirmed)",
+"description": "Asian Development Tour.",
+"colorId": "9"
+},
+{
+"summary": "ADT: HCT ADT Open",
+"startTime": "2027-07-13T00:00:00",
+"endTime": "2027-07-17T00:00:00",
+"location": "Hsin Feng Golf Country Club, Taiwan",
+"description": "Asian Development Tour.",
+"colorId": "9"
+},
+{
+"summary": "ADT: Ever Glory ADT Open",
+"startTime": "2027-08-12T00:00:00",
+"endTime": "2027-08-16T00:00:00",
+"location": "Taiwan (venue to be confirmed)",
+"description": "Asian Development Tour.",
+"colorId": "9"
+},
+{
+"summary": "ADT: Indonesia Pro-Am",
+"startTime": "2027-08-18T00:00:00",
+"endTime": "2027-08-21T00:00:00",
+"location": "Gunung Geulis Country Club, Indonesia",
+"description": "Asian Development Tour.",
+"colorId": "9"
+},
+{
+"summary": "ADT: Ciputra Golfpreneur",
+"startTime": "2027-08-25T00:00:00",
+"endTime": "2027-08-29T00:00:00",
+"location": "Damai Indah Golf (BSD), Indonesia",
+"description": "Asian Development Tour.",
+"colorId": "9"
+},
+{
+"summary": "ADT: Aramco Invitational",
+"startTime": "2027-11-24T00:00:00",
+"endTime": "2027-11-28T00:00:00",
+"location": "Rolling Hills Golf Club, Saudi Arabia",
+"description": "Asian Development Tour.",
+"colorId": "9"
+},
+{
+"summary": "MENA Tour: Tangier Open",
+"startTime": "2027-02-19T00:00:00",
+"endTime": "2027-02-22T00:00:00",
+"location": "Al Houara + Royal Country Club de Tanger, Tangier, Morocco",
+"description": "Entries close Feb 1.",
+"colorId": "9"
+},
+{
+"summary": "MENA Tour: Al Ain Championship",
+"startTime": "2027-03-23T00:00:00",
+"endTime": "2027-03-26T00:00:00",
+"location": "Al Ain Equestrian, Shooting & Golf Club, UAE",
+"description": "Entries close Feb 28.",
+"colorId": "9"
+},
+{
+"summary": "MENA Tour: Al Ain Open",
+"startTime": "2027-03-27T00:00:00",
+"endTime": "2027-03-30T00:00:00",
+"location": "Al Ain Equestrian, Shooting & Golf Club, UAE",
+"description": "Entries close Feb 28.",
+"colorId": "9"
+},
+{
+"summary": "MENA Tour: Tour Championship",
+"startTime": "2027-03-31T00:00:00",
+"endTime": "2027-04-03T00:00:00",
+"location": "Emaar South Golf Club, Dubai, UAE",
+"description": "Season finale.",
+"colorId": "9"
+},
+{
+"summary": "PGTI: Shashi Ruia Memorial",
+"startTime": "2027-01-12T00:00:00",
+"endTime": "2027-01-16T00:00:00",
+"location": "Mumbai, India",
+"description": "Entries closed.",
+"colorId": "9"
+},
+{
+"summary": "PGTI: Chhattisgarh Open",
+"startTime": "2027-01-19T00:00:00",
+"endTime": "2027-01-23T00:00:00",
+"location": "Naya Raipur, India",
+"description": "Entries closed. One tour notice says Jan 17-22.",
+"colorId": "9"
+},
+{
+"summary": "PGTI + HotelPlanner Tour: Indorama Ventures Open",
+"startTime": "2027-03-04T00:00:00",
+"endTime": "2027-03-08T00:00:00",
+"location": "Ahmedabad, India",
+"description": "Entries close Feb 9.",
+"colorId": "9"
+},
+{
+"summary": "PGTI + HotelPlanner Tour: DP World PGTI Open",
+"startTime": "2027-03-11T00:00:00",
+"endTime": "2027-03-15T00:00:00",
+"location": "Gurugram, India",
+"description": "Entries close Feb 16.",
+"colorId": "9"
+},
+{
+"summary": "DP World Tour: Hero Indian Open",
+"startTime": "2027-03-18T00:00:00",
+"endTime": "2027-03-22T00:00:00",
+"location": "DLF Golf & CC, Gurugram, India",
+"description": "Entries close Feb 22.",
+"colorId": "9"
+},
+{
+"summary": "DP World Tour: India Championship",
+"startTime": "2027-10-14T00:00:00",
+"endTime": "2027-10-18T00:00:00",
+"location": "Delhi, India (venue to be confirmed)",
+"description": "2027 schedule.",
+"colorId": "9"
+},
+{
+"summary": "China Tour: Guangdong Open (week)",
+"startTime": "2027-03-15T00:00:00",
+"endTime": "2027-03-22T00:00:00",
+"location": "Guangzhou, China",
+"description": "Dates are the tournament week (Mon-Sun).",
+"colorId": "9"
+},
+{
+"summary": "China Tour + DP World Tour: China Classic (week)",
+"startTime": "2027-03-22T00:00:00",
+"endTime": "2027-03-29T00:00:00",
+"location": "Haikou, China",
+"description": "Dates are the tournament week (Mon-Sun).",
+"colorId": "9"
+},
+{
+"summary": "China Tour: Chongqing Open (week)",
+"startTime": "2027-04-12T00:00:00",
+"endTime": "2027-04-19T00:00:00",
+"location": "Chongqing, China",
+"description": "Dates are the tournament week (Mon-Sun).",
+"colorId": "9"
+},
+{
+"summary": "China Tour + DP World Tour: China Open (week)",
+"startTime": "2027-04-19T00:00:00",
+"endTime": "2027-04-26T00:00:00",
+"location": "Shanghai, China",
+"description": "Dates are the tournament week (Mon-Sun).",
+"colorId": "9"
+},
+{
+"summary": "China Tour: Shaoxing Open (week)",
+"startTime": "2027-05-10T00:00:00",
+"endTime": "2027-05-17T00:00:00",
+"location": "Shaoxing, China",
+"description": "Dates are the tournament week (Mon-Sun).",
+"colorId": "9"
+},
+{
+"summary": "China Tour: Nanjing Open (week)",
+"startTime": "2027-05-17T00:00:00",
+"endTime": "2027-05-24T00:00:00",
+"location": "Nanjing, China",
+"description": "Dates are the tournament week (Mon-Sun).",
+"colorId": "9"
+},
+{
+"summary": "China Tour: Fanling Classic (week)",
+"startTime": "2027-05-31T00:00:00",
+"endTime": "2027-06-07T00:00:00",
+"location": "Fanling, Hong Kong",
+"description": "Dates are the tournament week (Mon-Sun).",
+"colorId": "9"
+},
+{
+"summary": "China Tour: Beijing Open (week)",
+"startTime": "2027-06-14T00:00:00",
+"endTime": "2027-06-21T00:00:00",
+"location": "Beijing, China",
+"description": "Dates are the tournament week (Mon-Sun).",
+"colorId": "9"
+},
+{
+"summary": "China Tour: Thailand Classic at Robinswood (week)",
+"startTime": "2027-08-23T00:00:00",
+"endTime": "2027-08-30T00:00:00",
+"location": "Robinswood, Bangkok, Thailand",
+"description": "Played at the CH3 Thailand home base.",
+"colorId": "9"
+},
+{
+"summary": "China Tour: Shaanxi Open (week)",
+"startTime": "2027-09-06T00:00:00",
+"endTime": "2027-09-13T00:00:00",
+"location": "Xi'an, China",
+"description": "Dates are the tournament week (Mon-Sun).",
+"colorId": "9"
+},
+{
+"summary": "China Tour: Wuhan Open (week)",
+"startTime": "2027-09-20T00:00:00",
+"endTime": "2027-09-27T00:00:00",
+"location": "Wuhan, China",
+"description": "Dates are the tournament week (Mon-Sun).",
+"colorId": "9"
+},
+{
+"summary": "China Tour: Reignwood event (week)",
+"startTime": "2027-09-27T00:00:00",
+"endTime": "2027-10-04T00:00:00",
+"location": "Beijing, China",
+"description": "Dates are the tournament week (Mon-Sun).",
+"colorId": "9"
+},
+{
+"summary": "China Tour: Hainan Open (week)",
+"startTime": "2027-10-04T00:00:00",
+"endTime": "2027-10-11T00:00:00",
+"location": "Sanya, China",
+"description": "Dates are the tournament week (Mon-Sun).",
+"colorId": "9"
+},
+{
+"summary": "China Tour: Jiangsu Open (week)",
+"startTime": "2027-10-11T00:00:00",
+"endTime": "2027-10-18T00:00:00",
+"location": "Jiangsu, China",
+"description": "Dates are the tournament week (Mon-Sun).",
+"colorId": "9"
+},
+{
+"summary": "China Tour: Shanghai Open (week)",
+"startTime": "2027-10-25T00:00:00",
+"endTime": "2027-11-01T00:00:00",
+"location": "Shanghai, China",
+"description": "Dates are the tournament week (Mon-Sun).",
+"colorId": "9"
+},
+{
+"summary": "China Tour: Chengdu Open (week)",
+"startTime": "2027-11-15T00:00:00",
+"endTime": "2027-11-22T00:00:00",
+"location": "Chengdu, China",
+"description": "Dates are the tournament week (Mon-Sun).",
+"colorId": "9"
+},
+{
+"summary": "China Tour: Baifu Classic (week)",
+"startTime": "2027-11-22T00:00:00",
+"endTime": "2027-11-29T00:00:00",
+"location": "Chongqing, China",
+"description": "Dates are the tournament week (Mon-Sun).",
+"colorId": "9"
+},
+{
+"summary": "China Tour: Tour Championship (week)",
+"startTime": "2027-12-06T00:00:00",
+"endTime": "2027-12-13T00:00:00",
+"location": "Guangzhou, China",
+"description": "Dates are the tournament week (Mon-Sun).",
+"colorId": "9"
+}
+]
