@@ -39,3 +39,4 @@ India Pathway (built Jan 2, 2027; home base CH3 Dubai). Instagram (Buffer 6b390a
 Posted, pinned, truncation off: TeamFLO 39836625 (all three), CH3 Dubai 39836626 (LET), CH3 Thailand 39836627 (Asia). Each says where there is no data yet. Instagram: Buffer 6b390dcc4ded4d9c91921ce7, Mon Jan 4, 7am ET.
 
 Jan 2, 2027: removed the outdated "Middle East update (Dec 28)" note from posts 39465417, 39465186 and 39465540 (Ryan); the Middle East handout has been up since Dec 31.
+Women's Story (Buffer 6b390fe85491fab350c5b1a1): Mon Jan 4, 7:30am ET. Source `womens/mkstory.py`, then `node story.js`.
