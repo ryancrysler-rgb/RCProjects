@@ -12,6 +12,7 @@ Detailed history lives in `teamch3-circle/STATUS.md` (read it first when resumin
 ## Standing rules (from Ryan)
 - **Show Ryan drafts before posting anything new**, unless he explicitly says "post this".
 - Every new Circle post: `is_pinned: true` and `is_truncation_disabled: true`. Never unpin older posts unless asked.
+  Exception (Ryan, Jan 2): nothing is pinned/featured in Global Basecamp, so new posts there use `is_pinned: false`.
   Exception (approved): daily TeamFLO season session posts pin today, unpin yesterday, in TeamFLO and Junior Basecamp.
   Circle allows only ONE pinned post per space (checked Dec 29): each new pin silently unpins the last. In Junior Basecamp
   Day 1 is pinned now; from Jan 5 the daily task pins one session at a time in both spaces.
