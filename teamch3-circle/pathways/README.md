@@ -21,7 +21,7 @@ Europe in that artifact matches the posted handout. America in that artifact lac
 
 Middle East Pathway (middle-east.jpg), posted Dec 31, 2026 as "2027 Pathway: Middle East", pinned, truncation off:
 - TeamFLO Basecamp 39794965 · Coaches' Basecamp 39794967 · CH3 Dubai 39794968
-PDF: https://assets-v2.circle.so/86qtszrrthd21q5hgh45gxlzs5o5 · image https://assets-v2.circle.so/rirbclgmhz8mvex4fk31fohz6t5y (corrected Jan 2)
+PDF: https://assets-v2.circle.so/pjpxraizt0euz66bj5tbgnmvvrzi · image https://assets-v2.circle.so/zdzsbomovu4gpsrj4f7acj3q9z2b (corrected Jan 2, with a "Corrected January 2" label; the label is in MiddleEast.html, not mkme.py)
 Source, cover and Instagram slide in `middle-east/`. Q-School is shown as just "October" (Ryan) until the tour sets dates. Dubai final corrected Jan 2 to Mar 31-Apr 2 on the handout and all three posts. The Jan 1 Instagram carousel (slide 6) still shows Apr 1-3 and can't be edited; a correction post is scheduled for Jan 2, noon ET (Buffer 6b3913e55871fb99d50e30e3).
 Dec 31 wording (Ryan): "Train with Mike Bolt and the CH3 Dubai team"; no line sending players to Mike about housing or rates. Buffer slide 6 asset 6b36732735c3e8495656e9ac.
 
