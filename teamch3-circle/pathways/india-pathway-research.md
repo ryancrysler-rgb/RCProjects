@@ -39,3 +39,8 @@ PGTI entries contact: entries@pgtofindia.com (not contacted).
 ## Sources
 pgtofindia.com (q-school-form/2027, 2026 Q-School PDF, tournaments, news/2997, 3037, 3043); indiansportsnews.com (Q-School final stage); theigpl.com; thenewsmill.com (IGPL Q-School);
 teetimetales.com (Hack); golfht.substack.com (Jul 22, 2026); en.wikipedia.org 2026 and 2026-27 PGTI; golfmagic.com (Asian Tour Q-School cancelled).
+
+## Added Jan 2 (full-year check)
+- DP World India Championship: Oct 14-17, 2027, $4M (DP World page says Delhi Golf Club; India Golf Weekly says venue to be confirmed).
+- PGTI lists 7 main-tour events Jan-Mar 2027, after 5 in Nov-Dec 2026. The Kalinga Challenge (Jan 5-7) is on the NexGen feeder tour page, not the main list. April-September 2027 not announced.
+- Headline on the PGTI site (article not opened): DP World extends its India Championship partnership through 2035. This does not confirm the 2027 No. 1 card.

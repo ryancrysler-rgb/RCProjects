@@ -31,3 +31,5 @@ China Pathway (china.jpg), posted Jan 1, 2027 as "2027 Pathway: China" in CH3 Th
 PDF: https://assets-v2.circle.so/83dbhtpw13tilzpw8sc4z5l3neno · image https://assets-v2.circle.so/tt8qreakgf791w9nup7th1v88xz7 · schedule image https://assets-v2.circle.so/s1qyzu7io1h3onk5m5lvdz2momlp
 Instagram (Buffer 6b37bea45491fab35030d9cd): two slides, scheduled Jan 2, 7am ET. Source in `china/` (`python3 mkchina.py && node r.js`, needs the brand fonts in `china/f/`). Research and sources: `china-pathway-research.md`.
 Instagram Story (Buffer 6b37d6fbbb0f54f22d863748): `china/03 China Pathway Story.png`, 1080x1920, scheduled Jan 2, 7:30am ET. Source `china/mkstory.py`.
+
+India Pathway (built Jan 2, 2027; home base CH3 Dubai, recommended to Ryan, not yet confirmed). Instagram (Buffer 6b390aab5871fb99d5096b59): two slides, scheduled Jan 3, 7am ET. Story (Buffer 6b390aac5871fb99d5096b5b): Jan 3, 7:30am ET. NOT posted in Circle; Ryan to say if and where. Source in `india/` (`python3 mkindia.py && node r.js`, needs the brand fonts in `india/f/`). Research: `india-pathway-research.md`.
