@@ -1,0 +1,4 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1280,height:720}});
+const [css,l]=require('/tmp/claude-0/s/110197614718/scratchpad/grid/h.json');await p.setContent('<meta charset=utf-8><style>'+css+'</style><div id=x></div>');
+for(const [k,h] of l){const s=await p.evaluate(async h=>{x.innerHTML=h;await document.fonts.load('400 100px Anton');await document.fonts.load('700 30px B');await Promise.all([...document.images].map(i=>i.decode()));const t=document.querySelector('h1');let s=112;while(s>50&&t.scrollWidth>t.clientWidth){s-=4;t.style.fontSize=s+'px'}return [s,document.querySelector('.f').offsetTop-t.offsetTop-t.offsetHeight]},h);console.log(k,s);
+await p.screenshot({path:__dirname+`/covers/${k}.jpg`,type:'jpeg',quality:88})}await b.close()})()

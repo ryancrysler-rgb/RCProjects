@@ -13,7 +13,7 @@ rows=[("Jan 5 – May 28","TeamFLO","Build the game: 21 weeks, 84 sessions."),
 ("Nov, then 2028","Final stage, then the tour","90 holes in Mobile, Alabama last year. The top 25 and ties earned LPGA status.")],
 train=[("Fast start.","Shoot 16 over in either of the first two rounds and you’re out."),("Long weeks.","Practice 54, 72 and 90 holes."),("Fitness.","You walk stages two and three.")],
 budget=[("Stage one:","$3,000."),("Stage two:","$3,500 more. The final adds nothing."),("U.S. Women’s Open qualifying:","$215."),("Who can enter:","age 17, handicap 2.0 or a world or college ranking. For the final, be 18 and a pro.")],
-note="Q-Series format, fees, sites and ages are from the LPGA’s 2026 rules. Stage two moved to November in 2026 after bad weather. 2027 dates are not announced. College players: ask your compliance office before you enter. Confirm with the tour. Travel is extra.")
+note="<strong>No data yet:</strong> 2027 Q-Series dates, sites and fees. Everything shown for Q-Series is from 2026, when stage two moved to November after bad weather. College players: ask your compliance office before you enter. Confirm with the tour. Travel is extra.")
 P['LET']=dict(sub="Qualify for the Ladies European Tour in December, with CH3 Dubai as your fall base.",
 stats=[("22","players earned full cards in December 2026"),("Top 7","on the Access Series move up to the LET"),("27+","LET events planned for 2027")],
 rows=[("Jan 5 – May 28","TeamFLO","Build the game: 21 weeks, 84 sessions."),
@@ -24,7 +24,7 @@ rows=[("Jan 5 – May 28","TeamFLO","Build the game: 21 weeks, 84 sessions."),
 ("2028","Play the LET or the Access Series","The LET Access Series had 19 events in 2026. Its top 7 earned LET cards for 2027.")],
 train=[("Three rounds.","No cut in the pre-qualifier, so every shot counts."),("Stay in it.","36 over after two rounds and you’re out."),("Fitness.","You walk. No carts."),("The road.","Solo practice rounds, your own notes.")],
 budget=[("Pre-qualifier:","€1,500 in 2025."),("Final qualifier:","€1,500 in 2025."),("Who can enter:","age 18 by January 1. Amateurs can play both stages with a handicap of 2.0 or better."),("Visas:","check each country’s rules before you book.")],
-note="LET is the Ladies European Tour. Dates and venues are from the 2026 Q-School; fees, format and entry rules are from 2025. 2027 dates are not announced. College players: ask your compliance office before you enter. Confirm with the tour. Travel is extra.")
+note="<strong>No data yet:</strong> 2027 Q-School dates, sites and fees. We also couldn’t find the 2026 fee. Dates shown are from 2026; fees, format and entry rules are from 2025. College players: ask your compliance office before you enter. Confirm with the tour. Travel is extra.")
 P['Asia']=dict(title="The Women’s<br>Asia pathway",sub="Four ways onto a tour, three of them in Thailand last year, with CH3 Thailand as your base.",
 stats=[("40","Thai LPGA cards at the 2026 <span style='white-space:nowrap'>Q-School</span>"),("30","China LPGA cards at the January 2026 Q-School"),("No. 1","at Korea’s Bangkok qualifier earns a full KLPGA card")],
 rows=[("Jan 5 – May 28","TeamFLO","Build the game: 21 weeks, 84 sessions."),
@@ -35,7 +35,7 @@ rows=[("Jan 5 – May 28","TeamFLO","Build the game: 21 weeks, 84 sessions."),
 ("March 2028","Thai LPGA Q-School","36 holes at Hua Hin in 2026, for professionals only. About 18 events a season.")],
 train=[("Fast start.","An 89 in round one in Thailand, or an 88 in any round in China, and you’re out."),("Heat.","Build up to walking 18 in it. Plan your water."),("The road.","Solo practice rounds, your own notes.")],
 budget=[("Thailand:","2,500 baht. Professionals, age 15 or older."),("Korea:","$50. Age 18 or older."),("China:","6,000 yuan for foreign players. Age 16 or older. Passing ends amateur status."),("Japan:","you must pass Japan’s pro test first.")],
-note="Dates and fees are from the 2026 events, except China’s fee and entry rules (2025). The next dates are not announced. College players: ask your compliance office before you enter. Visas: check each country’s rules. Confirm with each tour before you enter or book. Travel is extra.")
+note="<strong>No data yet:</strong> the next Korea, LET, China and Thai dates and fees, and Japan’s pro test dates. What’s shown is from 2026; China’s fee and entry rules are from 2025. College players: ask your compliance office before you enter. Visas: check each country’s rules. Confirm with each tour before you enter or book. Travel is extra.")
 for k,d in P.items():
     g.update(ROWS=d['rows'],STATS=d['stats'],TRAIN=d['train'],BUDGET=d['budget'],NOTE=d['note'],SUB=d['sub'])
     for a,o in(('Asia.html',k+'.html'),('AsiaInstagram.html',k+'Instagram.html')):

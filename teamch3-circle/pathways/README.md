@@ -34,5 +34,6 @@ Instagram Story (Buffer 6b37d6fbbb0f54f22d863748): `china/03 China Pathway Story
 
 India Pathway (built Jan 2, 2027; home base CH3 Dubai). Instagram (Buffer 6b390aab5871fb99d5096b59): two slides, scheduled Jan 3, 7am ET. Story (Buffer 6b390aac5871fb99d5096b5b): Jan 3, 7:30am ET. Circle, posted Jan 2 as "2027 Pathway: India", pinned, truncation off, topics Tour updates + Practice plans: TeamFLO 39836443, CH3 Dubai 39836444 (not in Coaches', Ryan's choice). PDF: https://assets-v2.circle.so/89bg6bpyg4cd4egju5n1src1h9zz · image https://assets-v2.circle.so/ls88x6pfau78ecen138sk6jeyv3w · year image https://assets-v2.circle.so/jh9by8t1s5lo98odn07racczoffg. Source in `india/` (`python3 mkindia.py && node r.js`, needs the brand fonts in `india/f/`). Research: `india-pathway-research.md`.
 
-## Women's pathways (drafts, Jan 2 2027, not posted)
+## Women's pathways (posted Jan 2, 2027)
 `womens/`: LPGA (home TeamFLO), LET (CH3 Dubai in the fall), Asia (CH3 Thailand). Handout PDFs, handout PNGs, Instagram slides. Build: `python3 mkwomens.py && node r.js` with the brand fonts in `womens/f/`. Facts: `womens-pathways-research.md`.
+Posted, pinned, truncation off: TeamFLO 39836625 (all three), CH3 Dubai 39836626 (LET), CH3 Thailand 39836627 (Asia). Each says where there is no data yet. Instagram: Buffer 6b390dcc4ded4d9c91921ce7, Mon Jan 4, 7am ET.
