@@ -11,12 +11,8 @@ Detailed history lives in `teamch3-circle/STATUS.md` (read it first when resumin
 
 ## Standing rules (from Ryan)
 - **Show Ryan drafts before posting anything new**, unless he explicitly says "post this".
-- Every new Circle post: `is_pinned: true` and `is_truncation_disabled: true`. Never unpin older posts unless asked.
-  CHANGED (Ryan, Jan 2): no featured/pinned posts in any basecamp, so new posts use `is_pinned: false`. All unpinned Jan 2
-  (Parents welcome post still pinned). The daily season pin task below is still on; Ryan asked whether to stop it.
-  Exception (approved): daily TeamFLO season session posts pin today, unpin yesterday, in TeamFLO and Junior Basecamp.
-  Circle allows only ONE pinned post per space (checked Dec 29): each new pin silently unpins the last. In Junior Basecamp
-  Day 1 is pinned now; from Jan 5 the daily task pins one session at a time in both spaces.
+- Every new Circle post: `is_pinned: false` and `is_truncation_disabled: true`. No featured/pinned posts in any basecamp (Ryan, Jan 2);
+  all were unpinned that day. The Parents welcome post is the only one still pinned. Posts show newest first.
 - Copy: Basecamp naming; juniors are 13 to 19 and adults can't access junior spaces; welcome posts signed "Claude";
   no phone-app mentions; no swing videos; **no prices in public copy** (beta, no paywalls). Prices are fine on
   private handouts such as the one-pagers.
@@ -118,8 +114,9 @@ Detailed history lives in `teamch3-circle/STATUS.md` (read it first when resumin
   updated in `membership-page/build_paste.py` EVENTS; pasted by Ryan Dec 17.
 - Buffer (@teamflogolf, 7am ET): "TeamFLO Returns" announcement scheduled Dec 31; "Four Pathways" carousel (Middle East added Dec 31) scheduled Jan 1
   (`season/instagram/make_pathways.py`). Re-check pathway info with Ryan on Dec 31 (reminder trig_01QKKoxK6mAA4Q57bPkmHztM); add a Middle East Pathway (CH3 Dubai base) if enough new info drops, draft to Ryan first.
-- Daily pin scheduled task is trig_011PKv6hVaBzvLoe1PFfAWuv (runs in the main session, which has Circle; Tue-Fri 6:10am ET, acts from Jan 5,
-  TeamFLO + Junior Basecamp). Old ones trig_012mVMz9fRoTRu2EQtJgJ9Tz and trig_01KJhcWrCYyNk56VY6hrqMmV are off (no Circle access).
+- Daily pin STOPPED (Ryan, Jan 2). The same scheduled task, trig_011PKv6hVaBzvLoe1PFfAWuv (main session, 6:10am ET), now only changes the
+  post date of Days 1-4 to that morning on Jan 5-8, in TeamFLO and Junior, so each goes to the top; then it turns itself off.
+  Days 5-84 publish at 6am ET on their day. Old tasks trig_012mVMz9fRoTRu2EQtJgJ9Tz and trig_01KJhcWrCYyNk56VY6hrqMmV are off.
 - Offered, no answer yet: unpin Laurie post 39168846; TeamFLO space cover; Instagram bio line 2; cancel the
   Squarespace "Coming Soon" plan.
 - More TeamFLO one-pagers may follow (Ryan to give details per programme).
