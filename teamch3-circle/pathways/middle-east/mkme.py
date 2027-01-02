@@ -7,7 +7,7 @@ i=s.index('<div style="display: flex; align-items: center; gap: 12px">');j=s.ind
 blk=lambda a,b:f'<div style="display: flex; align-items: center; gap: 12px"><div style="font-family: Anton, sans-serif; font-size: 34px; line-height: 1; color: #C9432F; white-space: nowrap">{a}</div><div style="font-size: 14px; line-height: 1.25">{b}</div></div>\n'
 s=s[:i]+''.join(blk(*x) for x in st)+'</div>\n'+s[j:]
 rows=[('Jan 5 – May 28','TeamFLO','Build the game: 21 weeks, 84 sessions.'),
-('Feb 19 – Apr 3','Option: finish the MENA season','Tangier Feb 19–21, Al Ain Mar 23–25 and Mar 27–29, Dubai Apr 1–3. Entries close Feb 1 for Tangier and Feb 28 for the UAE. No status? Ask the tour about a spot first.'),
+('Feb 19 – Apr 2','Option: finish the MENA season','Tangier Feb 19–21, Al Ain Mar 23–25 and Mar 27–29, Dubai Mar 31–Apr 2. Entries close Feb 1 for Tangier and Feb 28 for the UAE. No status? Ask the tour about a spot first.'),
 ('June – Sept','Compete at home','Play every week you can. Q-School entries were open by early September in 2026.'),
 ('October','MENA Tour Q-School, St. Augustine, Florida','54 holes, at Slammer &amp; Squire in 2026. Places 11 to 20 got some starts. PGA Tour First Stage came a week later, so both can fit.'),
 ('Nov – Dec','Base at CH3 Dubai','Train with Mike Bolt and the CH3 Dubai team. This season opened with three events in Egypt.'),
@@ -22,6 +22,6 @@ def fill(s,head,ps):
     a=s.index(head+'</h2>')+len(head)+5;b=s.index('</div>',a);return s[:a]+''.join(P(*p) for p in ps)+s[b:]
 s=fill(s,'Train for it now',[('Three rounds.','Cut after 36 holes. Start fast.'),('Wind.','Flighted wedges and knockdown irons.'),('Heat.','Walk 18 in it. Plan your water.'),('The road.','Solo practice rounds, your own notes.')])
 s=fill(s,'Budget and travel',[('MENA Tour:','$995 a year to join, $550 an event.'),('Q-School:','FEELINE'),('Purses:','$100,000 or more at every event.'),('Visas:','check each country’s rules before you book.')])
-s=re.sub(r'ADT dates are for 2027\..*?</p>','The Feb – Apr dates are for 2027, from the tour’s schedule on Dec 31. The next Q-School and season dates are not announced. Fees are from the 2026/27 season. Confirm with the tour before you enter or book. Travel is extra.</p>',s)
+s=re.sub(r'ADT dates are for 2027\..*?</p>','The Feb – Apr dates are for 2027, checked Jan 2. The next Q-School and season dates are not announced. Fees are from the 2026/27 season. Confirm with the tour before you enter or book. Travel is extra.</p>',s)
 import sys
 s=s.replace('FEELINE',sys.argv[1]);open('pw/MiddleEast.html','w').write(s)

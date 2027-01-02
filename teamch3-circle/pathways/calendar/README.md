@@ -20,4 +20,4 @@ Add to the calendar once an official source confirms a 2027 date, then move it o
 - Women: LPGA Q-Series, LET Q-School, Thai LPGA, KLPGA; U.S. Women's Open qualifying sites.
 - PKNS Selangor Masters (April, no day given); PGTI events after March; PGA Tour Americas courses.
 
-MENA Tour Championship is Mar 31 - Apr 2 (two news reports and the tour's page); our Middle East handout says Apr 1-3.
+MENA Tour Championship is Mar 31 - Apr 2 (two news reports and the tour's page); the Middle East handout was corrected to match on Jan 2.
