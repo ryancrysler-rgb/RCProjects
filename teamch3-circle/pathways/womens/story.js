@@ -1,0 +1,3 @@
+const{chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920}});p.on('requestfailed',r=>console.log('FAILED',r.url()));await p.goto('file://'+__dirname+'/Story.html');await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(400);
+console.log(await p.evaluate(()=>{const d=document.body.firstElementChild;const k=[...d.children].slice(2).map(c=>{const r=c.getBoundingClientRect();return[Math.round(r.top),Math.round(r.bottom),c.scrollWidth]});return JSON.stringify([document.documentElement.scrollWidth,d.scrollHeight,k])}));
+await p.screenshot({path:__dirname+"/Women's Pathways Story.png"});await b.close()})()
