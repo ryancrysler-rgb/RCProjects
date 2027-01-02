@@ -60,8 +60,8 @@
   "url": "https://assets-v2.circle.so/l91o12kkdyzdbyotiz19csiwrxkz"
  },
  "middle-east.jpg": {
-  "signed_id": "eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCTzFBdmcwPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--32ab9619d615f363b416553e9a2ef6c60b232f54",
-  "url": "https://assets-v2.circle.so/1vlh0g5bcknwlssibyadrk4zd9ij"
+  "signed_id": "eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCSXBjdmcwPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--ed770a0954f5dc914caf82d8c6e8cb44245e0f0b",
+  "url": "https://assets-v2.circle.so/8mz4bm04qzlmllnz1m5as5dfi4ck"
  },
  "newsletter.jpg": {
   "signed_id": "eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCTzVBdmcwPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--5be743ddc46abd2b2e2a18178609302ac5a22edc",
@@ -90,5 +90,9 @@
  "welcome-thailand.jpg": {
   "signed_id": "eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCUFZBdmcwPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--0c019bbce895b86a7ef726aba45481e8ac032d33",
   "url": "https://assets-v2.circle.so/qnawyy0nbkl7cyu771z3vxp3wxvg"
+ },
+ "welcome-parents.jpg": {
+  "signed_id": "eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCSWxjdmcwPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--aa2defcfbc0d16f159ee55e71edc9a70d4f69855",
+  "url": "https://assets-v2.circle.so/mw8tta5x1eudodw8hhau85v5d7to"
  }
 }

@@ -20,6 +20,7 @@ C={'america-europe':(Y+'s','America<br>& Europe','Home base: TeamFLO',two(P+'ame
 'womens-asia':("Women’s pathway",'Asia','Home base: CH3 Thailand',pg(W+'Asia-handout.png')),
 'welcome-global':('Start here','Welcome<br>to Global','Global Basecamp',ph(R+'elite-agreement/claude.jpg','50% 12%')),
 'welcome-junior':('Start here','Welcome<br>juniors','Junior Basecamp',ph(BR+'Junior Basecamp group.jpg','70% 50%')),
+'welcome-parents':('Start here','Welcome<br>parents','Parents and guardians',ph(BR+'Junior Basecamp group.jpg','22% 50%')),
 'welcome-dubai':('Start here','Welcome<br>to Dubai','CH3 Dubai',ph(BR+'CH3 Dubai team.jpg')),
 'welcome-thailand':('Start here','Welcome to<br>Thailand','CH3 Thailand',ph(BR+'CH3 Thailand team.jpg','40% 50%')),
 'welcome-coaches':('Start here','Welcome<br>coaches','Coaches’ Basecamp',ph(BR+'CH3 coaching on the green (no logo).jpg','50% 40%')),

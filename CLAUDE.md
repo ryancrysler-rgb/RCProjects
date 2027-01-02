@@ -75,7 +75,7 @@ Detailed history lives in `teamch3-circle/STATUS.md` (read it first when resumin
 - Podcast space 2904208 uses the same cards look (Dec 31). New episode: 1280x720 cover from `video-library/podcast/podmk.py` + `podr.js`, Omny embed first (create_embed on the omny.fm episode URL), then text; do NOT pin it (Ryan, Dec 31: no featured posts there).
 
 ## Grid (cards) look in the basecamps (Jan 2, Ryan)
-- Global, Junior, CH3 Dubai, CH3 Thailand, TeamFLO and Coaches' use `display_view: cards`, newest first. Elite is a chat room, so it can't. The pinned post shows as the large featured one.
+- Global, Junior, CH3 Dubai, CH3 Thailand, TeamFLO, Coaches' and Parents use `display_view: cards`, newest first. Covers that show a handout must be remade when the handout changes. Elite is a chat room, so it can't. The pinned post shows as the large featured one.
 - Every new basecamp post needs a 1280x720 `cover_image`: `teamch3-circle/grid-covers/` (add to `C` in `mk.py`, then `node r.js`; uploaded ids in `ids.json`). Member-written posts are left alone (Billy Fyfe's 39441422 has no cover).
 
 ## Recent work log
