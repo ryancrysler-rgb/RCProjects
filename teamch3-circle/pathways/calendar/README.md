@@ -3,6 +3,7 @@ Google Calendar "TeamFLO | LC Schedule" (also holds the Acuity lesson bookings).
 Colors: red = qualifier, yellow = Q-School, orange = entry date/deadline, blue = men's tournament, purple = women's tournament.
 
 - `tournaments.txt`: the 116 tournaments; `python3 build.py` makes `events.json` (the exact entries). Add new dates there, then create only the new entries.
+- `created.json`: ids of all entries made (end is the day after the last day).
 - 29 more entries made directly: Korn Ferry qualifiers Jan 4, 6, 11, 13 and Apr 5; PGA Tour qualifiers Puerto Rico (pre Feb 10, Feb 15),
   Corales (pre Jun 15, Jun 21), Bermuda Oct 25; Q-Schools China Tour, China LPGA, IGPL; U.S. Open Florida local sites (Apr 19 - May 11) and
   finals (May 24 Dallas, Jun 7 Bear's Club); U.S. Women's Open window and championship; entry deadlines.
